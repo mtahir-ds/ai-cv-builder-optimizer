@@ -1,0 +1,45 @@
+"""Entry point: validate an uploaded CV, extract its text and make it safe for the agents."""
+
+from dataclasses import dataclass, field
+
+from app.config import get_settings
+from app.errors import FileTooLarge, InvalidInput, NoExtractableText, UnsupportedFile
+from app.guardrails import clean_text, remove_injections
+from app.parsing.docx import extract_docx
+from app.parsing.pdf import extract_pdf
+
+# extension -> (first bytes a real file of that type starts with, extractor)
+FILE_TYPES = {
+    ".pdf": (b"%PDF-", extract_pdf),
+    ".docx": (b"PK\x03\x04", extract_docx),
+}
+
+
+@dataclass
+class ParsedDocument:
+    text: str
+    removed_lines: list[str] = field(default_factory=list)   # suspected injections, shown to the user
+
+
+def parse_cv(filename: str, data: bytes) -> ParsedDocument:
+    """Checks run cheapest first: size, type, content."""
+    settings = get_settings()
+    if len(data) > settings.max_file_bytes:
+        raise FileTooLarge(f"The file is larger than {settings.max_file_bytes // (1024 * 1024)} MB.")
+
+    extension = "." + filename.rsplit(".", 1)[-1].lower() if "." in filename else ""
+    if extension not in FILE_TYPES:
+        raise UnsupportedFile("Please upload a PDF or DOCX file.")
+    signature, extract = FILE_TYPES[extension]
+    # a renamed file (virus.exe -> cv.pdf) fails here
+    if not data.startswith(signature):
+        raise UnsupportedFile(f"The file content is not really {extension[1:].upper()}.")
+
+    text = clean_text(extract(data))
+    if len(text) < settings.min_cv_chars:
+        raise NoExtractableText("No readable text found. Scanned or image-only CVs are not supported.")
+    if len(text) > settings.max_cv_chars:
+        raise InvalidInput("The CV contains too much text.")
+
+    text, removed = remove_injections(text)
+    return ParsedDocument(text, removed)
