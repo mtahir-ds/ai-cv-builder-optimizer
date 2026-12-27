@@ -43,6 +43,16 @@ class Settings(BaseSettings):
     max_interview_questions: int = 12
     max_fact_check_retries: int = 2
 
+    # Input limits. A normal CV is well under 1 MB; the extra room covers design-heavy ones.
+    max_file_bytes: int = 5 * 1024 * 1024
+    max_docx_unzipped_bytes: int = 25 * 1024 * 1024   # a DOCX is a zip: blocks "zip bombs"
+    max_cv_pages: int = 8              # long CVs are condensed, but not whole books
+    min_cv_chars: int = 100            # less than this usually means a scanned image
+    max_cv_chars: int = 30_000         # keeps token use inside the free quotas
+    min_jd_chars: int = 100
+    max_jd_chars: int = 15_000
+    max_answer_chars: int = 2_000
+
     def model_for(self, agent: str) -> str:
         """Return the "provider:model" string configured for an agent."""
         return getattr(self, f"model_{agent}")
