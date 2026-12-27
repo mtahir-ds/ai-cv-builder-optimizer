@@ -10,6 +10,6 @@ without inventing facts.
 ```powershell
 uv venv --python 3.12            # create an isolated environment
 .venv\Scripts\Activate.ps1       # activate it
-uv pip install -r requirements.txt
+uv pip install -r requirements-dev.txt
 Copy-Item .env.example .env      # then add your own API keys to .env
 ```

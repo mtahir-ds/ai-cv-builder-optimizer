@@ -1,1 +1,6 @@
-# Pinned dependencies. Packages are added step by step, as each feature needs them.
+# Pinned dependencies needed to run the app. More are added as features need them.
+pydantic==2.14.4
+pydantic-settings==2.16.4
+groq==1.7.0
+google-genai==3.12.0
+tenacity==9.1.4
