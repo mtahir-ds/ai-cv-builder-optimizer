@@ -1,0 +1,7 @@
+# Store text files with Linux line endings: we code on Windows but deploy on Linux
+* text=auto eol=lf
+
+# Binary files must never be converted
+*.pdf binary
+*.docx binary
+*.png binary

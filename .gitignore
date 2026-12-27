@@ -1,0 +1,33 @@
+# Secrets: real API keys live in .env and must never reach GitHub
+.env
+.env.*
+# The template has no real values, so it IS committed
+!.env.example
+
+# Virtual environment: large and machine-specific; rebuilt from requirements.txt
+.venv/
+
+# Python caches and test leftovers: generated automatically
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# CVs contain personal data, so block every PDF/DOCX by default...
+*.pdf
+*.docx
+# ...except our synthetic (made-up) samples and test files
+!samples/**/*.pdf
+!samples/**/*.docx
+!tests/fixtures/**/*.pdf
+!tests/fixtures/**/*.docx
+
+# Runtime files created while the app runs
+uploads/
+outputs/
+*.log
+
+# Editor and OS clutter
+.vscode/
+.DS_Store
+Thumbs.db

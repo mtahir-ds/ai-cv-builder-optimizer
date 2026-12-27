@@ -1,0 +1,1 @@
+# Pinned dependencies. Packages are added step by step, as each feature needs them.
