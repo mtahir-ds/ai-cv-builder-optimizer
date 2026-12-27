@@ -9,7 +9,7 @@ from typing import Literal
 
 from pydantic import BaseModel
 
-from app.agents.grounding import appears_in
+from app.agents.grounding import appears_in, normalise
 from app.llm import generate_structured
 from app.prompts import load_prompt, wrap_untrusted
 from app.schemas import CandidateProfile, Entry, Fact, Source
@@ -49,28 +49,34 @@ class ParsedProfile:
     rejected: list[str] = field(default_factory=list)   # values not found in the CV
 
 
-def build_profile(raw: RawCV, cv_text: str) -> ParsedProfile:
-    """Keep only what is really written in the CV and give each item an id."""
+def add_to_profile(profile: CandidateProfile, raw: RawCV, text: str,
+                   origin: Literal["cv", "interview"], location: str | None = None,
+                   question: str | None = None, default_entry_id: str | None = None) -> list[str]:
+    """Add only what is really written in `text`; return the values that were not.
+
+    Used for both a whole CV and a single interview answer.
+    """
     rejected: list[str] = []
 
     def verified(value: str | None) -> str | None:
-        if value is None or appears_in(value, cv_text):
+        if value is None or appears_in(value, text):
             return value
         rejected.append(value)
         return None
 
-    profile = CandidateProfile(
-        full_name=verified(raw.full_name),
-        email=verified(raw.email),
-        phone=verified(raw.phone),
-        location=verified(raw.location),
-        links=[link for link in raw.links if verified(link)],
-    )
+    # contact details: keep the first verified value
+    for name in ("full_name", "email", "phone", "location"):
+        setattr(profile, name, getattr(profile, name) or verified(getattr(raw, name)))
+    profile.links += [link for link in raw.links if verified(link) and link not in profile.links]
 
     def add_fact(raw_fact: RawFact, entry_id: str | None) -> None:
         if not verified(raw_fact.text):
             return
-        source = Source(origin="cv", location=raw_fact.section, quote=raw_fact.text)
+        same = (normalise(raw_fact.text), entry_id)
+        if any((normalise(f.text), f.entry_id) == same for f in profile.facts):
+            return   # already known
+        source = Source(origin=origin, location=location or raw_fact.section,
+                        quote=raw_fact.text if origin == "cv" else text, question=question)
         profile.facts.append(Fact(id=f"F{len(profile.facts) + 1}", category=raw_fact.category,
                                   text=raw_fact.text, entry_id=entry_id, source=source))
 
@@ -79,18 +85,32 @@ def build_profile(raw: RawCV, cv_text: str) -> ParsedProfile:
         entry_id = None
         if title:   # without a real title there is no entry, but its bullets are still checked
             organization, start, end = (verified(v) for v in (item.organization, item.start, item.end))
-            entry_id = f"E{len(profile.entries) + 1}"
-            quote = " | ".join(v for v in (title, organization, start, end) if v)
-            profile.entries.append(Entry(
-                id=entry_id, kind=item.kind, title=title, organization=organization,
-                start=start, end=end,
-                source=Source(origin="cv", location=item.section, quote=quote),
-            ))
+            existing = next((e for e in profile.entries
+                             if (e.title, e.organization) == (title, organization)), None)
+            if existing:
+                entry_id = existing.id
+                existing.start, existing.end = existing.start or start, existing.end or end
+            else:
+                entry_id = f"E{len(profile.entries) + 1}"
+                quote = " | ".join(v for v in (title, organization, start, end) if v)
+                profile.entries.append(Entry(
+                    id=entry_id, kind=item.kind, title=title, organization=organization,
+                    start=start, end=end,
+                    source=Source(origin=origin, location=location or item.section,
+                                  quote=quote, question=question),
+                ))
         for raw_fact in item.facts:
             add_fact(raw_fact, entry_id)
 
     for raw_fact in [*raw.skill_facts, *raw.other_facts]:
-        add_fact(raw_fact, None)
+        add_fact(raw_fact, default_entry_id)
+    return rejected
+
+
+def build_profile(raw: RawCV, cv_text: str) -> ParsedProfile:
+    """Make a fresh profile from a CV."""
+    profile = CandidateProfile()
+    rejected = add_to_profile(profile, raw, cv_text, origin="cv")
     return ParsedProfile(profile, rejected)
 
 

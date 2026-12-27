@@ -24,9 +24,10 @@ class JobProfile(BaseModel):
 class Source(BaseModel):
     """Where a fact came from. This is what makes every CV line traceable."""
 
-    origin: Literal["cv", "interview"]
+    origin: Literal["cv", "interview", "edit"]   # "edit" = typed by the user during review
     location: str = Field(description="CV section name, or interview question number")
     quote: str = Field(description="The candidate's exact words")
+    question: str | None = None   # what was asked, so a short answer keeps its meaning
 
 
 class Entry(BaseModel):
