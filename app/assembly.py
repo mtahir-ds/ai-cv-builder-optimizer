@@ -7,6 +7,7 @@ change them.
 import re
 
 from app.agents.fact_checker import list_claims
+from app.agents.grounding import appears_in
 from app.schemas import CandidateProfile, CVDocument, CVDraft, CVEntry, JobProfile
 
 PROTECTED = re.compile(r"\b(date of birth|d\.?o\.?b\.?|age\s*:|\d{2}\s*years old|marital|married|single\b(?=\s*$)|"
@@ -69,16 +70,18 @@ def build_document(profile: CandidateProfile, draft: CVDraft, verdicts: list[dic
     )
 
 
-def fit_report(assessments: list[dict], job: JobProfile) -> dict:
+def fit_report(assessments: list[dict], job: JobProfile, cv_text: str = "") -> dict:
     """Say honestly how well the candidate matches the must-haves."""
     by_name = {a["requirement"]: a["status"] for a in assessments}
-    statuses = [by_name.get(r, "missing") for r in job.must_have]
-    missing = [r for r in job.must_have if by_name.get(r, "missing") == "missing"]
-    share = 1 - len(missing) / len(statuses) if statuses else 1.0
+    # the user may have added a skill during review, after the interviewer's last assessment
+    added = [k for k in job.keywords if appears_in(k, cv_text)]
+    missing = [r for r in job.must_have
+               if by_name.get(r, "missing") == "missing" and not any(appears_in(k, r) for k in added)]
+    share = 1 - len(missing) / len(job.must_have) if job.must_have else 1.0
     level = "strong" if share >= 0.8 else "partial" if share >= 0.5 else "weak"
     message = {"strong": "Your profile covers most of the must-have requirements.",
                "partial": "Your profile covers some must-have requirements, with clear gaps.",
                "weak": "This role is a weak match for your current profile. The CV shows only what you "
                        "told us and does not claim the missing requirements."}[level]
-    return {"level": level, "covered": len(statuses) - len(missing), "total": len(statuses),
+    return {"level": level, "covered": len(job.must_have) - len(missing), "total": len(job.must_have),
             "missing": missing, "message": message}

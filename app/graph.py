@@ -148,7 +148,7 @@ def finalize_node(state: CVState) -> dict:
     job = JobProfile.model_validate(state["job"])
     document = build_document(CandidateProfile.model_validate(state["profile"]),
                               CVDraft.model_validate(state["draft"]), state["checks"], job)
-    fit = fit_report(state.get("assessments", []), job)
+    fit = fit_report(state.get("assessments", []), job, to_text(document))
     removed = sum(not c["supported"] for c in state["checks"])
     return {"document": document.model_dump(), "fit": fit,
             "activity": log("Assembler", f"removed {removed} unsupported claims; {fit['level']} match")}

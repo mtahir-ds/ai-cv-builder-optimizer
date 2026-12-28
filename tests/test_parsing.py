@@ -99,7 +99,8 @@ def test_docx_reads_header_and_table_but_not_hidden_text():
 
 
 @pytest.mark.parametrize("name, data, error", [
-    ("cv.txt", b"hello", UnsupportedFile),
+    ("cv.exe", b"hello", UnsupportedFile),
+    ("cv.txt", b"\x00\x01binary", UnsupportedFile),
     ("cv.pdf", b"MZ not a pdf", UnsupportedFile),
     ("cv.pdf", b"%PDF-" + b"0" * (6 * 1024 * 1024), FileTooLarge),
     ("cv.pdf", b"%PDF-broken", InvalidInput),
