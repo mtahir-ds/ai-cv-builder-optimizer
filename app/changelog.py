@@ -17,7 +17,7 @@ def build_changelog(profile: CandidateProfile, draft: CVDraft, checks: list[dict
             continue
         used.update(claim.fact_ids)
         before = " / ".join(facts[i] for i in claim.fact_ids if i in facts)
-        if normalise(before) == normalise(claim.text):
+        if normalise(before).rstrip(".") == normalise(claim.text).rstrip("."):
             continue
         keywords = [k for k in job.keywords if appears_in(k, claim.text)]
         reason = claim.why or "reworded for clarity"

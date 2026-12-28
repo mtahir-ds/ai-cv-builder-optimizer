@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI CV Builder &amp; Optimizer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>AI CV Builder &amp; Optimizer</h1>
+    <p>Tailored to the job. Nothing you did not say.</p>
+    <nav>
+      <button type="button" id="delete-btn" class="secondary" hidden>Delete my data</button>
+      <a href="/dashboard.html">Monitoring</a>
+      <a href="/docs">API docs</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="error" class="banner error" role="alert" hidden></div>
+    <div id="busy" class="banner" role="status" hidden>Agents are working&hellip;</div>
+
+    <!-- Screen 1: choose a path -->
+    <section id="screen-start" class="card">
+      <h2>What do you want to do?</h2>
+      <form id="start-form">
+        <div class="choices">
+          <label><input type="radio" name="path" value="build" checked> Build a CV from scratch</label>
+          <label><input type="radio" name="path" value="optimize"> Optimize my CV</label>
+        </div>
+        <label for="jd">Job description</label>
+        <textarea id="jd" rows="9" maxlength="15000" placeholder="Paste the job description here"></textarea>
+        <label for="jd-file">&hellip;or upload it (PDF, DOCX, TXT)</label>
+        <input type="file" id="jd-file" accept=".pdf,.docx,.txt,.md">
+        <div id="cv-field" hidden>
+          <label for="cv-file">Your CV (PDF, DOCX, TXT or MD, up to 5 MB)</label>
+          <input type="file" id="cv-file" accept=".pdf,.docx,.txt,.md">
+        </div>
+        <p class="hint">Privacy: your text is processed by third-party AI services on free plans.
+          Use a test CV if that matters to you. You can delete your data at any time.</p>
+        <button type="submit">Start</button>
+      </form>
+    </section>
+
+    <!-- Screen 2 and 3: gap analysis and interview chat -->
+    <section id="screen-interview" hidden>
+      <div class="card">
+        <h2>Match with the job</h2>
+        <ul id="gaps" class="gaps"></ul>
+        <p id="score-before" class="hint"></p>
+      </div>
+      <div class="card">
+        <h2>Interview</h2>
+        <div id="chat" class="chat" aria-live="polite"></div>
+        <p id="counter" class="hint"></p>
+        <form id="answer-form">
+          <label for="answer" class="sr-only">Your answer</label>
+          <textarea id="answer" rows="3" maxlength="2000" placeholder="Type your answer. It is fine to say you do not have something."></textarea>
+          <div class="row">
+            <button type="submit">Send</button>
+            <button type="button" id="finish-btn" class="secondary">Finish interview</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Screen 4: review -->
+    <section id="screen-review" class="card" hidden>
+      <h2>Check your profile</h2>
+      <p class="hint">The CV is written only from what you see here. Fix, remove or add anything, then generate.</p>
+      <form id="review-form">
+        <h3>Contact</h3>
+        <div class="grid">
+          <label>Full name <input id="p-full_name"></label>
+          <label>Email <input id="p-email"></label>
+          <label>Phone <input id="p-phone"></label>
+          <label>Location <input id="p-location"></label>
+        </div>
+        <h3>Jobs, education, certificates and projects</h3>
+        <div id="entries"></div>
+        <button type="button" class="secondary" id="add-entry">+ Add entry</button>
+        <h3>Facts and skills</h3>
+        <div id="facts"></div>
+        <button type="button" class="secondary" id="add-fact">+ Add fact</button>
+        <div class="row"><button type="submit">Generate CV</button></div>
+      </form>
+    </section>
+
+    <!-- Screen 5: results -->
+    <section id="screen-results" hidden>
+      <div class="card">
+        <h2>Your CV</h2>
+        <p id="fit" class="banner"></p>
+        <div class="row">
+          <label>Template
+            <select id="template"><option value="classic">Classic</option><option value="modern">Modern</option></select>
+          </label>
+          <a class="button" id="pdf-link">Download PDF</a>
+          <a class="button" id="docx-link">Download DOCX</a>
+        </div>
+        <div id="preview" class="preview classic"></div>
+      </div>
+      <div class="card">
+        <h2>ATS report</h2>
+        <p id="score" class="score"></p>
+        <p id="breakdown" class="hint"></p>
+        <h3>Matched keywords</h3><div id="matched" class="chips"></div>
+        <h3>Missing keywords</h3><div id="missing" class="chips missing"></div>
+      </div>
+      <div class="card" id="changes-card">
+        <h2>What changed and why</h2>
+        <div id="changes"></div>
+      </div>
+      <button type="button" id="restart-btn">Start another CV</button>
+    </section>
+
+    <!-- Agent Activity panel -->
+    <section id="activity-card" class="card" hidden>
+      <h2>Agent activity</h2>
+      <ol id="activity"></ol>
+      <details id="checks-box" hidden>
+        <summary>Fact-Checker verdicts on the final draft</summary>
+        <ul id="checks"></ul>
+      </details>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
