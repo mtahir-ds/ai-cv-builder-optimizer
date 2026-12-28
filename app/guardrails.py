@@ -61,5 +61,8 @@ def check_job_description(text: str) -> tuple[str, list[str]]:
 def check_answer(text: str) -> tuple[str, list[str]]:
     """Clean and validate one interview answer."""
     safe, removed = remove_injections(clean_text(text))
+    if removed and not safe.strip():
+        raise InvalidInput("That looked like instructions to the AI, so it was ignored. "
+                           "Please answer the question about your experience.")
     _check_length(safe, 1, get_settings().max_answer_chars, "answer")
     return safe, removed
