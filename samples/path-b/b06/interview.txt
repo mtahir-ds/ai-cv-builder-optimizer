@@ -1,0 +1,4 @@
+Q: Have you had the opportunity to use FastAPI in any of your recent roles or personal projects?
+A: I have built one service with FastAPI.
+Q: Which container tools like Docker have you worked with?
+A: I don't have experience with that.

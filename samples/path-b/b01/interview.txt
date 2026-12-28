@@ -1,0 +1,4 @@
+Q: Have you worked with Docker or any other containerization tools in your recent projects?
+A: I used Docker Compose to run the invoicing app locally.
+Q: Have you had the opportunity to work with AWS or any other cloud services in your roles?
+A: I don't have experience with that.

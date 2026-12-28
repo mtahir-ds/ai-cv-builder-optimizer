@@ -1,0 +1,16 @@
+Q: To start your CV: what is your full name, email, phone number and city?
+A: My name is Bushra Sample, email bushra@example.com, phone +92 301 2222222, city Lahore.
+Q: Could you tell me about your most recent work experience, including your job title, employer, and what you did there?
+A: I was a Mathematics Teacher at City Model School from 2019 to 2024, where I tracked student marks in Excel with pivot tables for 180 students and presented term results to parents and the principal.
+Q: Have you had the chance to use SQL in any of your past roles or personal projects?
+A: I don't have experience with that.
+Q: Which visualization tools, such as Power BI or Tableau, have you used in your projects or past roles?
+A: I have used Power BI to build a sales dashboard as part of my Data Analytics Fundamentals project.
+Q: Could you share details about your educational background, such as your degree and the institution you attended?
+A: I have a BSc Mathematics from Example University, 2015 to 2019.
+Q: Have you ever used Python in your studies or projects?
+A: I don't have experience with that.
+Q: Have you applied statistical concepts in your studies or projects?
+A: I don't have experience with that.
+Q: Could you tell me more about any other projects or tasks where you gathered, cleaned, or prepared data for analysis?
+A: I tracked student marks in Excel with pivot tables for 180 students.

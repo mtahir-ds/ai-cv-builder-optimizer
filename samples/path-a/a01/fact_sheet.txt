@@ -1,0 +1,7 @@
+My name is Adnan Example, email adnan@example.com, phone +92 300 1111111, city Karachi.
+I am a Backend Developer at Contoso Labs since Jan 2023.
+At Contoso Labs I built REST APIs with Python and FastAPI for a delivery tracking system.
+I write SQL queries for PostgreSQL.
+I use Git and review pull requests from two teammates.
+I have a BS Software Engineering from Example University, 2018 to 2022.
+I have used Docker Compose for local development.

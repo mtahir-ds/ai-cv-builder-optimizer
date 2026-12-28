@@ -1,0 +1,12 @@
+Q: To start your CV: what is your full name, email, phone number and city?
+A: My name is Adnan Example, email adnan@example.com, phone +92 300 1111111, city Karachi.
+Q: Could you tell me about your most recent work experience, including your job title, employer, and what you did?
+A: I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL.
+Q: Which version control systems have you used in your projects?
+A: I use Git and review pull requests from two teammates.
+Q: Have you worked with container tools like Docker in your projects?
+A: I have used Docker Compose for local development.
+Q: Have you had any experience working with cloud services such as AWS?
+A: I don't have experience with that.
+Q: Could you tell me about your educational background, including your degree, institution, and graduation year?
+A: I have a BS Software Engineering from Example University, 2018 to 2022.

@@ -1,0 +1,10 @@
+Sara Example
+sara@example.com | +92 300 0000000 | Lahore
+Experience
+Software Developer, Contoso Traders, Mar 2023 - Present
+- Built REST APIs in Python and FastAPI for an invoicing app
+- Wrote unit tests with pytest
+Education
+BS Computer Science, Example University, 2019 - 2023
+Skills
+Python, FastAPI, SQL, Git

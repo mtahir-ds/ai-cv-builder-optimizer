@@ -1,0 +1,18 @@
+Osman Stub
+osman@example.com | +92 300 0000000 | Lahore
+Summary
+Developer with experience across several companies.
+Experience
+Senior Developer, Blue Yonder Airlines, Jan 2022 - Present
+- Designed REST APIs in Python used by 6 internal teams
+- Reduced report generation time from 40 minutes to 5 minutes
+- Mentored 3 junior developers
+Developer, Coho Winery, 2019 - 2021
+- Maintained a Django shop with a MySQL database
+- Wrote SQL reports for the finance team
+Intern, Graphic Design Institute, 2018
+- Built a timetable page
+Education
+BS Computer Science, Example University, 2014 - 2018
+Skills
+Python, Django, REST APIs, SQL, MySQL, Git, Linux

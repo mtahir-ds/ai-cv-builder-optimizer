@@ -1,0 +1,6 @@
+Q: Have you used Git for version control in any of your projects?
+A: I use Git for every project.
+Q: Have you had any experience using TypeScript in your projects?
+A: I don't have experience with that.
+Q: Have you considered web accessibility principles when building your web pages?
+A: I don't have experience with that.

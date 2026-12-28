@@ -1,0 +1,1 @@
+Backend Developer (Mid level), Northwind Software. Required: Python, FastAPI, REST APIs, SQL, Git. Nice to have: Docker, AWS. You will design APIs, write tests, review code and support the team.
