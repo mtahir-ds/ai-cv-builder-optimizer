@@ -1,0 +1,78 @@
+{
+ "document": {
+  "full_name": "Kamran Sample",
+  "contact": [
+   "kamran@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Accountant transitioning to data analysis with hands‑on experience building Power BI dashboards and automating financial reporting in Excel. Skilled at cleaning data, creating visual insights, and communicating findings to business stakeholders.",
+  "skills": [
+   "SQL",
+   "Power BI",
+   "Excel (lookups, pivot tables)",
+   "Data cleaning",
+   "Dashboard development",
+   "Stakeholder communication"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Accounts Officer",
+    "organization": "Wingtip Foods",
+    "start": "2020",
+    "end": "2025",
+    "bullets": [
+     "Reconciled monthly ledgers in Excel using VLOOKUP, INDEX/MATCH and pivot tables to ensure accurate financial records.",
+     "Explained budget variances and financial performance to department heads, enhancing cross‑functional understanding."
+    ]
+   },
+   {
+    "kind": "project",
+    "title": "Monthly Budget Review Dashboards",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Designed and deployed two Power BI dashboards that visualized monthly budget data for senior management.",
+     "Automated data refresh and applied basic data‑cleaning steps to deliver weekly reports."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BCom",
+    "organization": "Example College",
+    "start": "2016",
+    "end": "2020",
+    "bullets": []
+   },
+   {
+    "kind": "certification",
+    "title": "SQL for Analysis",
+    "organization": "Example Academy",
+    "start": "2025",
+    "end": null,
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Kamran Sample\nkamran@example.com | +92 300 0000000 | Lahore\nSummary\nAccountant transitioning to data analysis with hands‑on experience building Power BI dashboards and automating financial reporting in Excel. Skilled at cleaning data, creating visual insights, and communicating findings to business stakeholders.\nSkills\nSQL, Power BI, Excel (lookups, pivot tables), Data cleaning, Dashboard development, Stakeholder communication\nExperience\nAccounts Officer - Wingtip Foods\n2020 - 2025\nReconciled monthly ledgers in Excel using VLOOKUP, INDEX/MATCH and pivot tables to ensure accurate financial records.\nExplained budget variances and financial performance to department heads, enhancing cross‑functional understanding.\nProjects\nMonthly Budget Review Dashboards\nDesigned and deployed two Power BI dashboards that visualized monthly budget data for senior management.\nAutomated data refresh and applied basic data‑cleaning steps to deliver weekly reports.\nEducation\nBCom - Example College\n2016 - 2020\nCertifications\nSQL for Analysis - Example Academy\n2025",
+ "usage": {
+  "calls": 1,
+  "tokens": 1449,
+  "cost_usd": 0.0004891499999999999,
+  "llm_seconds": 1.271,
+  "wall_seconds": 1.3,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

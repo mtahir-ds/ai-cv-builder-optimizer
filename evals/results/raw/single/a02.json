@@ -1,0 +1,69 @@
+{
+ "document": {
+  "full_name": "Bushra Sample",
+  "contact": [
+   "bushra@example.com",
+   "+92 301 2222222",
+   "Lahore"
+  ],
+  "summary": "Mathematics teacher with five years of experience leveraging Excel pivot tables to track and analyze student performance for 180 learners. Skilled at building Power BI dashboards and presenting clear, data‑driven reports to parents and school leadership.",
+  "skills": [
+   "Power BI",
+   "Excel (pivot tables, data cleaning)",
+   "Data analysis and reporting",
+   "Stakeholder communication",
+   "Teaching and curriculum development"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Mathematics Teacher",
+    "organization": "City Model School",
+    "start": "2019",
+    "end": "2024",
+    "bullets": [
+     "Tracked and analyzed marks of 180 students using Excel pivot tables, ensuring data accuracy and readiness for reporting.",
+     "Presented term results and performance insights to parents and the principal, facilitating informed decision‑making.",
+     "Managed classroom activities and curriculum delivery, fostering a data‑informed learning environment."
+    ]
+   },
+   {
+    "kind": "project",
+    "title": "Data Analytics Fundamentals Project",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Developed a sales dashboard in Power BI, visualizing key metrics and trends for a mock retail dataset."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BSc Mathematics",
+    "organization": "Example University",
+    "start": "2015",
+    "end": "2019",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Bushra Sample\nbushra@example.com | +92 301 2222222 | Lahore\nSummary\nMathematics teacher with five years of experience leveraging Excel pivot tables to track and analyze student performance for 180 learners. Skilled at building Power BI dashboards and presenting clear, data‑driven reports to parents and school leadership.\nSkills\nPower BI, Excel (pivot tables, data cleaning), Data analysis and reporting, Stakeholder communication, Teaching and curriculum development\nExperience\nMathematics Teacher - City Model School\n2019 - 2024\nTracked and analyzed marks of 180 students using Excel pivot tables, ensuring data accuracy and readiness for reporting.\nPresented term results and performance insights to parents and the principal, facilitating informed decision‑making.\nManaged classroom activities and curriculum delivery, fostering a data‑informed learning environment.\nProjects\nData Analytics Fundamentals Project\nDeveloped a sales dashboard in Power BI, visualizing key metrics and trends for a mock retail dataset.\nEducation\nBSc Mathematics - Example University\n2015 - 2019",
+ "usage": {
+  "calls": 1,
+  "tokens": 1547,
+  "cost_usd": 0.00048134999999999996,
+  "llm_seconds": 1.115,
+  "wall_seconds": 1.1,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

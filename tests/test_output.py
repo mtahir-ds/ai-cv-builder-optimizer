@@ -56,3 +56,9 @@ def test_change_log_shows_rewording_and_what_was_left_out():
     changes = build_changelog(profile, draft, [{"claim_id": "summary-0", "supported": True}], CV, JOB)
     assert changes[0]["reason"] == "stronger verb (highlights: Python)"
     assert [c["before"] for c in changes if c["type"] == "left out"] == ["Enjoys cricket"]
+
+
+def test_fancy_characters_from_models_become_plain():
+    cv = CVDocument(summary="High\u2011quality work in 5\u202fyears", section_order=["summary"])
+    assert "High-quality work in 5 years" in to_text(cv)
+    assert "High-quality work in 5 years" in pdf_text(render_pdf(cv))

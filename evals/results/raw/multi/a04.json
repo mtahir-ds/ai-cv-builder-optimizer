@@ -1,0 +1,317 @@
+{
+ "document": {
+  "full_name": "Farah Demo",
+  "contact": [
+   "farah@example.com",
+   "+92 303 4444444",
+   "Multan"
+  ],
+  "summary": "Created a portfolio page using HTML and CSS. Possesses practical experience with HTML and CSS.",
+  "skills": [
+   "HTML",
+   "CSS"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "portfolio page",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Built a portfolio page with HTML.",
+     "Styled the portfolio page with CSS."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "intermediate studies",
+    "organization": "Example College",
+    "start": null,
+    "end": "2021",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Farah Demo",
+  "contact": [
+   "farah@example.com",
+   "+92 303 4444444",
+   "Multan"
+  ],
+  "summary": "Created a personal portfolio page using HTML and CSS. Demonstrated solid HTML and CSS skills through a completed web project.",
+  "skills": [
+   "HTML",
+   "CSS"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "portfolio page",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Built a portfolio page with HTML and CSS."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "intermediate studies",
+    "organization": "Example College",
+    "start": null,
+    "end": "2021",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "projects",
+   "education",
+   "experience",
+   "certification"
+  ]
+ },
+ "text": "Farah Demo\nfarah@example.com | +92 303 4444444 | Multan\nSummary\nCreated a portfolio page using HTML and CSS. Possesses practical experience with HTML and CSS.\nSkills\nHTML, CSS\nProjects\nportfolio page\nBuilt a portfolio page with HTML.\nStyled the portfolio page with CSS.\nEducation\nintermediate studies - Example College\n2021",
+ "answers": [
+  {
+   "question": "To start your CV: what is your full name, email, phone number and city?",
+   "answer": "My name is Farah Demo, email farah@example.com, phone +92 303 4444444, city Multan."
+  },
+  {
+   "question": "What is your recent work history or project experience in frontend development?",
+   "answer": "I made a small portfolio page with HTML and CSS."
+  },
+  {
+   "question": "Which experience do you have with JavaScript?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Which experience do you have with React?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Which experience do you have with Git?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Which experience do you have with TypeScript or other typed programming languages?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What experience do you have with web accessibility or creating inclusive designs?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me about your educational background or any courses you have completed?",
+   "answer": "I finished intermediate studies at Example College in 2021."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Farah Demo\", \"email\": \"farah@example.com\", \"phone\": \"+92 303 4444444\", \"location\": \"Multan\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"project\", \"title\": \"portfolio page\", \"organization\": null, \"start\": null, \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"portfolio page\", \"question\": \"What is your recent work history or project experience in frontend development?\"}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"intermediate studies\", \"organization\": \"Example College\", \"start\": null, \"end\": \"2021\", \"source\": {\"origin\": \"interview\", \"location\": \"Q8\", \"quote\": \"intermediate studies | Example College | 2021\", \"question\": \"Could you tell me about your educational background or any courses you have completed?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"skill\", \"text\": \"HTML\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I made a small portfolio page with HTML and CSS.\", \"question\": \"What is your recent work history or project experience in frontend development?\"}}, {\"id\": \"F2\", \"category\": \"skill\", \"text\": \"CSS\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I made a small portfolio page with HTML and CSS.\", \"question\": \"What is your recent work history or project experience in frontend development?\"}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"HTML\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I made a small portfolio page with HTML and CSS.\", \"question\": \"What is your recent work history or project experience in frontend development?\"}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"CSS\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I made a small portfolio page with HTML and CSS.\", \"question\": \"What is your recent work history or project experience in frontend development?\"}}, {\"id\": \"F5\", \"category\": \"achievement\", \"text\": \"I made a small portfolio page with HTML and CSS\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I made a small portfolio page with HTML and CSS.\", \"question\": \"What is your recent work history or project experience in frontend development?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Created a portfolio page using HTML and CSS.",
+   "supported": true,
+   "reason": "The evidence states that a small portfolio page was made with HTML and CSS.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Possesses practical experience with HTML and CSS.",
+   "supported": true,
+   "reason": "The evidence lists HTML and CSS usage in a portfolio project, showing practical experience.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Built a portfolio page with HTML.",
+   "supported": true,
+   "reason": "The evidence confirms building a portfolio page with HTML.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Styled the portfolio page with CSS.",
+   "supported": true,
+   "reason": "The evidence confirms styling the portfolio page with CSS.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "HTML",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "CSS",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 1,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Junior Frontend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about contact details"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 6 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about JavaScript"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about React"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about Git"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about TypeScript"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about accessibility"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q7: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q8: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "4 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Demonstrated solid HTML and CSS skills through a completed web project.\": The evidence does not contain the claim about demonstrating solid skills."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "6 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; weak match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 50/100"
+  }
+ ],
+ "fit": {
+  "level": "weak",
+  "covered": 2,
+  "total": 5,
+  "missing": [
+   "JavaScript",
+   "React",
+   "Git"
+  ],
+  "message": "This role is a weak match for your current profile. The CV shows only what you told us and does not claim the missing requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 50,
+   "breakdown": {
+    "keywords": 20,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "HTML",
+    "CSS"
+   ],
+   "missing": [
+    "JavaScript",
+    "React",
+    "Git",
+    "TypeScript",
+    "accessibility"
+   ],
+   "words": 50
+  }
+ },
+ "usage": {
+  "calls": 21,
+  "tokens": 17825,
+  "cost_usd": 0.0125836,
+  "llm_seconds": 50.621,
+  "wall_seconds": 53.1,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

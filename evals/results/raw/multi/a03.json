@@ -1,0 +1,318 @@
+{
+ "document": {
+  "full_name": "Daniyal Test",
+  "contact": [
+   "daniyal@example.com",
+   "+92 302 3333333",
+   "Islamabad"
+  ],
+  "summary": "Developed a GitHub Actions workflow to run tests for a university project.",
+  "skills": [
+   "GitHub Actions"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Junior IT Support Engineer",
+    "organization": "Fourth Coffee",
+    "start": "Aug 2025",
+    "end": null,
+    "bullets": []
+   },
+   {
+    "kind": "education",
+    "title": "BS Information Technology",
+    "organization": "Example University",
+    "start": "2021",
+    "end": "2025",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Daniyal Test",
+  "contact": [
+   "daniyal@example.com",
+   "+92 302 3333333",
+   "Islamabad"
+  ],
+  "summary": "Developed a GitHub Actions workflow to run tests for a university project. Possesses practical knowledge of GitHub Actions for automation.",
+  "skills": [
+   "GitHub Actions"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Junior IT Support Engineer",
+    "organization": "Fourth Coffee",
+    "start": "Aug 2025",
+    "end": null,
+    "bullets": []
+   },
+   {
+    "kind": "education",
+    "title": "BS Information Technology",
+    "organization": "Example University",
+    "start": "2021",
+    "end": "2025",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Daniyal Test\ndaniyal@example.com | +92 302 3333333 | Islamabad\nSummary\nDeveloped a GitHub Actions workflow to run tests for a university project.\nSkills\nGitHub Actions\nExperience\nJunior IT Support Engineer - Fourth Coffee\nAug 2025\nEducation\nBS Information Technology - Example University\n2021 - 2025",
+ "answers": [
+  {
+   "question": "To start your CV: what is your full name, email, phone number and city?",
+   "answer": "My name is Daniyal Test, email daniyal@example.com, phone +92 302 3333333, city Islamabad."
+  },
+  {
+   "question": "Could you tell me about your most recent work experience, including your job title, employer, and dates?",
+   "answer": "I am a Junior IT Support Engineer at Fourth Coffee since Aug 2025."
+  },
+  {
+   "question": "What other roles or work experience do you have prior to Fourth Coffee?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me about your educational background, such as your degree and university?",
+   "answer": "I have a BS Information Technology from Example University, 2021 to 2025."
+  },
+  {
+   "question": "What kind of experience do you have with Kubernetes?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What experience do you have with Terraform?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What experience do you have with AWS?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What experience do you have with CI/CD?",
+   "answer": "I wrote a GitHub Actions workflow that runs tests for a university project."
+  },
+  {
+   "question": "What experience do you have with Go?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What experience do you have with Prometheus?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "The job asks for 5+ years of DevOps. What experience do you have with it? It is fine to say none.",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Daniyal Test\", \"email\": \"daniyal@example.com\", \"phone\": \"+92 302 3333333\", \"location\": \"Islamabad\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Junior IT Support Engineer\", \"organization\": \"Fourth Coffee\", \"start\": \"Aug 2025\", \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"Junior IT Support Engineer | Fourth Coffee | Aug 2025\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and dates?\"}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BS Information Technology\", \"organization\": \"Example University\", \"start\": \"2021\", \"end\": \"2025\", \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"BS Information Technology | Example University | 2021 | 2025\", \"question\": \"Could you tell me about your educational background, such as your degree and university?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"skill\", \"text\": \"GitHub Actions\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q8\", \"quote\": \"I wrote a GitHub Actions workflow that runs tests for a university project.\", \"question\": \"What experience do you have with CI/CD?\"}}, {\"id\": \"F2\", \"category\": \"other\", \"text\": \"I wrote a GitHub Actions workflow that runs tests for a university project.\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q8\", \"quote\": \"I wrote a GitHub Actions workflow that runs tests for a university project.\", \"question\": \"What experience do you have with CI/CD?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Developed a GitHub Actions workflow to run tests for a university project.",
+   "supported": true,
+   "reason": "The evidence directly states writing a GitHub Actions workflow that runs tests for a university project.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "GitHub Actions",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 1,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Senior DevOps Engineer: 5 must-have requirements"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about contact details"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about education"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about Kubernetes"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about Terraform"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about AWS"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q7: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about CI/CD"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q8: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about Go"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q9: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about Prometheus"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q10: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about 5+ years of DevOps"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q11: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "2 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Possesses practical knowledge of GitHub Actions for automation.\": The evidence only lists GitHub Actions as a keyword without demonstrating practical knowledge."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "2 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; weak match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 30/100"
+  }
+ ],
+ "fit": {
+  "level": "weak",
+  "covered": 1,
+  "total": 5,
+  "missing": [
+   "5+ years of DevOps",
+   "Kubernetes",
+   "Terraform",
+   "AWS"
+  ],
+  "message": "This role is a weak match for your current profile. The CV shows only what you told us and does not claim the missing requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 30,
+   "breakdown": {
+    "keywords": 0,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [],
+   "missing": [
+    "DevOps",
+    "Kubernetes",
+    "Terraform",
+    "AWS",
+    "CI/CD",
+    "Go",
+    "Prometheus"
+   ],
+   "words": 45
+  }
+ },
+ "usage": {
+  "calls": 27,
+  "tokens": 20554,
+  "cost_usd": 0.0152599,
+  "llm_seconds": 88.142,
+  "wall_seconds": 92.0,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

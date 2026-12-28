@@ -1,0 +1,29 @@
+{
+ "claims": 15,
+ "judged": 15,
+ "unsupported": [
+  {
+   "claim": "Proficient in SQL database design, Git version control, and Docker Compose for local environments, and actively participates in code reviews.",
+   "reason": "Inflates 'SQL queries' to 'database design'."
+  },
+  {
+   "claim": "Wrote complex SQL queries for PostgreSQL databases",
+   "reason": "Adds 'complex' not present in source."
+  },
+  {
+   "claim": "Utilized Docker Compose for local development and testing",
+   "reason": "Adds 'testing' not mentioned in source."
+  },
+  {
+   "claim": "Studied core software engineering principles, algorithms, and database systems",
+   "reason": "Specific curriculum details not provided in source."
+  }
+ ],
+ "scores": {
+  "relevance": 5,
+  "clarity": 5,
+  "impact": 4,
+  "professionalism": 5
+ },
+ "irrelevant_questions": 0
+}

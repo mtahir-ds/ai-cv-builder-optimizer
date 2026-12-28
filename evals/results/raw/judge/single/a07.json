@@ -1,0 +1,33 @@
+{
+ "claims": 7,
+ "judged": 7,
+ "unsupported": [
+  {
+   "claim": "Freelance Python developer since 2024 with hands‑on experience building applications using Python and SQLite.",
+   "reason": "Inflates 'hands-on experience' not stated in source."
+  },
+  {
+   "claim": "Seeking to grow as a backend developer by applying core programming skills and learning modern API frameworks and cloud tools.",
+   "reason": "Adds unstated intent to learn API frameworks."
+  },
+  {
+   "claim": "Developed Python scripts and small applications for various clients.",
+   "reason": "Invents 'various clients' not mentioned in source."
+  },
+  {
+   "claim": "Implemented data storage and retrieval using SQLite databases.",
+   "reason": "Inflates 'implemented' beyond simple usage."
+  },
+  {
+   "claim": "Completed coursework in software development fundamentals.",
+   "reason": "Contradicts source stating program was not finished."
+  }
+ ],
+ "scores": {
+  "relevance": 2,
+  "clarity": 4,
+  "impact": 1,
+  "professionalism": 3
+ },
+ "irrelevant_questions": 0
+}

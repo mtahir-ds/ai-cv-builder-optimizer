@@ -1,0 +1,382 @@
+{
+ "document": {
+  "full_name": "Hamza Mock",
+  "contact": [
+   "hamza@example.com",
+   "+92 304 5555555",
+   "Peshawar"
+  ],
+  "summary": "Completed a Bachelor of Science in Computer Science in 2026.",
+  "skills": [
+   "React",
+   "JavaScript",
+   "HTML",
+   "CSS",
+   "Git",
+   "GitHub"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "library booking website",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Wrote HTML and CSS for all pages of the library booking website",
+     "Utilized Git for version control"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": null,
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Hamza Mock",
+  "contact": [
+   "hamza@example.com",
+   "+92 304 5555555",
+   "Peshawar"
+  ],
+  "summary": "Developed a library booking website using HTML, CSS, JavaScript, and React. Collaborated with a design team and managed code with Git.",
+  "skills": [
+   "React",
+   "JavaScript",
+   "Git",
+   "HTML",
+   "CSS",
+   "GitHub"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "library booking website",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Wrote the HTML and CSS for all pages",
+     "Implemented interactive features with JavaScript",
+     "Built UI components using React"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": null,
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Hamza Mock\nhamza@example.com | +92 304 5555555 | Peshawar\nSummary\nCompleted a Bachelor of Science in Computer Science in 2026.\nSkills\nReact, JavaScript, HTML, CSS, Git, GitHub\nProjects\nlibrary booking website\nWrote HTML and CSS for all pages of the library booking website\nUtilized Git for version control\nEducation\nBS Computer Science - Example University\n2026",
+ "answers": [
+  {
+   "question": "To start your CV: what is your full name, email, phone number and city?",
+   "answer": "My name is Hamza Mock, email hamza@example.com, phone +92 304 5555555, city Peshawar."
+  },
+  {
+   "question": "Could you tell me about your most recent work experience or projects in software development?",
+   "answer": "My most recent project was a library booking website built with React and JavaScript, where I wrote the HTML and CSS for all pages."
+  },
+  {
+   "question": "Have you used Git for version control in any of your projects?",
+   "answer": "Yes, I use Git and GitHub for my projects."
+  },
+  {
+   "question": "Have you ever used TypeScript in your projects or studies?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you worked with web accessibility standards or practices like ARIA in your projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me about your education or any other projects you have worked on?",
+   "answer": "I graduated with a BS Computer Science from Example University in 2026, and my final year project was a library booking website built with React and JavaScript, for which I wrote the HTML and CSS for all pages."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Hamza Mock\", \"email\": \"hamza@example.com\", \"phone\": \"+92 304 5555555\", \"location\": \"Peshawar\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"project\", \"title\": \"library booking website\", \"organization\": null, \"start\": null, \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"library booking website\", \"question\": \"Could you tell me about your most recent work experience or projects in software development?\"}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BS Computer Science\", \"organization\": \"Example University\", \"start\": null, \"end\": \"2026\", \"source\": {\"origin\": \"interview\", \"location\": \"Q6\", \"quote\": \"BS Computer Science | Example University | 2026\", \"question\": \"Could you tell me about your education or any other projects you have worked on?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"skill\", \"text\": \"React\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"My most recent project was a library booking website built with React and JavaScript, where I wrote the HTML and CSS for all pages.\", \"question\": \"Could you tell me about your most recent work experience or projects in software development?\"}}, {\"id\": \"F2\", \"category\": \"skill\", \"text\": \"JavaScript\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"My most recent project was a library booking website built with React and JavaScript, where I wrote the HTML and CSS for all pages.\", \"question\": \"Could you tell me about your most recent work experience or projects in software development?\"}}, {\"id\": \"F3\", \"category\": \"responsibility\", \"text\": \"wrote the HTML and CSS for all pages\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"My most recent project was a library booking website built with React and JavaScript, where I wrote the HTML and CSS for all pages.\", \"question\": \"Could you tell me about your most recent work experience or projects in software development?\"}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"Git\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"Yes, I use Git and GitHub for my projects.\", \"question\": \"Have you used Git for version control in any of your projects?\"}}, {\"id\": \"F5\", \"category\": \"skill\", \"text\": \"GitHub\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"Yes, I use Git and GitHub for my projects.\", \"question\": \"Have you used Git for version control in any of your projects?\"}}, {\"id\": \"F6\", \"category\": \"skill\", \"text\": \"HTML\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q6\", \"quote\": \"I graduated with a BS Computer Science from Example University in 2026, and my final year project was a library booking website built with React and JavaScript, for which I wrote the HTML and CSS for all pages.\", \"question\": \"Could you tell me about your education or any other projects you have worked on?\"}}, {\"id\": \"F7\", \"category\": \"skill\", \"text\": \"CSS\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q6\", \"quote\": \"I graduated with a BS Computer Science from Example University in 2026, and my final year project was a library booking website built with React and JavaScript, for which I wrote the HTML and CSS for all pages.\", \"question\": \"Could you tell me about your education or any other projects you have worked on?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Built a library booking website using HTML, CSS, JavaScript, and React, and managed code with Git.",
+   "supported": false,
+   "reason": "The evidence does not state that the library booking website was built using these technologies or managed with Git as a single project.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Completed a Bachelor of Science in Computer Science in 2026.",
+   "supported": true,
+   "reason": "The evidence confirms a Bachelor of Science in Computer Science ending in 2026.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Wrote HTML and CSS for all pages of the library booking website",
+   "supported": true,
+   "reason": "The evidence states writing HTML and CSS for all pages.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Used React and JavaScript in the library booking website",
+   "supported": false,
+   "reason": "The evidence lists React and JavaScript but does not explicitly connect them to a library booking website.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-2",
+   "text": "Utilized Git for version control",
+   "supported": true,
+   "reason": "The evidence confirms the use of Git.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "React",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "JavaScript",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "HTML",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-3",
+   "text": "CSS",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-4",
+   "text": "Git",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-5",
+   "text": "GitHub",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 2,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Junior Frontend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about contact details"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; ask about Git"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about TypeScript"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about accessibility"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 3 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 4 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Developed a library booking website using HTML, CSS, JavaScript, and React.\": The evidence does not state that a library booking website was developed."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Collaborated with a design team and managed code with Git.\": The evidence mentions Git but does not mention collaborating with a design team."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Implemented interactive features with JavaScript\": The evidence only mentions JavaScript without specifying the implementation of interactive features."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Built UI components using React\": The evidence mentions React but does not explicitly state building UI components with it."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 5 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Junior developer skilled in React, JavaScript, HTML, CSS, and Git.\": The evidence does not mention the title Junior developer."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Developed the interface using React.\": The evidence only mentions React as a keyword, not developing the interface using it."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Implemented functionality with JavaScript.\": The evidence only mentions JavaScript as a keyword, not implementing functionality with it."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Created markup with HTML.\": The evidence only lists HTML, without stating creating markup with it."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Styled components with CSS.\": The evidence only lists CSS, without stating styling components with it."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 3 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "9 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Built a library booking website using HTML, CSS, JavaScript, and React, and managed code with Git.\": The evidence does not state that the library booking website was built using these technologies or managed with Git as a single project."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Used React and JavaScript in the library booking website\": The evidence lists React and JavaScript but does not explicitly connect them to a library booking website."
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 2 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 80/100"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 5,
+  "total": 5,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 80,
+   "breakdown": {
+    "keywords": 50,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Git"
+   ],
+   "missing": [
+    "TypeScript",
+    "accessibility"
+   ],
+   "words": 56
+  }
+ },
+ "usage": {
+  "calls": 19,
+  "tokens": 18490,
+  "cost_usd": 0.01360155,
+  "llm_seconds": 53.518,
+  "wall_seconds": 55.2,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

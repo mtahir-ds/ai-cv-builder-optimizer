@@ -1,0 +1,324 @@
+{
+ "document": {
+  "full_name": "Kamran Sample",
+  "contact": [
+   "kamran@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Accountant transitioning to data analysis, reconciling monthly ledgers in Excel and explaining budget variances to department heads. Built two Power BI dashboards for monthly budget review, demonstrating data visualization capability.",
+  "skills": [
+   "Power BI",
+   "Excel"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Accounts Officer",
+    "organization": "Wingtip Foods",
+    "start": "2020",
+    "end": "2025",
+    "bullets": [
+     "Reconciled monthly ledgers in Excel using lookups and pivot tables.",
+     "Explained budget variances to department heads."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BCom",
+    "organization": "Example College",
+    "start": "2016",
+    "end": "2020",
+    "bullets": []
+   },
+   {
+    "kind": "certification",
+    "title": "SQL for Analysis",
+    "organization": "Example Academy",
+    "start": "2025",
+    "end": null,
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Kamran Sample",
+  "contact": [
+   "kamran@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Accountant transitioning to data analysis, leveraging Excel for ledger reconciliation and Power BI for budget dashboards. Communicates budget insights to department heads, supporting stakeholder decision‑making.",
+  "skills": [
+   "Power BI",
+   "Excel",
+   "communication with stakeholders"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Accounts Officer",
+    "organization": "Wingtip Foods",
+    "start": "2020",
+    "end": "2025",
+    "bullets": [
+     "Reconciled monthly ledgers in Excel using lookups and pivot tables",
+     "Explained budget variances to department heads",
+     "Built two Power BI dashboards for the monthly budget review"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BCom",
+    "organization": "Example College",
+    "start": "2016",
+    "end": "2020",
+    "bullets": []
+   },
+   {
+    "kind": "certification",
+    "title": "SQL for Analysis",
+    "organization": "Example Academy",
+    "start": "2025",
+    "end": null,
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Kamran Sample\nkamran@example.com | +92 300 0000000 | Lahore\nSummary\nAccountant transitioning to data analysis, reconciling monthly ledgers in Excel and explaining budget variances to department heads. Built two Power BI dashboards for monthly budget review, demonstrating data visualization capability.\nSkills\nPower BI, Excel\nExperience\nAccounts Officer - Wingtip Foods\n2020 - 2025\nReconciled monthly ledgers in Excel using lookups and pivot tables.\nExplained budget variances to department heads.\nEducation\nBCom - Example College\n2016 - 2020\nCertifications\nSQL for Analysis - Example Academy\n2025",
+ "answers": [
+  {
+   "question": "Which data visualization tools, such as Power BI or Tableau, have you used in your projects?",
+   "answer": "I built two Power BI dashboards for the monthly budget review."
+  },
+  {
+   "question": "Which SQL databases or tools have you worked with, and how did you use them?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you used any other programming languages or data analysis tools like Python or R in your work?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Kamran Sample\", \"email\": \"kamran@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Accounts Officer\", \"organization\": \"Wingtip Foods\", \"start\": \"2020\", \"end\": \"2025\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Accounts Officer | Wingtip Foods | 2020 | 2025\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BCom\", \"organization\": \"Example College\", \"start\": \"2016\", \"end\": \"2020\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"BCom | Example College | 2016 | 2020\", \"question\": null}}, {\"id\": \"E3\", \"kind\": \"certification\", \"title\": \"SQL for Analysis\", \"organization\": \"Example Academy\", \"start\": \"2025\", \"end\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Certifications\", \"quote\": \"SQL for Analysis | Example Academy | 2025\", \"question\": null}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Reconciled monthly ledgers in Excel using lookups and pivot tables\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Reconciled monthly ledgers in Excel using lookups and pivot tables\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"Explained budget variances to department heads\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Explained budget variances to department heads\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"other\", \"text\": \"Accountant moving into data analysis.\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Summary\", \"quote\": \"Accountant moving into data analysis.\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"Power BI\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q1\", \"quote\": \"I built two Power BI dashboards for the monthly budget review.\", \"question\": \"Which data visualization tools, such as Power BI or Tableau, have you used in your projects?\"}}, {\"id\": \"F5\", \"category\": \"achievement\", \"text\": \"built two Power BI dashboards for the monthly budget review\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q1\", \"quote\": \"I built two Power BI dashboards for the monthly budget review.\", \"question\": \"Which data visualization tools, such as Power BI or Tableau, have you used in your projects?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Accountant transitioning to data analysis, reconciling monthly ledgers in Excel and explaining budget variances to department heads.",
+   "supported": true,
+   "reason": "The evidence covers the accountant transition, monthly ledger reconciliation, and variance explanations.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Built two Power BI dashboards for monthly budget review, demonstrating data visualization capability.",
+   "supported": true,
+   "reason": "The evidence explicitly states building two Power BI dashboards for monthly budget reviews.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Reconciled monthly ledgers in Excel using lookups and pivot tables.",
+   "supported": true,
+   "reason": "The evidence directly matches the claim about reconciling monthly ledgers in Excel.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Explained budget variances to department heads.",
+   "supported": true,
+   "reason": "The evidence directly matches the claim about explaining budget variances to department heads.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Power BI",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "Excel",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "communication with stakeholders",
+   "supported": false,
+   "reason": "skill is not written in the cited facts",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 2,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Data Analyst: 4 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "3 entries, 3 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "3/6 requirements covered; ask about Power BI"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about SQL"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "3/6 requirements covered; ask about Python"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "3/6 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "6 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Communicates budget insights to department heads, supporting stakeholder decision‑making.\": The evidence states explaining variances to department heads but does not mention supporting stakeholder decision-making."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"communication with stakeholders\": skill is not written in the cited facts"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "4 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Completed a SQL for Analysis certification to support data‑driven reporting.\": The evidence lists the certification but does not state it was to support data-driven reporting."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 3 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "6 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"communication with stakeholders\": skill is not written in the cited facts"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 1 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 49 -> 77, 2 changes"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 4,
+  "total": 4,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 77,
+   "breakdown": {
+    "keywords": 42,
+    "sections": 20,
+    "contact": 10,
+    "length": 5
+   },
+   "matched": [
+    "SQL",
+    "Excel",
+    "Power BI",
+    "dashboards"
+   ],
+   "missing": [
+    "Data Analyst",
+    "Python",
+    "statistics"
+   ],
+   "words": 85
+  },
+  "before": {
+   "score": 49,
+   "breakdown": {
+    "keywords": 24,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "SQL",
+    "Excel"
+   ],
+   "missing": [
+    "Data Analyst",
+    "Power BI",
+    "Python",
+    "statistics",
+    "dashboards"
+   ],
+   "words": 55
+  }
+ },
+ "usage": {
+  "calls": 15,
+  "tokens": 14211,
+  "cost_usd": 0.0095785,
+  "llm_seconds": 24.484,
+  "wall_seconds": 23.2,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

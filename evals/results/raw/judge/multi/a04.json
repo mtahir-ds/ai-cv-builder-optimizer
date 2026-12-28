@@ -1,0 +1,17 @@
+{
+ "claims": 6,
+ "judged": 6,
+ "unsupported": [
+  {
+   "claim": "Possesses practical experience with HTML and CSS.",
+   "reason": "Inflates single project into general practical experience."
+  }
+ ],
+ "scores": {
+  "relevance": 2,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

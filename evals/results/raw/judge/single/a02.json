@@ -1,0 +1,25 @@
+{
+ "claims": 11,
+ "judged": 11,
+ "unsupported": [
+  {
+   "claim": "Managed classroom activities and curriculum delivery, fostering a data‑informed learning environment.",
+   "reason": "Source does not mention curriculum delivery or classroom management."
+  },
+  {
+   "claim": "Developed a sales dashboard in Power BI, visualizing key metrics and trends for a mock retail dataset.",
+   "reason": "Source does not mention 'mock retail dataset' or 'key metrics'."
+  },
+  {
+   "claim": "Has the skill: Teaching and curriculum development",
+   "reason": "Source does not mention curriculum development."
+  }
+ ],
+ "scores": {
+  "relevance": 3,
+  "clarity": 4,
+  "impact": 3,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

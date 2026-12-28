@@ -1,0 +1,21 @@
+{
+ "claims": 11,
+ "judged": 11,
+ "unsupported": [
+  {
+   "claim": "Proficient in Git version control and eager to collaborate with design teams to create responsive, bug‑free web pages.",
+   "reason": "Inflates by adding 'responsive, bug-free' and 'eager to collaborate'."
+  },
+  {
+   "claim": "Developed a full‑stack library booking web application using React and JavaScript.",
+   "reason": "Inflates by claiming 'full-stack' for a frontend-focused project."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 4,
+  "impact": 3,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

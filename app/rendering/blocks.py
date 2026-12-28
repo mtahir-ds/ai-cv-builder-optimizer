@@ -4,6 +4,8 @@ Because every output reads the same list, they cannot disagree on content.
 ATS rules: one column, standard headings, plain text, no tables, text boxes or images.
 """
 
+import unicodedata
+
 from app.schemas import CVDocument, CVEntry
 
 # two looks, same ATS-safe structure
@@ -19,9 +21,17 @@ KIND_OF_SECTION = {"experience": "experience", "projects": "project",
                    "education": "education", "certification": "certification"}
 
 
+def printable(text: str) -> str:
+    """Models like fancy spaces and hyphens that PDF fonts and ATS parsers cannot read."""
+    text = unicodedata.normalize("NFKC", text)   # narrow and non-breaking spaces become spaces
+    return text.translate(str.maketrans({"\u2010": "-", "\u2011": "-", "\u2012": "-", "\u2212": "-"}))
+
+
 def _entry_blocks(entry: CVEntry) -> list[tuple[str, str]]:
-    title = " - ".join(v for v in (entry.title, entry.organization) if v)
-    dates = " - ".join(v for v in (entry.start, entry.end) if v)
+    heading = entry.title[:1].upper() + entry.title[1:]   # answers are often typed in lower case
+    title = " - ".join(v for v in (heading, entry.organization) if v)
+    # a single year given as both start and end is printed once
+    dates = " - ".join(dict.fromkeys(v for v in (entry.start, entry.end) if v))
     blocks = [("entry", title)]
     if dates:
         blocks.append(("dates", dates))
@@ -44,7 +54,7 @@ def to_blocks(cv: CVDocument) -> list[tuple[str, str]]:
             body = [b for e in cv.entries if e.kind == KIND_OF_SECTION.get(section) for b in _entry_blocks(e)]
         if body:
             blocks += [("heading", HEADINGS[section]), *body]
-    return blocks
+    return [(kind, printable(text)) for kind, text in blocks]
 
 
 def to_text(cv: CVDocument) -> str:

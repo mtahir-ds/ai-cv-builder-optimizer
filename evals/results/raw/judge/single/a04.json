@@ -1,0 +1,21 @@
+{
+ "claims": 7,
+ "judged": 7,
+ "unsupported": [
+  {
+   "claim": "Designed and implemented a responsive portfolio website using HTML5 and CSS3.",
+   "reason": "Inflates 'small page' to 'responsive website' and adds HTML5/CSS3."
+  },
+  {
+   "claim": "Created layout and styling from scratch to showcase projects and contact information.",
+   "reason": "Invents specific content (projects, contact info) not mentioned in source."
+  }
+ ],
+ "scores": {
+  "relevance": 2,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

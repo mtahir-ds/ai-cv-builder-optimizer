@@ -1,0 +1,57 @@
+{
+ "document": {
+  "full_name": "Junaid Stub",
+  "contact": [
+   "junaid@example.com",
+   "+92 306 7777777",
+   "Quetta"
+  ],
+  "summary": "Freelance Python developer since 2024 with hands‑on experience building applications using Python and SQLite. Seeking to grow as a backend developer by applying core programming skills and learning modern API frameworks and cloud tools.",
+  "skills": [
+   "Python",
+   "SQLite"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Freelance Python Developer",
+    "organization": null,
+    "start": "2024",
+    "end": null,
+    "bullets": [
+     "Developed Python scripts and small applications for various clients.",
+     "Implemented data storage and retrieval using SQLite databases."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "Software Engineering (incomplete)",
+    "organization": "Example Institute",
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Completed coursework in software development fundamentals."
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Junaid Stub\njunaid@example.com | +92 306 7777777 | Quetta\nSummary\nFreelance Python developer since 2024 with hands‑on experience building applications using Python and SQLite. Seeking to grow as a backend developer by applying core programming skills and learning modern API frameworks and cloud tools.\nSkills\nPython, SQLite\nExperience\nFreelance Python Developer\n2024\nDeveloped Python scripts and small applications for various clients.\nImplemented data storage and retrieval using SQLite databases.\nEducation\nSoftware Engineering (incomplete) - Example Institute\nCompleted coursework in software development fundamentals.",
+ "usage": {
+  "calls": 1,
+  "tokens": 1282,
+  "cost_usd": 0.00035204999999999996,
+  "llm_seconds": 0.94,
+  "wall_seconds": 0.9,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

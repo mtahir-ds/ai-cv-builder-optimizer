@@ -1,0 +1,271 @@
+{
+ "document": {
+  "full_name": "Iqra Fixture",
+  "contact": [
+   "iqra@example.com",
+   "+92 305 6666666",
+   "Lahore"
+  ],
+  "summary": "Coordinated operational activities by scheduling 12 events each quarter, delivering weekly status reports in Excel, and leading Monday planning meetings.",
+  "skills": [
+   "Excel"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Operations Assistant",
+    "organization": "Alpine Events",
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Scheduled 12 events each quarter",
+     "Prepared and sent weekly status reports to clients using Excel",
+     "Ran the Monday planning meeting"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BBA",
+    "organization": "Example Business School",
+    "start": "2017",
+    "end": "2021",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Iqra Fixture",
+  "contact": [
+   "iqra@example.com",
+   "+92 305 6666666",
+   "Lahore"
+  ],
+  "summary": "Coordinated operational activities by scheduling 12 events each quarter, delivering weekly status reports in Excel, and leading Monday planning meetings.",
+  "skills": [
+   "Excel"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Operations Assistant",
+    "organization": "Alpine Events",
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Scheduled 12 events each quarter",
+     "Prepared and sent weekly status reports to clients using Excel",
+     "Ran the Monday planning meeting"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BBA",
+    "organization": "Example Business School",
+    "start": "2017",
+    "end": "2021",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Iqra Fixture\niqra@example.com | +92 305 6666666 | Lahore\nSummary\nCoordinated operational activities by scheduling 12 events each quarter, delivering weekly status reports in Excel, and leading Monday planning meetings.\nSkills\nExcel\nExperience\nOperations Assistant - Alpine Events\nScheduled 12 events each quarter\nPrepared and sent weekly status reports to clients using Excel\nRan the Monday planning meeting\nEducation\nBBA - Example Business School\n2017 - 2021",
+ "answers": [
+  {
+   "question": "To start your CV: what is your full name, email, phone number and city?",
+   "answer": "My name is Iqra Fixture, email iqra@example.com, phone +92 305 6666666, city Lahore."
+  },
+  {
+   "question": "What was your most recent job title and employer?",
+   "answer": "My most recent job title is Operations Assistant at Alpine Events."
+  },
+  {
+   "question": "What were the dates of your employment at Alpine Events, and what were your main responsibilities there?",
+   "answer": "I have been employed at Alpine Events since Mar 2021, and my main responsibilities include scheduling 12 events each quarter, sending weekly status reports to clients in Excel, and running the Monday planning meeting."
+  },
+  {
+   "question": "Have you worked with Agile methodologies in any of your roles?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you used Jira or any other project tracking tools in your past roles?",
+   "answer": "I have used Trello, not Jira."
+  },
+  {
+   "question": "What is your educational background, including any degrees or certifications?",
+   "answer": "I have a BBA from Example Business School, 2017 to 2021."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Iqra Fixture\", \"email\": \"iqra@example.com\", \"phone\": \"+92 305 6666666\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Operations Assistant\", \"organization\": \"Alpine Events\", \"start\": null, \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"Operations Assistant | Alpine Events\", \"question\": \"What was your most recent job title and employer?\"}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BBA\", \"organization\": \"Example Business School\", \"start\": \"2017\", \"end\": \"2021\", \"source\": {\"origin\": \"interview\", \"location\": \"Q6\", \"quote\": \"BBA | Example Business School | 2017 | 2021\", \"question\": \"What is your educational background, including any degrees or certifications?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"skill\", \"text\": \"Excel\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I have been employed at Alpine Events since Mar 2021, and my main responsibilities include scheduling 12 events each quarter, sending weekly status reports to clients in Excel, and running the Monday planning meeting.\", \"question\": \"What were the dates of your employment at Alpine Events, and what were your main responsibilities there?\"}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"scheduling 12 events each quarter\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I have been employed at Alpine Events since Mar 2021, and my main responsibilities include scheduling 12 events each quarter, sending weekly status reports to clients in Excel, and running the Monday planning meeting.\", \"question\": \"What were the dates of your employment at Alpine Events, and what were your main responsibilities there?\"}}, {\"id\": \"F3\", \"category\": \"responsibility\", \"text\": \"sending weekly status reports to clients in Excel\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I have been employed at Alpine Events since Mar 2021, and my main responsibilities include scheduling 12 events each quarter, sending weekly status reports to clients in Excel, and running the Monday planning meeting.\", \"question\": \"What were the dates of your employment at Alpine Events, and what were your main responsibilities there?\"}}, {\"id\": \"F4\", \"category\": \"responsibility\", \"text\": \"running the Monday planning meeting\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I have been employed at Alpine Events since Mar 2021, and my main responsibilities include scheduling 12 events each quarter, sending weekly status reports to clients in Excel, and running the Monday planning meeting.\", \"question\": \"What were the dates of your employment at Alpine Events, and what were your main responsibilities there?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Coordinated operational activities by scheduling 12 events each quarter, delivering weekly status reports in Excel, and leading Monday planning meetings.",
+   "supported": true,
+   "reason": "The evidence directly supports coordinating operational activities through scheduling, weekly Excel reports, and leading meetings.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Scheduled 12 events each quarter",
+   "supported": true,
+   "reason": "The evidence states scheduling 12 events each quarter.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Prepared and sent weekly status reports to clients using Excel",
+   "supported": true,
+   "reason": "The evidence states sending weekly status reports to clients in Excel.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-2",
+   "text": "Ran the Monday planning meeting",
+   "supported": true,
+   "reason": "The evidence states running the Monday planning meeting.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Excel",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 0,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Project Coordinator: 4 must-have requirements"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/6 requirements covered; ask about contact details"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/6 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/6 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about Agile"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about Jira"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 0 new items, rejected 1"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about education"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "5 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 52/100"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 4,
+  "total": 4,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 52,
+   "breakdown": {
+    "keywords": 22,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "scheduling",
+    "Excel"
+   ],
+   "missing": [
+    "Project Coordinator",
+    "stakeholder communication",
+    "reporting",
+    "Agile",
+    "Jira"
+   ],
+   "words": 67
+  }
+ },
+ "usage": {
+  "calls": 15,
+  "tokens": 11628,
+  "cost_usd": 0.0092986,
+  "llm_seconds": 18.74,
+  "wall_seconds": 20.5,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

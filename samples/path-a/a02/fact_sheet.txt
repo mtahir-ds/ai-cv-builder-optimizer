@@ -1,0 +1,8 @@
+My name is Bushra Sample, email bushra@example.com, phone +92 301 2222222, city Lahore.
+I was a Mathematics Teacher at City Model School from 2019 to 2024.
+I tracked student marks in Excel with pivot tables for 180 students.
+I presented term results to parents and the principal.
+I completed the certificate Data Analytics Fundamentals from Example Academy in 2025.
+In that course I built a sales dashboard in Power BI as a project.
+I learned basic SQL: select, join and group by.
+I have a BSc Mathematics from Example University, 2015 to 2019.

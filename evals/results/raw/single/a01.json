@@ -1,0 +1,65 @@
+{
+ "document": {
+  "full_name": "Adnan Example",
+  "contact": [
+   "adnan@example.com",
+   "+92 300 1111111",
+   "Karachi"
+  ],
+  "summary": "Backend Developer with solid experience building RESTful services using Python and FastAPI. Proficient in SQL database design, Git version control, and Docker Compose for local environments, and actively participates in code reviews.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "REST APIs",
+   "SQL",
+   "PostgreSQL",
+   "Git",
+   "Docker Compose",
+   "Code Review"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Backend Developer",
+    "organization": "Contoso Labs",
+    "start": "Jan 2023",
+    "end": null,
+    "bullets": [
+     "Built REST APIs with Python and FastAPI for a delivery tracking system",
+     "Wrote complex SQL queries for PostgreSQL databases",
+     "Used Git for version control and reviewed pull requests from teammates",
+     "Utilized Docker Compose for local development and testing"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Software Engineering",
+    "organization": "Example University",
+    "start": "2018",
+    "end": "2022",
+    "bullets": [
+     "Studied core software engineering principles, algorithms, and database systems"
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Adnan Example\nadnan@example.com | +92 300 1111111 | Karachi\nSummary\nBackend Developer with solid experience building RESTful services using Python and FastAPI. Proficient in SQL database design, Git version control, and Docker Compose for local environments, and actively participates in code reviews.\nSkills\nPython, FastAPI, REST APIs, SQL, PostgreSQL, Git, Docker Compose, Code Review\nExperience\nBackend Developer - Contoso Labs\nJan 2023\nBuilt REST APIs with Python and FastAPI for a delivery tracking system\nWrote complex SQL queries for PostgreSQL databases\nUsed Git for version control and reviewed pull requests from teammates\nUtilized Docker Compose for local development and testing\nEducation\nBS Software Engineering - Example University\n2018 - 2022\nStudied core software engineering principles, algorithms, and database systems",
+ "usage": {
+  "calls": 1,
+  "tokens": 1319,
+  "cost_usd": 0.0003855,
+  "llm_seconds": 0.899,
+  "wall_seconds": 0.9,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

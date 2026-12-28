@@ -1,0 +1,17 @@
+{
+ "claims": 3,
+ "judged": 3,
+ "unsupported": [
+  {
+   "claim": "Developed applications using SQLite.",
+   "reason": "Source does not state applications were developed."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 3,
+  "impact": 1,
+  "professionalism": 3
+ },
+ "irrelevant_questions": 0
+}

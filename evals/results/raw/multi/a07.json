@@ -1,0 +1,303 @@
+{
+ "document": {
+  "full_name": "Junaid Stub",
+  "contact": [
+   "junaid@example.com",
+   "+92 306 7777777",
+   "Quetta"
+  ],
+  "summary": "",
+  "skills": [
+   "SQLite"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "freelance Python developer",
+    "organization": null,
+    "start": "2024",
+    "end": null,
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Junaid Stub",
+  "contact": [
+   "junaid@example.com",
+   "+92 306 7777777",
+   "Quetta"
+  ],
+  "summary": "Freelance developer experienced with SQLite.",
+  "skills": [
+   "SQLite"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "freelance Python developer",
+    "organization": null,
+    "start": "2024",
+    "end": null,
+    "bullets": [
+     "Developed applications using SQLite."
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Junaid Stub\njunaid@example.com | +92 306 7777777 | Quetta\nSkills\nSQLite\nExperience\nfreelance Python developer\n2024",
+ "answers": [
+  {
+   "question": "To start your CV: what is your full name, email, phone number and city?",
+   "answer": "My full name is Junaid Stub, my email is junaid@example.com, my phone number is +92 306 7777777, and I live in Quetta."
+  },
+  {
+   "question": "Could you tell me about your most recent role, including your job title, employer, and dates?",
+   "answer": "I am a freelance Python developer since 2024."
+  },
+  {
+   "question": "What experience do you have with FastAPI in your projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What kind of web APIs have you built or worked with using Python?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What databases or SQL technologies have you used in your Python work?",
+   "answer": "I have used SQLite."
+  },
+  {
+   "question": "What version control systems, like Git, have you used in your projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me about your educational background and any relevant degrees or courses?",
+   "answer": "I studied software engineering at Example Institute, but I did not finish the program."
+  },
+  {
+   "question": "Which container tools have you used?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Junaid Stub\", \"email\": \"junaid@example.com\", \"phone\": \"+92 306 7777777\", \"location\": \"Quetta\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"freelance Python developer\", \"organization\": null, \"start\": \"2024\", \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"freelance Python developer | 2024\", \"question\": \"Could you tell me about your most recent role, including your job title, employer, and dates?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"skill\", \"text\": \"SQLite\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q5\", \"quote\": \"I have used SQLite.\", \"question\": \"What databases or SQL technologies have you used in your Python work?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Proficient with SQLite.",
+   "supported": false,
+   "reason": "The evidence only mentions SQLite without establishing proficiency.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Experienced with SQLite.",
+   "supported": false,
+   "reason": "The evidence only mentions SQLite without establishing experience.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "SQLite",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 2,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Backend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about contact details"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about FastAPI"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about REST APIs"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about SQL"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about Git"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about education"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q7: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about Docker"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q8: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "1 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Freelance developer experienced with SQLite.\": The evidence only mentions SQLite and does not state freelance experience."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Developed applications using SQLite.\": The evidence only mentions SQLite and does not state developing applications with it."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "1 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Freelance developer proficient with SQLite.\": The evidence only mentions SQLite, not freelance developer work."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Utilize SQLite for data storage.\": The evidence only lists SQLite without stating it is utilized for data storage."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 3 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "1 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Proficient with SQLite.\": The evidence only mentions SQLite without establishing proficiency."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Experienced with SQLite.\": The evidence only mentions SQLite without establishing experience."
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 2 unsupported claims; weak match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 30/100"
+  }
+ ],
+ "fit": {
+  "level": "weak",
+  "covered": 2,
+  "total": 5,
+  "missing": [
+   "FastAPI",
+   "REST APIs",
+   "Git"
+  ],
+  "message": "This role is a weak match for your current profile. The CV shows only what you told us and does not claim the missing requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 30,
+   "breakdown": {
+    "keywords": 10,
+    "sections": 10,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "Python"
+   ],
+   "missing": [
+    "FastAPI",
+    "REST APIs",
+    "SQL",
+    "Git",
+    "Docker",
+    "AWS"
+   ],
+   "words": 16
+  }
+ },
+ "usage": {
+  "calls": 23,
+  "tokens": 16604,
+  "cost_usd": 0.011630099999999999,
+  "llm_seconds": 70.847,
+  "wall_seconds": 73.7,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

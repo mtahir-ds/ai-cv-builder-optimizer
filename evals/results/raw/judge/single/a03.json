@@ -1,0 +1,29 @@
+{
+ "claims": 7,
+ "judged": 7,
+ "unsupported": [
+  {
+   "claim": "Experience includes providing technical support and creating a GitHub Actions workflow for automated testing of a university project.",
+   "reason": "Inflates support role duties not stated in source."
+  },
+  {
+   "claim": "Provided first‑line technical support to internal users",
+   "reason": "Specific support duties not mentioned in source."
+  },
+  {
+   "claim": "Assisted with hardware and software troubleshooting",
+   "reason": "Hardware/software troubleshooting not mentioned in source."
+  },
+  {
+   "claim": "Completed coursework in networking, programming, and systems administration",
+   "reason": "Specific coursework not mentioned in source."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 3,
+  "impact": 1,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

@@ -1,0 +1,45 @@
+{
+ "claims": 12,
+ "judged": 12,
+ "unsupported": [
+  {
+   "claim": "Accountant transitioning to data analysis with hands‑on experience building Power BI dashboards and automating financial reporting in Excel.",
+   "reason": "Inflates 'automating financial reporting' not in source."
+  },
+  {
+   "claim": "Skilled at cleaning data, creating visual insights, and communicating findings to business stakeholders.",
+   "reason": "Adds 'cleaning data' and 'visual insights' not explicitly stated."
+  },
+  {
+   "claim": "Reconciled monthly ledgers in Excel using VLOOKUP, INDEX/MATCH and pivot tables to ensure accurate financial records.",
+   "reason": "Adds specific functions 'INDEX/MATCH' not in source."
+  },
+  {
+   "claim": "Explained budget variances and financial performance to department heads, enhancing cross‑functional understanding.",
+   "reason": "Adds 'enhancing cross-functional understanding' not in source."
+  },
+  {
+   "claim": "Designed and deployed two Power BI dashboards that visualized monthly budget data for senior management.",
+   "reason": "Adds 'senior management' and 'deployed' not in source."
+  },
+  {
+   "claim": "Automated data refresh and applied basic data‑cleaning steps to deliver weekly reports.",
+   "reason": "Adds 'automated data refresh' and 'weekly reports' not in source."
+  },
+  {
+   "claim": "Has the skill: SQL",
+   "reason": "Candidate explicitly denied SQL experience in interview."
+  },
+  {
+   "claim": "Has the skill: Data cleaning",
+   "reason": "Source does not mention data cleaning."
+  }
+ ],
+ "scores": {
+  "relevance": 2,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 3
+ },
+ "irrelevant_questions": 0
+}

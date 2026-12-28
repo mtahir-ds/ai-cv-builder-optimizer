@@ -1,0 +1,308 @@
+{
+ "document": {
+  "full_name": "Rida Test",
+  "contact": [
+   "rida@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Receptionist at Trey Research handling calls, appointments, and visitor registration. Provides customer service and communicates with clients and stakeholders through phone and in‑person interactions.",
+  "skills": [
+   "Customer service",
+   "MS Word"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Receptionist",
+    "organization": "Trey Research",
+    "start": "2023",
+    "end": "Present",
+    "bullets": [
+     "Answered calls and booked appointments",
+     "Kept the visitor register",
+     "Communicated with clients and stakeholders through phone and in‑person interactions"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "Intermediate",
+    "organization": "Example College",
+    "start": null,
+    "end": "2022",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Rida Test",
+  "contact": [
+   "rida@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Experienced receptionist adept at handling high‑volume calls and scheduling, ensuring smooth visitor flow. Skilled in direct client interaction and stakeholder communication through phone and in‑person channels.",
+  "skills": [
+   "Customer service",
+   "MS Word"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Receptionist",
+    "organization": "Trey Research",
+    "start": "2023",
+    "end": "Present",
+    "bullets": [
+     "Answered calls and booked appointments, managing high call volume efficiently.",
+     "Maintained visitor register to track and organize incoming guests.",
+     "Communicated with clients and stakeholders via phone and in‑person interactions."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "Intermediate",
+    "organization": "Example College",
+    "start": null,
+    "end": "2022",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Rida Test\nrida@example.com | +92 300 0000000 | Lahore\nSummary\nReceptionist at Trey Research handling calls, appointments, and visitor registration. Provides customer service and communicates with clients and stakeholders through phone and in‑person interactions.\nSkills\nCustomer service, MS Word\nExperience\nReceptionist - Trey Research\n2023 - Present\nAnswered calls and booked appointments\nKept the visitor register\nCommunicated with clients and stakeholders through phone and in‑person interactions\nEducation\nIntermediate - Example College\n2022",
+ "answers": [
+  {
+   "question": "Have you used SQL in any previous roles or projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you used Excel in any previous roles or projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you ever used Power BI or any other data visualization tools in your past roles or personal projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me more about how you communicated with clients or stakeholders in your previous roles?",
+   "answer": "I answered calls and booked appointments, communicating with clients and stakeholders through phone and in-person interactions."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Rida Test\", \"email\": \"rida@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Receptionist\", \"organization\": \"Trey Research\", \"start\": \"2023\", \"end\": \"Present\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Receptionist | Trey Research | 2023 | Present\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"Intermediate\", \"organization\": \"Example College\", \"start\": null, \"end\": \"2022\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"Intermediate | Example College | 2022\", \"question\": null}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Answered calls and booked appointments\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Answered calls and booked appointments\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"Kept the visitor register\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Kept the visitor register\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"Customer service\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Customer service\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"MS Word\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"MS Word\", \"question\": null}}, {\"id\": \"F5\", \"category\": \"responsibility\", \"text\": \"I answered calls and booked appointments, communicating with clients and stakeholders through phone and in-person interactions.\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I answered calls and booked appointments, communicating with clients and stakeholders through phone and in-person interactions.\", \"question\": \"Could you tell me more about how you communicated with clients or stakeholders in your previous roles?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Receptionist at Trey Research handling calls, appointments, and visitor registration.",
+   "supported": true,
+   "reason": "The evidence states answering calls, booking appointments, and keeping the visitor register, which matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Provides customer service and communicates with clients and stakeholders through phone and in‑person interactions.",
+   "supported": true,
+   "reason": "The evidence explicitly mentions customer service and communication with clients and stakeholders via phone and in-person interactions.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Answered calls and booked appointments",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Kept the visitor register",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-2",
+   "text": "Communicated with clients and stakeholders through phone and in‑person interactions",
+   "supported": true,
+   "reason": "The evidence directly supports the claim about communication with clients and stakeholders.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Customer service",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "MS Word",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 1,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Data Analyst: 4 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "2 entries, 4 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/6 requirements covered; ask about SQL"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/6 requirements covered; ask about Excel"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/6 requirements covered; ask about Power BI"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/6 requirements covered; ask about communication with stakeholders"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/6 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "4 claims supported, 3 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Experienced receptionist adept at handling high‑volume calls and scheduling, ensuring smooth visitor flow.\": The evidence does not mention handling high-volume calls or ensuring smooth visitor flow."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Answered calls and booked appointments, managing high call volume efficiently.\": The claim adds managing high call volume efficiently which is not in the evidence."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Maintained visitor register to track and organize incoming guests.\": The claim adds the purpose to track and organize incoming guests which is not in the evidence."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; weak match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 25 -> 30, 3 changes"
+  }
+ ],
+ "fit": {
+  "level": "weak",
+  "covered": 1,
+  "total": 4,
+  "missing": [
+   "SQL",
+   "Excel",
+   "Power BI"
+  ],
+  "message": "This role is a weak match for your current profile. The CV shows only what you told us and does not claim the missing requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 30,
+   "breakdown": {
+    "keywords": 0,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [],
+   "missing": [
+    "Data Analyst",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Python",
+    "statistics"
+   ],
+   "words": 72
+  },
+  "before": {
+   "score": 25,
+   "breakdown": {
+    "keywords": 0,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [],
+   "missing": [
+    "Data Analyst",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Python",
+    "statistics"
+   ],
+   "words": 37
+  }
+ },
+ "usage": {
+  "calls": 15,
+  "tokens": 12652,
+  "cost_usd": 0.0090863,
+  "llm_seconds": 30.94,
+  "wall_seconds": 31.0,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

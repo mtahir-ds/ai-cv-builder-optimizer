@@ -1,0 +1,21 @@
+{
+ "claims": 10,
+ "judged": 10,
+ "unsupported": [
+  {
+   "claim": "Proficient in HTML, CSS, JavaScript, React, and Git.",
+   "reason": "CV lists Git only in interview, not skills."
+  },
+  {
+   "claim": "Has the skill: Git",
+   "reason": "Git not listed in CV skills section."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 5,
+  "impact": 3,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

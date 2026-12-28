@@ -1,0 +1,6 @@
+My name is Hamza Mock, email hamza@example.com, phone +92 304 5555555, city Peshawar.
+I graduated with a BS Computer Science from Example University in 2026.
+My final year project was a library booking website built with React and JavaScript.
+I wrote the HTML and CSS for all pages of that website.
+I use Git and GitHub for my projects.
+I have no paid work experience.

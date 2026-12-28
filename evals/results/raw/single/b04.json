@@ -1,0 +1,70 @@
+{
+ "document": {
+  "full_name": "Mahnoor Mock",
+  "contact": [
+   "mahnoor@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Detail‑oriented Office Coordinator with proven experience scheduling meetings, communicating with managers and volunteers, and preparing cost reports. Strong Excel and Outlook skills ready to support project coordination and risk tracking.",
+  "skills": [
+   "Scheduling",
+   "Stakeholder communication",
+   "Reporting",
+   "Excel",
+   "Outlook"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Office Coordinator",
+    "organization": "Humongous Insurance",
+    "start": "2018",
+    "end": "2020",
+    "bullets": [
+     "Scheduled meetings for three managers, ensuring timely coordination across teams.",
+     "Maintained communication with stakeholders to confirm agenda and attendance.",
+     "Prepared and delivered regular reports on meeting outcomes and action items."
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Volunteer Event Lead",
+    "organization": "Community Library",
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Planned and executed a book fair, coordinating volunteers and venue logistics.",
+     "Tracked event costs and reported financial summary to the organizing committee."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BA English",
+    "organization": "Example University",
+    "start": "2017",
+    "end": null,
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Mahnoor Mock\nmahnoor@example.com | +92 300 0000000 | Lahore\nSummary\nDetail‑oriented Office Coordinator with proven experience scheduling meetings, communicating with managers and volunteers, and preparing cost reports. Strong Excel and Outlook skills ready to support project coordination and risk tracking.\nSkills\nScheduling, Stakeholder communication, Reporting, Excel, Outlook\nExperience\nOffice Coordinator - Humongous Insurance\n2018 - 2020\nScheduled meetings for three managers, ensuring timely coordination across teams.\nMaintained communication with stakeholders to confirm agenda and attendance.\nPrepared and delivered regular reports on meeting outcomes and action items.\nVolunteer Event Lead - Community Library\nPlanned and executed a book fair, coordinating volunteers and venue logistics.\nTracked event costs and reported financial summary to the organizing committee.\nEducation\nBA English - Example University\n2017",
+ "usage": {
+  "calls": 1,
+  "tokens": 1230,
+  "cost_usd": 0.00039104999999999994,
+  "llm_seconds": 0.762,
+  "wall_seconds": 0.8,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "document": {
+  "full_name": "Laiba Demo",
+  "contact": [
+   "laiba@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Junior Developer with hands‑on experience deploying a student project on AWS EC2 and implementing CI/CD pipelines using GitHub Actions. Eager to grow DevOps expertise and contribute to infrastructure design.",
+  "skills": [
+   "AWS",
+   "GitHub Actions",
+   "Git",
+   "JavaScript",
+   "Node.js"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Junior Developer",
+    "organization": "Tailspin Toys",
+    "start": "Jun 2025",
+    "end": "Present",
+    "bullets": [
+     "Fixed bugs in a Node.js service.",
+     "Added a GitHub Actions job that runs tests, introducing basic CI/CD automation."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2021",
+    "end": "2025",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Laiba Demo\nlaiba@example.com | +92 300 0000000 | Lahore\nSummary\nJunior Developer with hands‑on experience deploying a student project on AWS EC2 and implementing CI/CD pipelines using GitHub Actions. Eager to grow DevOps expertise and contribute to infrastructure design.\nSkills\nAWS, GitHub Actions, Git, JavaScript, Node.js\nExperience\nJunior Developer - Tailspin Toys\nJun 2025 - Present\nFixed bugs in a Node.js service.\nAdded a GitHub Actions job that runs tests, introducing basic CI/CD automation.\nEducation\nBS Computer Science - Example University\n2021 - 2025",
+ "usage": {
+  "calls": 1,
+  "tokens": 1427,
+  "cost_usd": 0.00037335000000000005,
+  "llm_seconds": 0.636,
+  "wall_seconds": 0.6,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

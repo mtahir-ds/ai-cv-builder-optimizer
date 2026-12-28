@@ -1,0 +1,11 @@
+Saad Example
+saad@example.com | +92 300 0000000 | Lahore
+Projects
+Recipe Finder
+- Built a React app that searches recipes from a public API
+Quiz Game
+- Wrote the game logic in JavaScript
+Education
+BS Computer Science, Example University, 2022 - 2026
+Skills
+React, JavaScript, HTML, CSS

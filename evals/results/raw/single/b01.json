@@ -1,0 +1,59 @@
+{
+ "document": {
+  "full_name": "Sara Example",
+  "contact": [
+   "sara@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Mid‑level backend developer with proven experience building Python/FastAPI REST APIs and writing pytest unit tests. Skilled in SQL, Git, and Docker containerization, ready to design, test and review APIs for Northwind Software.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "REST APIs",
+   "SQL",
+   "Git",
+   "Docker"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Software Developer",
+    "organization": "Contoso Traders",
+    "start": "Mar 2023",
+    "end": "Present",
+    "bullets": [
+     "Built REST APIs in Python and FastAPI for an invoicing app",
+     "Wrote unit tests with pytest"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2019",
+    "end": "2023",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Sara Example\nsara@example.com | +92 300 0000000 | Lahore\nSummary\nMid‑level backend developer with proven experience building Python/FastAPI REST APIs and writing pytest unit tests. Skilled in SQL, Git, and Docker containerization, ready to design, test and review APIs for Northwind Software.\nSkills\nPython, FastAPI, REST APIs, SQL, Git, Docker\nExperience\nSoftware Developer - Contoso Traders\nMar 2023 - Present\nBuilt REST APIs in Python and FastAPI for an invoicing app\nWrote unit tests with pytest\nEducation\nBS Computer Science - Example University\n2019 - 2023",
+ "usage": {
+  "calls": 1,
+  "tokens": 1231,
+  "cost_usd": 0.00037904999999999997,
+  "llm_seconds": 0.951,
+  "wall_seconds": 1.0,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

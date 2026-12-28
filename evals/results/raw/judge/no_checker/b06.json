@@ -1,0 +1,17 @@
+{
+ "claims": 16,
+ "judged": 16,
+ "unsupported": [
+  {
+   "claim": "Built a service using FastAPI and works regularly with SQL and Git.",
+   "reason": "Source does not state working regularly with SQL and Git."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 5,
+  "impact": 4,
+  "professionalism": 5
+ },
+ "irrelevant_questions": 0
+}

@@ -1,0 +1,55 @@
+{
+ "document": {
+  "full_name": "Rida Test",
+  "contact": [
+   "rida@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Detail‑oriented receptionist with experience handling client communications and administrative tasks. Proven ability to manage appointments, maintain visitor records, and provide reliable customer service.",
+  "skills": [
+   "Customer service",
+   "MS Word"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Receptionist",
+    "organization": "Trey Research",
+    "start": "2023",
+    "end": "Present",
+    "bullets": [
+     "Answered calls and booked appointments, communicating with clients and stakeholders via phone and in‑person interactions",
+     "Maintained the visitor register and ensured accurate record‑keeping"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "Intermediate",
+    "organization": "Example College",
+    "start": "2022",
+    "end": null,
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Rida Test\nrida@example.com | +92 300 0000000 | Lahore\nSummary\nDetail‑oriented receptionist with experience handling client communications and administrative tasks. Proven ability to manage appointments, maintain visitor records, and provide reliable customer service.\nSkills\nCustomer service, MS Word\nExperience\nReceptionist - Trey Research\n2023 - Present\nAnswered calls and booked appointments, communicating with clients and stakeholders via phone and in‑person interactions\nMaintained the visitor register and ensured accurate record‑keeping\nEducation\nIntermediate - Example College\n2022",
+ "usage": {
+  "calls": 1,
+  "tokens": 1147,
+  "cost_usd": 0.00031065,
+  "llm_seconds": 0.585,
+  "wall_seconds": 0.6,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

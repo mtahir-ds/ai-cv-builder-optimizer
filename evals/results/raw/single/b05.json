@@ -1,0 +1,57 @@
+{
+ "document": {
+  "full_name": "Nabeel Fixture",
+  "contact": [
+   "nabeel@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Enthusiastic junior frontend developer with hands‑on experience updating HTML and CSS and adding JavaScript form validation during a web internship. Eager to contribute to Litware’s web pages and collaborate with the design team.",
+  "skills": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Git"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Web Intern",
+    "organization": "Wide World Importers",
+    "start": "Jul 2025",
+    "end": "Dec 2025",
+    "bullets": [
+     "Updated HTML and CSS for the company website",
+     "Added form validation in JavaScript"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Software Engineering",
+    "organization": "Example University",
+    "start": "2022",
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Nabeel Fixture\nnabeel@example.com | +92 300 0000000 | Lahore\nSummary\nEnthusiastic junior frontend developer with hands‑on experience updating HTML and CSS and adding JavaScript form validation during a web internship. Eager to contribute to Litware’s web pages and collaborate with the design team.\nSkills\nHTML, CSS, JavaScript, Git\nExperience\nWeb Intern - Wide World Importers\nJul 2025 - Dec 2025\nUpdated HTML and CSS for the company website\nAdded form validation in JavaScript\nEducation\nBS Software Engineering - Example University\n2022 - 2026",
+ "usage": {
+  "calls": 1,
+  "tokens": 1191,
+  "cost_usd": 0.000342,
+  "llm_seconds": 0.636,
+  "wall_seconds": 0.6,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

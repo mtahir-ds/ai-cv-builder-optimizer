@@ -1,0 +1,29 @@
+{
+ "claims": 7,
+ "judged": 7,
+ "unsupported": [
+  {
+   "claim": "Experienced receptionist adept at handling high‑volume calls and scheduling, ensuring smooth visitor flow.",
+   "reason": "Inflates volume and flow management not in source."
+  },
+  {
+   "claim": "Skilled in direct client interaction and stakeholder communication through phone and in‑person channels.",
+   "reason": "Inflates 'skilled' and 'stakeholder' beyond source facts."
+  },
+  {
+   "claim": "Answered calls and booked appointments, managing high call volume efficiently.",
+   "reason": "Adds 'high call volume' and 'efficiently' not stated."
+  },
+  {
+   "claim": "Maintained visitor register to track and organize incoming guests.",
+   "reason": "Adds 'track and organize' purpose not in source."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 4,
+  "impact": 1,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

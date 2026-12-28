@@ -1,0 +1,69 @@
+{
+ "document": {
+  "full_name": "Saad Example",
+  "contact": [
+   "saad@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Enthusiastic junior frontend developer with solid experience building interactive web applications using React, JavaScript, HTML, and CSS. Consistently uses Git for version control and collaborates effectively with design teams to deliver functional pages.",
+  "skills": [
+   "React",
+   "JavaScript",
+   "HTML",
+   "CSS",
+   "Git"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "Recipe Finder",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Developed a responsive React application that queries a public API to search and display recipes",
+     "Implemented UI components with HTML and CSS for a clean user experience"
+    ]
+   },
+   {
+    "kind": "project",
+    "title": "Quiz Game",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Wrote core game logic in vanilla JavaScript",
+     "Handled user interactions and dynamic content updates without external libraries"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2022",
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Saad Example\nsaad@example.com | +92 300 0000000 | Lahore\nSummary\nEnthusiastic junior frontend developer with solid experience building interactive web applications using React, JavaScript, HTML, and CSS. Consistently uses Git for version control and collaborates effectively with design teams to deliver functional pages.\nSkills\nReact, JavaScript, HTML, CSS, Git\nProjects\nRecipe Finder\nDeveloped a responsive React application that queries a public API to search and display recipes\nImplemented UI components with HTML and CSS for a clean user experience\nQuiz Game\nWrote core game logic in vanilla JavaScript\nHandled user interactions and dynamic content updates without external libraries\nEducation\nBS Computer Science - Example University\n2022 - 2026",
+ "usage": {
+  "calls": 1,
+  "tokens": 1260,
+  "cost_usd": 0.0003951,
+  "llm_seconds": 0.751,
+  "wall_seconds": 0.8,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

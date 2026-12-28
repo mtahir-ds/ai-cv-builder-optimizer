@@ -1,0 +1,349 @@
+{
+ "document": {
+  "full_name": "Adnan Example",
+  "contact": [
+   "adnan@example.com",
+   "+92 300 1111111",
+   "Karachi"
+  ],
+  "summary": "Developed REST APIs using Python and FastAPI and authored PostgreSQL queries for a delivery tracking system. Reviewed pull requests and utilized Git for version control while employing Docker Compose for local development.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "SQL",
+   "PostgreSQL",
+   "Git",
+   "Docker Compose"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Backend Developer",
+    "organization": "Contoso Labs",
+    "start": "Jan 2023",
+    "end": null,
+    "bullets": [
+     "Built REST APIs with Python and FastAPI for a delivery tracking system.",
+     "Wrote SQL queries for PostgreSQL databases.",
+     "Reviewed pull requests from teammates.",
+     "Used Docker Compose for local development environments."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Software Engineering",
+    "organization": "Example University",
+    "start": "2018",
+    "end": "2022",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Adnan Example",
+  "contact": [
+   "adnan@example.com",
+   "+92 300 1111111",
+   "Karachi"
+  ],
+  "summary": "Backend Developer building REST APIs with Python and FastAPI and writing PostgreSQL queries. Reviewed pull requests and used Git for version control while supporting teammates.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "SQL",
+   "PostgreSQL",
+   "Git",
+   "Docker Compose"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Backend Developer",
+    "organization": "Contoso Labs",
+    "start": "Jan 2023",
+    "end": null,
+    "bullets": [
+     "Built REST APIs with Python and FastAPI for a delivery tracking system.",
+     "Wrote SQL queries for PostgreSQL.",
+     "Reviewed pull requests from two teammates.",
+     "Used Git for version control.",
+     "Utilized Docker Compose for local development."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Software Engineering",
+    "organization": "Example University",
+    "start": "2018",
+    "end": "2022",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Adnan Example\nadnan@example.com | +92 300 1111111 | Karachi\nSummary\nDeveloped REST APIs using Python and FastAPI and authored PostgreSQL queries for a delivery tracking system. Reviewed pull requests and utilized Git for version control while employing Docker Compose for local development.\nSkills\nPython, FastAPI, SQL, PostgreSQL, Git, Docker Compose\nExperience\nBackend Developer - Contoso Labs\nJan 2023\nBuilt REST APIs with Python and FastAPI for a delivery tracking system.\nWrote SQL queries for PostgreSQL databases.\nReviewed pull requests from teammates.\nUsed Docker Compose for local development environments.\nEducation\nBS Software Engineering - Example University\n2018 - 2022",
+ "answers": [
+  {
+   "question": "To start your CV: what is your full name, email, phone number and city?",
+   "answer": "My name is Adnan Example, email adnan@example.com, phone +92 300 1111111, city Karachi."
+  },
+  {
+   "question": "Could you tell me about your most recent work experience, including your job title, employer, and what you did?",
+   "answer": "I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL."
+  },
+  {
+   "question": "Which version control systems have you used in your projects?",
+   "answer": "I use Git and review pull requests from two teammates."
+  },
+  {
+   "question": "Have you worked with container tools like Docker in your projects?",
+   "answer": "I have used Docker Compose for local development."
+  },
+  {
+   "question": "Have you had any experience working with cloud services such as AWS?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me about your educational background, including your degree, institution, and graduation year?",
+   "answer": "I have a BS Software Engineering from Example University, 2018 to 2022."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Adnan Example\", \"email\": \"adnan@example.com\", \"phone\": \"+92 300 1111111\", \"location\": \"Karachi\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Backend Developer\", \"organization\": \"Contoso Labs\", \"start\": \"Jan 2023\", \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"Backend Developer | Contoso Labs | Jan 2023\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did?\"}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BS Software Engineering\", \"organization\": \"Example University\", \"start\": \"2018\", \"end\": \"2022\", \"source\": {\"origin\": \"interview\", \"location\": \"Q6\", \"quote\": \"BS Software Engineering | Example University | 2018 | 2022\", \"question\": \"Could you tell me about your educational background, including your degree, institution, and graduation year?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"built REST APIs with Python and FastAPI for a delivery tracking system\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did?\"}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"write SQL queries for PostgreSQL\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did?\"}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"Python\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did?\"}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"FastAPI\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did?\"}}, {\"id\": \"F5\", \"category\": \"skill\", \"text\": \"SQL\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did?\"}}, {\"id\": \"F6\", \"category\": \"skill\", \"text\": \"PostgreSQL\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I am a Backend Developer at Contoso Labs since Jan 2023, where I built REST APIs with Python and FastAPI for a delivery tracking system and write SQL queries for PostgreSQL.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did?\"}}, {\"id\": \"F7\", \"category\": \"skill\", \"text\": \"Git\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I use Git and review pull requests from two teammates.\", \"question\": \"Which version control systems have you used in your projects?\"}}, {\"id\": \"F8\", \"category\": \"responsibility\", \"text\": \"review pull requests from two teammates\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I use Git and review pull requests from two teammates.\", \"question\": \"Which version control systems have you used in your projects?\"}}, {\"id\": \"F9\", \"category\": \"skill\", \"text\": \"Docker Compose\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I have used Docker Compose for local development.\", \"question\": \"Have you worked with container tools like Docker in your projects?\"}}, {\"id\": \"F10\", \"category\": \"other\", \"text\": \"used Docker Compose for local development\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I have used Docker Compose for local development.\", \"question\": \"Have you worked with container tools like Docker in your projects?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Developed REST APIs using Python and FastAPI and authored PostgreSQL queries for a delivery tracking system.",
+   "supported": true,
+   "reason": "The evidence confirms building REST APIs with Python and FastAPI for a delivery system and writing PostgreSQL queries.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Reviewed pull requests and utilized Git for version control while employing Docker Compose for local development.",
+   "supported": true,
+   "reason": "The evidence supports reviewing pull requests, using Git, and using Docker Compose for local development.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Built REST APIs with Python and FastAPI for a delivery tracking system.",
+   "supported": true,
+   "reason": "The evidence directly supports building REST APIs with Python and FastAPI for a delivery tracking system.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Wrote SQL queries for PostgreSQL databases.",
+   "supported": true,
+   "reason": "The evidence states writing SQL queries for PostgreSQL.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-2",
+   "text": "Reviewed pull requests from teammates.",
+   "supported": true,
+   "reason": "The evidence confirms reviewing pull requests from teammates.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-3",
+   "text": "Used Docker Compose for local development environments.",
+   "supported": true,
+   "reason": "The evidence confirms using Docker Compose for local development.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Python",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "FastAPI",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "SQL",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-3",
+   "text": "PostgreSQL",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-4",
+   "text": "Git",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-5",
+   "text": "Docker Compose",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 1,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Backend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about contact details"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/7 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 7 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; ask about Git"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about Docker"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "6/7 requirements covered; ask about AWS"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "6/7 requirements covered; ask about education"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "6/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "11 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Backend Developer building REST APIs with Python and FastAPI and writing PostgreSQL queries.\": The evidence does not state the job title Backend Developer."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Reviewed pull requests and used Git for version control while supporting teammates.\": The evidence does not mention supporting teammates."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "12 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 90/100"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 5,
+  "total": 5,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 90,
+   "breakdown": {
+    "keywords": 55,
+    "sections": 20,
+    "contact": 10,
+    "length": 5
+   },
+   "matched": [
+    "Python",
+    "FastAPI",
+    "REST APIs",
+    "SQL",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "AWS"
+   ],
+   "words": 98
+  }
+ },
+ "usage": {
+  "calls": 17,
+  "tokens": 16731,
+  "cost_usd": 0.01243145,
+  "llm_seconds": 19.973,
+  "wall_seconds": 22.7,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

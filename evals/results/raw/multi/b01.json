@@ -1,0 +1,318 @@
+{
+ "document": {
+  "full_name": "Sara Example",
+  "contact": [
+   "sara@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developed REST APIs using Python and FastAPI for an invoicing application and implemented unit tests with pytest.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "SQL",
+   "Git",
+   "Docker Compose"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Software Developer",
+    "organization": "Contoso Traders",
+    "start": "Mar 2023",
+    "end": "Present",
+    "bullets": [
+     "Built REST APIs in Python and FastAPI for an invoicing app",
+     "Wrote unit tests with pytest",
+     "Used Docker Compose to run the invoicing app locally"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2019",
+    "end": "2023",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "projects",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Sara Example",
+  "contact": [
+   "sara@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developed REST APIs in Python using FastAPI for an invoicing application. Wrote unit tests with pytest to ensure code reliability.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "SQL",
+   "Git",
+   "Docker Compose"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Software Developer",
+    "organization": "Contoso Traders",
+    "start": "Mar 2023",
+    "end": "Present",
+    "bullets": [
+     "Built REST APIs in Python and FastAPI for an invoicing app.",
+     "Wrote unit tests with pytest."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2019",
+    "end": "2023",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Sara Example\nsara@example.com | +92 300 0000000 | Lahore\nSummary\nDeveloped REST APIs using Python and FastAPI for an invoicing application and implemented unit tests with pytest.\nSkills\nPython, FastAPI, SQL, Git, Docker Compose\nExperience\nSoftware Developer - Contoso Traders\nMar 2023 - Present\nBuilt REST APIs in Python and FastAPI for an invoicing app\nWrote unit tests with pytest\nUsed Docker Compose to run the invoicing app locally\nEducation\nBS Computer Science - Example University\n2019 - 2023",
+ "answers": [
+  {
+   "question": "Have you worked with Docker or any other containerization tools in your recent projects?",
+   "answer": "I used Docker Compose to run the invoicing app locally."
+  },
+  {
+   "question": "Have you had the opportunity to work with AWS or any other cloud services in your roles?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Sara Example\", \"email\": \"sara@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Software Developer\", \"organization\": \"Contoso Traders\", \"start\": \"Mar 2023\", \"end\": \"Present\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Software Developer | Contoso Traders | Mar 2023 | Present\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BS Computer Science\", \"organization\": \"Example University\", \"start\": \"2019\", \"end\": \"2023\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"BS Computer Science | Example University | 2019 | 2023\", \"question\": null}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Built REST APIs in Python and FastAPI for an invoicing app\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Built REST APIs in Python and FastAPI for an invoicing app\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"Wrote unit tests with pytest\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Wrote unit tests with pytest\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"Python\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Python\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"FastAPI\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"FastAPI\", \"question\": null}}, {\"id\": \"F5\", \"category\": \"skill\", \"text\": \"SQL\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"SQL\", \"question\": null}}, {\"id\": \"F6\", \"category\": \"skill\", \"text\": \"Git\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Git\", \"question\": null}}, {\"id\": \"F7\", \"category\": \"skill\", \"text\": \"Docker Compose\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q1\", \"quote\": \"I used Docker Compose to run the invoicing app locally.\", \"question\": \"Have you worked with Docker or any other containerization tools in your recent projects?\"}}, {\"id\": \"F8\", \"category\": \"other\", \"text\": \"used Docker Compose to run the invoicing app locally\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q1\", \"quote\": \"I used Docker Compose to run the invoicing app locally.\", \"question\": \"Have you worked with Docker or any other containerization tools in your recent projects?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Developed REST APIs using Python and FastAPI for an invoicing application and implemented unit tests with pytest.",
+   "supported": true,
+   "reason": "The evidence explicitly confirms building REST APIs with Python and FastAPI for an invoicing app and writing unit tests with pytest.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Utilized Docker Compose to run the application locally, supporting development workflows.",
+   "supported": false,
+   "reason": "The evidence does not mention supporting development workflows.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Built REST APIs in Python and FastAPI for an invoicing app",
+   "supported": true,
+   "reason": "The evidence matches the claim exactly.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Wrote unit tests with pytest",
+   "supported": true,
+   "reason": "The evidence matches the claim exactly.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-2",
+   "text": "Used Docker Compose to run the invoicing app locally",
+   "supported": true,
+   "reason": "The evidence supports using Docker Compose to run the invoicing app locally.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Python",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "FastAPI",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "SQL",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-3",
+   "text": "Git",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-4",
+   "text": "Docker Compose",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 2,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Backend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "2 entries, 6 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about Docker"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "6/7 requirements covered; ask about AWS"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "6/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "8 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Wrote unit tests with pytest to ensure code reliability.\": The evidence does not mention ensuring code reliability."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Software Developer at Contoso Traders building REST APIs with Python and FastAPI and writing unit tests with pytest.\": The evidence does not state the job title of Software Developer at Contoso Traders."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 3 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "9 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Utilized Docker Compose to run the application locally, supporting development workflows.\": The evidence does not mention supporting development workflows."
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 1 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 75 -> 85, 1 changes"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 5,
+  "total": 5,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 85,
+   "breakdown": {
+    "keywords": 55,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "Python",
+    "FastAPI",
+    "REST APIs",
+    "SQL",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "AWS"
+   ],
+   "words": 79
+  },
+  "before": {
+   "score": 75,
+   "breakdown": {
+    "keywords": 50,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "Python",
+    "FastAPI",
+    "REST APIs",
+    "SQL",
+    "Git"
+   ],
+   "missing": [
+    "Docker",
+    "AWS"
+   ],
+   "words": 50
+  }
+ },
+ "usage": {
+  "calls": 13,
+  "tokens": 12799,
+  "cost_usd": 0.00880745,
+  "llm_seconds": 18.496,
+  "wall_seconds": 18.9,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "claims": 8,
+ "judged": 8,
+ "unsupported": [
+  {
+   "claim": "Enthusiastic junior frontend developer with hands‑on experience updating HTML and CSS and adding JavaScript form validation during a web internship.",
+   "reason": "Adds 'enthusiastic' and 'junior' not in source."
+  },
+  {
+   "claim": "Eager to contribute to Litware’s web pages and collaborate with the design team.",
+   "reason": "Adds specific intent to join Litware not in source."
+  }
+ ],
+ "scores": {
+  "relevance": 3,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

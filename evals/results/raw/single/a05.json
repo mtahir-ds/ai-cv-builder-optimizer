@@ -1,0 +1,61 @@
+{
+ "document": {
+  "full_name": "Hamza Mock",
+  "contact": [
+   "hamza@example.com",
+   "+92 304 5555555",
+   "Peshawar"
+  ],
+  "summary": "Junior frontend developer with hands‑on experience building a library booking website using React, JavaScript, HTML and CSS. Proficient in Git version control and eager to collaborate with design teams to create responsive, bug‑free web pages.",
+  "skills": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "React",
+   "Git"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Library Booking Website (Project)",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Developed a full‑stack library booking web application using React and JavaScript.",
+     "Created all page layouts and styling with HTML and CSS.",
+     "Managed source code and collaboration with Git and GitHub."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "B.S. Computer Science",
+    "organization": "Example University",
+    "start": null,
+    "end": "2026",
+    "bullets": [
+     "Completed coursework in software development and web technologies."
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Hamza Mock\nhamza@example.com | +92 304 5555555 | Peshawar\nSummary\nJunior frontend developer with hands‑on experience building a library booking website using React, JavaScript, HTML and CSS. Proficient in Git version control and eager to collaborate with design teams to create responsive, bug‑free web pages.\nSkills\nHTML, CSS, JavaScript, React, Git\nExperience\nLibrary Booking Website (Project)\nDeveloped a full‑stack library booking web application using React and JavaScript.\nCreated all page layouts and styling with HTML and CSS.\nManaged source code and collaboration with Git and GitHub.\nEducation\nB.S. Computer Science - Example University\n2026\nCompleted coursework in software development and web technologies.",
+ "usage": {
+  "calls": 1,
+  "tokens": 1361,
+  "cost_usd": 0.00040754999999999996,
+  "llm_seconds": 0.764,
+  "wall_seconds": 0.8,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

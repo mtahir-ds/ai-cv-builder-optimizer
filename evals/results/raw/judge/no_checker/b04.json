@@ -1,0 +1,17 @@
+{
+ "claims": 6,
+ "judged": 6,
+ "unsupported": [
+  {
+   "claim": "Proficient in Excel for data management.",
+   "reason": "Inflates skill level; source lists Excel but not proficiency."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 5,
+  "impact": 3,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

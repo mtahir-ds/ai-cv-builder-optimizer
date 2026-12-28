@@ -1,0 +1,324 @@
+{
+ "document": {
+  "full_name": "Saad Example",
+  "contact": [
+   "saad@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developed a React recipe finder and a JavaScript quiz game, applying core web technologies. Experienced with React, JavaScript, HTML, CSS, and Git.",
+  "skills": [
+   "React",
+   "JavaScript",
+   "HTML",
+   "CSS",
+   "Git"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "Recipe Finder",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Built a React app that searches recipes from a public API"
+    ]
+   },
+   {
+    "kind": "project",
+    "title": "Quiz Game",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Wrote the game logic in JavaScript"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2022",
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "projects",
+   "experience",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Saad Example",
+  "contact": [
+   "saad@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developed a React‑based recipe finder that queries a public API. Implemented JavaScript game logic for a quiz game. Proficient in HTML, CSS, JavaScript, React, and Git.",
+  "skills": [
+   "React",
+   "JavaScript",
+   "HTML",
+   "CSS",
+   "Git"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "Recipe Finder",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Built a React app that searches recipes from a public API."
+    ]
+   },
+   {
+    "kind": "project",
+    "title": "Quiz Game",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Wrote the game logic in JavaScript."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2022",
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Saad Example\nsaad@example.com | +92 300 0000000 | Lahore\nSummary\nDeveloped a React recipe finder and a JavaScript quiz game, applying core web technologies. Experienced with React, JavaScript, HTML, CSS, and Git.\nSkills\nReact, JavaScript, HTML, CSS, Git\nProjects\nRecipe Finder\nBuilt a React app that searches recipes from a public API\nQuiz Game\nWrote the game logic in JavaScript\nEducation\nBS Computer Science - Example University\n2022 - 2026",
+ "answers": [
+  {
+   "question": "Have you used Git for version control in any of your projects?",
+   "answer": "I use Git for every project."
+  },
+  {
+   "question": "Have you had any experience using TypeScript in your projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you considered web accessibility principles when building your web pages?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Saad Example\", \"email\": \"saad@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"project\", \"title\": \"Recipe Finder\", \"organization\": null, \"start\": null, \"end\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Projects\", \"quote\": \"Recipe Finder\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"project\", \"title\": \"Quiz Game\", \"organization\": null, \"start\": null, \"end\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Projects\", \"quote\": \"Quiz Game\", \"question\": null}}, {\"id\": \"E3\", \"kind\": \"education\", \"title\": \"BS Computer Science\", \"organization\": \"Example University\", \"start\": \"2022\", \"end\": \"2026\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"BS Computer Science | Example University | 2022 | 2026\", \"question\": null}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Built a React app that searches recipes from a public API\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Projects\", \"quote\": \"Built a React app that searches recipes from a public API\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"Wrote the game logic in JavaScript\", \"entry_id\": \"E2\", \"source\": {\"origin\": \"cv\", \"location\": \"Projects\", \"quote\": \"Wrote the game logic in JavaScript\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"React\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"React\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"JavaScript\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"JavaScript\", \"question\": null}}, {\"id\": \"F5\", \"category\": \"skill\", \"text\": \"HTML\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"HTML\", \"question\": null}}, {\"id\": \"F6\", \"category\": \"skill\", \"text\": \"CSS\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"CSS\", \"question\": null}}, {\"id\": \"F7\", \"category\": \"skill\", \"text\": \"Git\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q1\", \"quote\": \"I use Git for every project.\", \"question\": \"Have you used Git for version control in any of your projects?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Developed a React recipe finder and a JavaScript quiz game, applying core web technologies.",
+   "supported": true,
+   "reason": "The evidence shows building a React recipe app and writing JavaScript game logic.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Experienced with React, JavaScript, HTML, CSS, and Git.",
+   "supported": true,
+   "reason": "The evidence lists React, JavaScript, HTML, CSS, and Git.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Built a React app that searches recipes from a public API",
+   "supported": true,
+   "reason": "The evidence matches the claim verbatim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E2-bullet-0",
+   "text": "Wrote the game logic in JavaScript",
+   "supported": true,
+   "reason": "The evidence matches the claim verbatim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "React",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "JavaScript",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "HTML",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-3",
+   "text": "CSS",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-4",
+   "text": "Git",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 1,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Junior Frontend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "3 entries, 6 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; ask about Git"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about TypeScript"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about accessibility"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "9 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Proficient in HTML, CSS, JavaScript, React, and Git.\": The evidence does not state proficiency in Git, only that it was asked about."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "9 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 65 -> 80, 2 changes"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 5,
+  "total": 5,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 80,
+   "breakdown": {
+    "keywords": 50,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Git"
+   ],
+   "missing": [
+    "TypeScript",
+    "accessibility"
+   ],
+   "words": 70
+  },
+  "before": {
+   "score": 65,
+   "breakdown": {
+    "keywords": 40,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React"
+   ],
+   "missing": [
+    "Git",
+    "TypeScript",
+    "accessibility"
+   ],
+   "words": 47
+  }
+ },
+ "usage": {
+  "calls": 13,
+  "tokens": 12539,
+  "cost_usd": 0.0093585,
+  "llm_seconds": 18.32,
+  "wall_seconds": 18.1,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "claims": 11,
+ "judged": 11,
+ "unsupported": [
+  {
+   "claim": "Developed and maintained Node.js services, fixing bugs and enhancing test automation with GitHub Actions.",
+   "reason": "Inflates role to 'developed and maintained' and adds 'enhancing'."
+  },
+  {
+   "claim": "Deployed applications on AWS EC2, demonstrating practical cloud deployment experience.",
+   "reason": "Inflates 'student project' to 'applications' and adds 'practical'."
+  },
+  {
+   "claim": "Has the skill: AWS",
+   "reason": "Not listed in CV skills section."
+  },
+  {
+   "claim": "Has the skill: AWS EC2",
+   "reason": "Not listed in CV skills section."
+  },
+  {
+   "claim": "Has the skill: GitHub Actions",
+   "reason": "Not listed in CV skills section."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

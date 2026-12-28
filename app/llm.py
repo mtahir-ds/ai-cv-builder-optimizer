@@ -5,6 +5,7 @@ model is a config change.
 """
 
 import asyncio
+import json
 import logging
 import time
 from dataclasses import dataclass
@@ -83,17 +84,22 @@ def _gemini_client() -> genai.Client:
 
 
 async def _call_groq(model: str, system: str, user: str, schema: type[BaseModel]) -> RawReply:
+    if model.startswith("openai/gpt-oss"):
+        # strict mode: the provider guarantees the shape. "low" effort saves free-tier tokens.
+        options = {"reasoning_effort": "low", "response_format": {
+            "type": "json_schema",
+            "json_schema": {"name": schema.__name__, "strict": True,
+                            "schema": strict_schema(schema.model_json_schema())}}}
+    else:
+        # other models only promise "some JSON", so the schema goes in the prompt
+        system += "\nReply with JSON matching this schema:\n" + json.dumps(schema.model_json_schema())
+        options = {"reasoning_effort": "none", "response_format": {"type": "json_object"}}
     reply = await _groq_client().chat.completions.create(
         model=model,
         # system = our rules; user = untrusted data (JD or CV text). Keeping them apart resists injection.
         messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
         temperature=get_settings().llm_temperature,
-        reasoning_effort="low",   # less hidden "thinking" = fewer tokens from the free quota
-        response_format={
-            "type": "json_schema",
-            "json_schema": {"name": schema.__name__, "strict": True,
-                            "schema": strict_schema(schema.model_json_schema())},
-        },
+        **options,
     )
     return RawReply(reply.choices[0].message.content or "",
                     reply.usage.prompt_tokens, reply.usage.completion_tokens)
