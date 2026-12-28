@@ -4,6 +4,7 @@ from typing import Annotated, Literal
 
 from fastapi import APIRouter, File, Form, Request, Response, UploadFile
 
+from app import telemetry
 from app.api.models import AnswerRequest, ErrorResponse, GenerateRequest, SessionView
 from app.config import get_settings
 from app.errors import FileTooLarge
@@ -38,6 +39,11 @@ async def read_upload(upload: UploadFile | None) -> Upload | None:
 @router.get("/health", tags=["system"], summary="Is the server alive?")
 async def health() -> dict:
     return {"status": "ok"}
+
+
+@router.get("/metrics", tags=["system"], summary="Latency, tokens, cost and error rate per agent and path")
+async def read_metrics() -> dict:
+    return await telemetry.metrics()
 
 
 @router.post("/sessions", status_code=201, tags=["sessions"],

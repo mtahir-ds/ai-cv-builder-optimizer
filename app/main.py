@@ -12,6 +12,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException
 
+from app import telemetry
 from app.api.routes import router
 from app.api.security import check_rate_limit
 from app.config import get_settings
@@ -35,10 +36,11 @@ def error_response(status: int, code: str, message: str, **extra) -> JSONRespons
 async def lifespan(app: FastAPI):
     """Open the database once at startup and close it at shutdown."""
     async with open_checkpointer() as (checkpointer, pool):
-        app.state.pool = pool
+        await telemetry.setup(pool)
         app.state.service = SessionService(build_graph(checkpointer), checkpointer)
         logger.info("started storage=%s", "postgres" if pool else "memory")
         yield
+        telemetry.shutdown()       # send any traces still waiting
 
 
 def create_app() -> FastAPI:

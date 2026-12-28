@@ -2,6 +2,7 @@
 
 import pytest
 
+from app import telemetry
 from app.agents import cv_parser, fact_checker, interviewer, job_analyst, writer
 from app.agents.interviewer import AnswerRecord, InterviewPlan
 from app.llm import LLMResult
@@ -9,6 +10,14 @@ from app.schemas import Claim, CVDraft, FactCheckReport, JobProfile
 
 EMPTY = dict(full_name=None, email=None, phone=None, location=None, links=[],
              entries=[], skill_facts=[], other_facts=[])
+
+
+@pytest.fixture(autouse=True)
+def no_external_monitoring(monkeypatch):
+    """Keep tests offline: no Langfuse, and a fresh in-memory metrics list."""
+    monkeypatch.setattr(telemetry, "_langfuse", lambda: None)
+    monkeypatch.setattr(telemetry, "_pool", None)
+    monkeypatch.setattr(telemetry, "_records", [])
 
 
 @pytest.fixture

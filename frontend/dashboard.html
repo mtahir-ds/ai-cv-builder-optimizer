@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitoring - AI CV Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Monitoring</h1><p>Every LLM call, by agent and by path</p><a href="/">Back to the app</a></header>
+  <main>
+    <div class="card"><h2>Total</h2><div class="table-wrap" id="total"></div></div>
+    <div class="card"><h2>By agent</h2><div class="table-wrap" id="by_agent"></div></div>
+    <div class="card"><h2>By path</h2><div class="table-wrap" id="by_path"></div></div>
+    <p class="hint">Cost is an estimate at paid list prices; the free tiers used here charge nothing.</p>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>

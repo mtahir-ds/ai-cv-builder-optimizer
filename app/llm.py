@@ -17,6 +17,7 @@ from groq import APIConnectionError, AsyncGroq
 from pydantic import BaseModel, ValidationError
 from tenacity import AsyncRetrying, retry_if_exception, stop_after_attempt, wait_random_exponential
 
+from app import telemetry
 from app.config import get_settings
 
 logger = logging.getLogger(__name__)
@@ -157,6 +158,7 @@ async def _ask(agent: str, model: str, system: str, user: str, schema: type[T]) 
     provider, model_name = model.split(":", 1)
     call = PROVIDERS[provider]
     started = time.perf_counter()
+    generation = telemetry.start_generation(agent, model)
 
     try:
         async for attempt in AsyncRetrying(
@@ -173,6 +175,8 @@ async def _ask(agent: str, model: str, system: str, user: str, schema: type[T]) 
     except LLMError:
         raise
     except Exception as exc:
+        elapsed = int((time.perf_counter() - started) * 1000)
+        await telemetry.record(agent, model, elapsed, 0, 0, ok=False, generation=generation)
         # Log only the error type: the message may contain CV text.
         # "from None" also stops that text appearing in the traceback.
         reason = f"{type(exc).__name__} status={_status_of(exc)}"
@@ -182,4 +186,6 @@ async def _ask(agent: str, model: str, system: str, user: str, schema: type[T]) 
     latency_ms = int((time.perf_counter() - started) * 1000)
     logger.info("llm_ok agent=%s model=%s latency_ms=%d in=%d out=%d",
                 agent, model, latency_ms, raw.input_tokens, raw.output_tokens)
+    await telemetry.record(agent, model, latency_ms, raw.input_tokens, raw.output_tokens,
+                           ok=True, generation=generation)
     return LLMResult(data, model, raw.input_tokens, raw.output_tokens, latency_ms)

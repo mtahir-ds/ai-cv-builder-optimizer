@@ -6,6 +6,7 @@ from contextlib import asynccontextmanager
 
 from langgraph.types import Command
 
+from app import telemetry
 from app.api.models import ProfileEdit, SessionView
 from app.ats import score_text
 from app.config import get_settings
@@ -128,7 +129,8 @@ class SessionService:
         activity = [{"agent": "Guardrails", "detail": f"removed {len(removed)} suspicious lines"}] if removed else []
         start = {"jd_text": jd, "cv_text": cv_text, "activity": activity}
         try:
-            await self._run(session_id, lambda c: self.graph.ainvoke(start, c))
+            path = "optimize" if cv_text else "build"
+            await self._run(session_id, path, "start", lambda c: self.graph.ainvoke(start, c))
         except LLMError as error:
             error.session_id = session_id      # the client can retry this session
             raise
@@ -137,17 +139,19 @@ class SessionService:
             raise
         return await self.view(session_id)
 
-    async def _run(self, session_id: str, step) -> None:
+    async def _run(self, session_id: str, path: str, action: str, step) -> None:
         async with self._exclusive(session_id):
-            await step(self._config(session_id))
+            with telemetry.traced(session_id, path, action):
+                await step(self._config(session_id))
 
     async def answer(self, session_id: str, text: str, finish: bool) -> SessionView:
-        if (await self.view(session_id)).status != "interviewing":
+        current = await self.view(session_id)
+        if current.status != "interviewing":
             raise Conflict("There is no open question in this session.")
         if finish:
-            await self._run(session_id, lambda c: self.graph.ainvoke(Command(resume={"finish": True}), c))
+            await self._run(session_id, current.path, "finish", lambda c: self.graph.ainvoke(Command(resume={"finish": True}), c))
         else:
-            await self._run(session_id, lambda c: resume_with_answer(self.graph, c, text))
+            await self._run(session_id, current.path, "answer", lambda c: resume_with_answer(self.graph, c, text))
         return await self.view(session_id)
 
     async def generate(self, session_id: str, edit: ProfileEdit | None) -> SessionView:
@@ -158,14 +162,16 @@ class SessionService:
         if edit:
             old = CandidateProfile.model_validate(current.profile)
             reply["profile"] = merge_edits(old, edit).model_dump()
-        await self._run(session_id, lambda c: self.graph.ainvoke(Command(resume=reply), c))
+        await self._run(session_id, current.path, "generate",
+                        lambda c: self.graph.ainvoke(Command(resume=reply), c))
         return await self.view(session_id)
 
     async def retry(self, session_id: str) -> SessionView:
         """Continue from the last checkpoint after a failed step."""
-        if (await self.view(session_id)).status != "stalled":
+        current = await self.view(session_id)
+        if current.status != "stalled":
             raise Conflict("This session has nothing to retry.")
-        await self._run(session_id, lambda c: self.graph.ainvoke(None, c))
+        await self._run(session_id, current.path, "retry", lambda c: self.graph.ainvoke(None, c))
         return await self.view(session_id)
 
     async def file(self, session_id: str, kind: str, template: str) -> bytes:
