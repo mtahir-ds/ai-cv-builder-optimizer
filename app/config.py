@@ -8,6 +8,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 # Short names for the two free models we use
 GROQ_GPT_OSS = "groq:openai/gpt-oss-120b"
 GEMINI_FLASH_LITE = "gemini:gemini-3.5-flash-lite"
+GROQ_GPT_OSS_SMALL = "groq:openai/gpt-oss-20b"
+GROQ_QWEN = "groq:qwen/qwen3.8-27b"
 
 
 class Settings(BaseSettings):
@@ -32,6 +34,11 @@ class Settings(BaseSettings):
     model_interviewer: str = GEMINI_FLASH_LITE
     model_writer: str = GROQ_GPT_OSS
     model_fact_checker: str = GEMINI_FLASH_LITE
+
+    # Used only by the evaluation (evals/)
+    model_single_agent: str = GROQ_GPT_OSS   # baseline: same model as the Writer, for a fair test
+    model_candidate: str = GROQ_GPT_OSS_SMALL
+    model_judge: str = GROQ_QWEN             # a third model family, independent of writer and checker
 
     # Used if the main model fails, e.g. its daily free quota is used up
     model_writer_fallback: str | None = GEMINI_FLASH_LITE
