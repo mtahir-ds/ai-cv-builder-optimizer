@@ -89,6 +89,12 @@ def add_to_profile(profile: CandidateProfile, raw: RawCV, text: str,
                              if (e.title, e.organization) == (title, organization)), None)
             if existing:
                 entry_id = existing.id
+                for field_name, value in (("start", start), ("end", end)):
+                    old = getattr(existing, field_name)
+                    if old and value and normalise(old) != normalise(value):
+                        # never pick silently: keep the first value and tell the user
+                        rejected.append(f"date conflict for {title}: kept {field_name} {old}, "
+                                        f"you also said {value}")
                 existing.start, existing.end = existing.start or start, existing.end or end
             else:
                 entry_id = f"E{len(profile.entries) + 1}"
