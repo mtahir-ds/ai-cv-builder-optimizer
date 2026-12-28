@@ -1,0 +1,7 @@
+# Send only what the image needs; secrets and local files must never enter it
+**
+!app/**
+!frontend/**
+!requirements.txt
+!run.py
+**/__pycache__
