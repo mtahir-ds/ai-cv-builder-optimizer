@@ -17,9 +17,12 @@ from app.agents.interviewer import plan_next, record_answer
 from app.agents.job_analyst import analyse_job
 from app.agents.writer import write_draft
 from app.assembly import build_document, fit_report
+from app.ats import score_text
+from app.changelog import build_changelog
 from app.config import get_settings
 from app.guardrails import check_answer
-from app.schemas import CandidateProfile, CVDraft, JobProfile
+from app.rendering import to_text
+from app.schemas import CandidateProfile, CVDocument, CVDraft, JobProfile
 
 
 class CVState(TypedDict, total=False):
@@ -39,6 +42,8 @@ class CVState(TypedDict, total=False):
     revisions: int                  # how many times the Writer has been sent back
     document: dict                  # the finished CV
     fit: dict
+    ats: dict                       # {"before": ... (Path B only), "after": ...}
+    changes: list[dict]             # change log (Path B only)
     # operator.add = new items are appended, and two parallel nodes can both write
     transcript: Annotated[list[dict], operator.add]
     activity: Annotated[list[dict], operator.add]   # shown in the Agent Activity panel
@@ -149,6 +154,21 @@ def finalize_node(state: CVState) -> dict:
             "activity": log("Assembler", f"removed {removed} unsupported claims; {fit['level']} match")}
 
 
+def score_node(state: CVState) -> dict:
+    """Plain code: ATS score, plus the change log when there was an original CV."""
+    job = JobProfile.model_validate(state["job"])
+    document = CVDocument.model_validate(state["document"])
+    ats = {"after": score_text(to_text(document), job)}
+    changes = []
+    detail = f"ATS score {ats['after']['score']}/100"
+    if state.get("cv_text"):
+        ats["before"] = score_text(state["cv_text"], job)
+        changes = build_changelog(CandidateProfile.model_validate(state["profile"]),
+                                  CVDraft.model_validate(state["draft"]), state["checks"], document, job)
+        detail = f"ATS score {ats['before']['score']} -> {ats['after']['score']}, {len(changes)} changes"
+    return {"ats": ats, "changes": changes, "activity": log("ATS Scorer", detail)}
+
+
 # ---------- Routing: plain functions that choose the next node ----------
 def route_start(state: CVState) -> list[str]:
     """Path B runs two agents in parallel; Path A needs only one."""
@@ -192,7 +212,9 @@ def build_graph(checkpointer: BaseCheckpointSaver):
     builder.add_edge("review", "write")
     builder.add_edge("write", "verify")
     builder.add_conditional_edges("verify", route_after_verify, ["write", "finalize"])  # the retry loop
-    builder.add_edge("finalize", END)
+    builder.add_node("score", score_node)
+    builder.add_edge("finalize", "score")
+    builder.add_edge("score", END)
     return builder.compile(checkpointer=checkpointer)
 
 
