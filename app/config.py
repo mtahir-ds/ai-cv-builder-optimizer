@@ -33,6 +33,9 @@ class Settings(BaseSettings):
     model_writer: str = GROQ_GPT_OSS
     model_fact_checker: str = GEMINI_FLASH_LITE
 
+    # Used if the main model fails, e.g. its daily free quota is used up
+    model_writer_fallback: str | None = GEMINI_FLASH_LITE
+
     # Reliability limits for every LLM call
     llm_timeout_seconds: float = 60.0
     llm_max_attempts: int = 4          # first try + 3 retries
@@ -56,6 +59,9 @@ class Settings(BaseSettings):
     def model_for(self, agent: str) -> str:
         """Return the "provider:model" string configured for an agent."""
         return getattr(self, f"model_{agent}")
+
+    def fallback_for(self, agent: str) -> str | None:
+        return getattr(self, f"model_{agent}_fallback", None)
 
 
 @lru_cache
