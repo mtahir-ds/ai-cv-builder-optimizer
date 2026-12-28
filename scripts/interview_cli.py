@@ -41,7 +41,7 @@ async def main() -> None:
             print("\n--- Profile to review ---")
             print(json.dumps(pause["profile"], indent=2))
             input("Press Enter to approve...")
-            state = await graph.ainvoke(Command(resume={}), config)
+            state = await graph.ainvoke(Command(resume={"approve": True}), config)
             continue
         print(f"\nQ{pause['number']}: {pause['question']}")
         text = input("> ")
@@ -52,6 +52,12 @@ async def main() -> None:
                 state = await resume_with_answer(graph, config, text)
         except AppError as error:
             print(f"{error.status_code}: {error.message}")   # the question stays open
+
+    for item in state["activity"][shown:]:
+        print(f"   [{item['agent']}] {item['detail']}")
+    print("\n--- Final CV ---")
+    print(json.dumps(state["document"], indent=2))
+    print(state["fit"]["message"])
 
 
 if __name__ == "__main__":

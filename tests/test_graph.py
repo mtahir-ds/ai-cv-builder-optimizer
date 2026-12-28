@@ -4,12 +4,12 @@ import pytest
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.types import Command
 
-from app.agents import cv_parser, interviewer, job_analyst
+from app.agents import cv_parser, fact_checker, interviewer, job_analyst, writer
 from app.agents.interviewer import AnswerRecord, Assessment, InterviewPlan, apply_limits, is_denied
 from app.errors import InvalidInput
 from app.graph import build_graph, resume_with_answer
 from app.llm import LLMResult
-from app.schemas import CandidateProfile, JobProfile
+from app.schemas import CandidateProfile, Claim, CVDraft, FactCheckReport, JobProfile
 
 EMPTY = dict(full_name=None, email=None, phone=None, location=None, links=[],
              entries=[], skill_facts=[], other_facts=[])
@@ -37,8 +37,21 @@ def fake_llm(monkeypatch):
             data = cv_parser.RawCV(**EMPTY)
         return LLMResult(data, "fake", 0, 0, 0)
 
-    for module in (job_analyst, cv_parser, interviewer):
-        monkeypatch.setattr(module, "generate_structured", fake)
+    original = fake
+
+    async def fake_all(agent, system, user, schema):
+        if schema is CVDraft:
+            calls["drafts"] = calls.get("drafts", 0) + 1
+            # a planted fabrication that the Writer keeps repeating
+            bad = Claim(text="Cut costs by 40%", fact_ids=["F1"])
+            data = CVDraft(summary=[bad], entry_bullets=[], skills=[], section_order=["skills"])
+            return LLMResult(data, "fake", 0, 0, 0)
+        if schema is FactCheckReport:
+            return LLMResult(FactCheckReport(verdicts=[]), "fake", 0, 0, 0)
+        return await original(agent, system, user, schema)
+
+    for module in (job_analyst, cv_parser, interviewer, writer, fact_checker):
+        monkeypatch.setattr(module, "generate_structured", fake_all)
     return calls
 
 
@@ -101,6 +114,18 @@ async def test_sessions_do_not_share_state(fake_llm):
     await graph.ainvoke({"jd_text": "job"}, second)
     await resume_with_answer(graph, first, "Python")
     assert (await graph.aget_state(second)).values["profile"]["facts"] == []
+
+
+async def test_writer_retries_are_limited_and_fabrication_is_removed(fake_llm):
+    graph, config = new_session()
+    await graph.ainvoke({"jd_text": "job"}, config)
+    await resume_with_answer(graph, config, "Python")
+    await graph.ainvoke(Command(resume={"finish": True}), config)
+    state = await graph.ainvoke(Command(resume={"approve": True}), config)
+
+    assert fake_llm["drafts"] == 3                       # first draft + 2 retries, then stop
+    assert "40%" not in str(state["document"])
+    assert state["document"]["skills"] == ["Python"]
 
 
 def test_a_match_without_evidence_becomes_missing():
