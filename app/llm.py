@@ -139,9 +139,21 @@ def _is_retryable(exc: BaseException) -> bool:
 
 
 async def generate_structured(agent: str, system: str, user: str, schema: type[T]) -> LLMResult[T]:
-    """Ask the agent's model for an answer shaped like `schema`, with timeout and retries."""
+    """Ask the agent's model for an answer shaped like `schema`; try the fallback if it fails."""
     settings = get_settings()
-    model = settings.model_for(agent)
+    model, fallback = settings.model_for(agent), settings.fallback_for(agent)
+    try:
+        return await _ask(agent, model, system, user, schema)
+    except LLMError:
+        if not fallback or fallback == model:
+            raise
+        logger.warning("llm_fallback agent=%s model=%s", agent, fallback)
+        return await _ask(agent, fallback, system, user, schema)
+
+
+async def _ask(agent: str, model: str, system: str, user: str, schema: type[T]) -> LLMResult[T]:
+    """One model, with timeout and retries."""
+    settings = get_settings()
     provider, model_name = model.split(":", 1)
     call = PROVIDERS[provider]
     started = time.perf_counter()

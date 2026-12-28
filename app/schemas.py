@@ -72,6 +72,7 @@ class Claim(BaseModel):
 
     text: str
     fact_ids: list[str] = Field(min_length=1)
+    why: str = ""                      # reason for the change, shown in the change log
 
 
 class EntryBullets(BaseModel):
@@ -95,3 +96,24 @@ class Verdict(BaseModel):
 
 class FactCheckReport(BaseModel):
     verdicts: list[Verdict]
+
+
+# ---------- The finished CV (built by code, then rendered) ----------
+class CVEntry(BaseModel):
+    kind: Literal["experience", "education", "certification", "project"]
+    title: str
+    organization: str | None = None
+    start: str | None = None
+    end: str | None = None
+    bullets: list[str] = Field(default_factory=list)
+
+
+class CVDocument(BaseModel):
+    """The single source for both PDF and DOCX, so they always match."""
+
+    full_name: str | None = None
+    contact: list[str] = Field(default_factory=list)
+    summary: str = ""
+    skills: list[str] = Field(default_factory=list)
+    entries: list[CVEntry] = Field(default_factory=list)
+    section_order: list[str] = Field(default_factory=list)

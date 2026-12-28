@@ -12,10 +12,14 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command, interrupt
 
 from app.agents.cv_parser import parse_profile
+from app.agents.fact_checker import check_draft
 from app.agents.interviewer import plan_next, record_answer
 from app.agents.job_analyst import analyse_job
+from app.agents.writer import write_draft
+from app.assembly import build_document, fit_report
+from app.config import get_settings
 from app.guardrails import check_answer
-from app.schemas import CandidateProfile, JobProfile
+from app.schemas import CandidateProfile, CVDraft, JobProfile
 
 
 class CVState(TypedDict, total=False):
@@ -29,6 +33,12 @@ class CVState(TypedDict, total=False):
     pending: dict | None            # the question waiting for an answer
     last_answer: str
     approved: bool
+    draft: dict                     # the Writer's latest attempt
+    first_draft: dict               # kept to measure what the Fact-Checker changes
+    checks: list[dict]              # verdicts for the latest draft
+    revisions: int                  # how many times the Writer has been sent back
+    document: dict                  # the finished CV
+    fit: dict
     # operator.add = new items are appended, and two parallel nodes can both write
     transcript: Annotated[list[dict], operator.add]
     activity: Annotated[list[dict], operator.add]   # shown in the Agent Activity panel
@@ -106,6 +116,39 @@ def review_node(state: CVState) -> dict:
             "activity": log("User", "approved the profile")}
 
 
+async def write_node(state: CVState) -> dict:
+    checks = state.get("checks", [])
+    rejected = [{"claim": c["text"], "reason": c["reason"]} for c in checks if not c["supported"]]
+    result = await write_draft(JobProfile.model_validate(state["job"]),
+                               CandidateProfile.model_validate(state["profile"]), rejected)
+    draft = result.data.model_dump()
+    revisions = state.get("revisions", -1) + 1
+    return {"draft": draft, "first_draft": state.get("first_draft") or draft, "revisions": revisions,
+            "activity": log("Writer", f"draft {revisions + 1} written with {result.model}")}
+
+
+async def verify_node(state: CVState) -> dict:
+    checks = await check_draft(CVDraft.model_validate(state["draft"]),
+                               CandidateProfile.model_validate(state["profile"]),
+                               JobProfile.model_validate(state["job"]))
+    bad = [c for c in checks if not c["supported"]]
+    entries = log("Fact-Checker", f"{len(checks) - len(bad)} claims supported, {len(bad)} rejected")
+    for check in bad:
+        entries += log("Fact-Checker", f'rejected "{check["text"]}": {check["reason"]}')
+    return {"checks": checks, "activity": entries}
+
+
+def finalize_node(state: CVState) -> dict:
+    """Plain code: unsupported claims are left out here for good."""
+    job = JobProfile.model_validate(state["job"])
+    document = build_document(CandidateProfile.model_validate(state["profile"]),
+                              CVDraft.model_validate(state["draft"]), state["checks"], job)
+    fit = fit_report(state.get("assessments", []), job)
+    removed = sum(not c["supported"] for c in state["checks"])
+    return {"document": document.model_dump(), "fit": fit,
+            "activity": log("Assembler", f"removed {removed} unsupported claims; {fit['level']} match")}
+
+
 # ---------- Routing: plain functions that choose the next node ----------
 def route_start(state: CVState) -> list[str]:
     """Path B runs two agents in parallel; Path A needs only one."""
@@ -118,6 +161,14 @@ def route_after_plan(state: CVState) -> str:
 
 def route_after_ask(state: CVState) -> str:
     return "record" if state.get("pending") else "review"
+
+
+def route_after_verify(state: CVState) -> str:
+    """Send the draft back while something is unsupported, but only a limited number of times."""
+    unsupported = any(not c["supported"] for c in state["checks"])
+    if unsupported and state["revisions"] < get_settings().max_fact_check_retries:
+        return "write"
+    return "finalize"
 
 
 def build_graph(checkpointer: BaseCheckpointSaver):
@@ -135,7 +186,13 @@ def build_graph(checkpointer: BaseCheckpointSaver):
     builder.add_conditional_edges("plan", route_after_plan, ["ask", "review"])
     builder.add_conditional_edges("ask", route_after_ask, ["record", "review"])
     builder.add_edge("record", "plan")        # the interview loop
-    builder.add_edge("review", END)           # the Writer is connected here in the next step
+    builder.add_node("write", write_node)
+    builder.add_node("verify", verify_node)
+    builder.add_node("finalize", finalize_node)
+    builder.add_edge("review", "write")
+    builder.add_edge("write", "verify")
+    builder.add_conditional_edges("verify", route_after_verify, ["write", "finalize"])  # the retry loop
+    builder.add_edge("finalize", END)
     return builder.compile(checkpointer=checkpointer)
 
 
