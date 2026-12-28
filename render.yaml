@@ -1,0 +1,15 @@
+# Render "Blueprint": the service is described in code. Secrets are typed into the dashboard.
+services:
+  - type: web
+    name: ai-cv-builder-optimizer
+    runtime: docker
+    plan: free
+    branch: main
+    healthCheckPath: /api/health
+    envVars:
+      - { key: GROQ_API_KEY, sync: false }
+      - { key: GEMINI_API_KEY, sync: false }
+      - { key: DATABASE_URL, sync: false }
+      - { key: LANGFUSE_PUBLIC_KEY, sync: false }
+      - { key: LANGFUSE_SECRET_KEY, sync: false }
+      - { key: LANGFUSE_HOST, sync: false }
