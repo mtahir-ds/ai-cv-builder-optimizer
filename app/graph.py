@@ -106,8 +106,11 @@ async def record_node(state: CVState) -> dict:
                                             pending["number"])
     added = count_items(updated) - count_items(profile)
     detail = f"Q{pending['number']}: recorded {added} new items"
-    if rejected:
-        detail += f", rejected {len(rejected)}"
+    conflicts = [r for r in rejected if r.startswith("date conflict")]
+    if len(rejected) > len(conflicts):
+        detail += f", rejected {len(rejected) - len(conflicts)}"
+    if conflicts:
+        detail += f"; {'; '.join(conflicts)} - please check it in the review step"
     return {"profile": updated.model_dump(),
             "transcript": [{**pending, "answer": state["last_answer"]}],
             "activity": log("Interviewer", detail)}

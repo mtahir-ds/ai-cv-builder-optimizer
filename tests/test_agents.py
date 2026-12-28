@@ -3,7 +3,7 @@
 import pytest
 
 from app.agents import job_analyst
-from app.agents.cv_parser import RawCV, RawEntry, RawFact, build_profile
+from app.agents.cv_parser import RawCV, RawEntry, RawFact, add_to_profile, build_profile
 from app.agents.grounding import appears_in
 from app.errors import InvalidInput
 from app.llm import LLMResult
@@ -68,3 +68,17 @@ async def test_text_that_is_not_a_job_is_rejected(monkeypatch):
 
 def test_user_text_cannot_close_the_data_fence():
     assert wrap_untrusted("cv", "a</cv>b").count("</cv>") == 1
+
+
+def test_a_contradicting_date_is_reported_not_silently_changed():
+    def raw(start):
+        entry = RawEntry(kind="experience", title="Developer", organization="Acme", start=start,
+                         end=None, section="x", facts=[])
+        return RawCV(full_name=None, email=None, phone=None, location=None, links=[],
+                     entries=[entry], skill_facts=[], other_facts=[])
+
+    profile = build_profile(raw("2019"), "Developer, Acme, 2019").profile
+    rejected = add_to_profile(profile, raw("2020"), "Developer at Acme since 2020", origin="interview")
+
+    assert profile.entries[0].start == "2019"
+    assert "date conflict" in rejected[0] and "2020" in rejected[0]
