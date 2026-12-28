@@ -1,0 +1,12 @@
+{
+ "claims": 7,
+ "judged": 7,
+ "unsupported": [],
+ "scores": {
+  "relevance": 1,
+  "clarity": 4,
+  "impact": 1,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

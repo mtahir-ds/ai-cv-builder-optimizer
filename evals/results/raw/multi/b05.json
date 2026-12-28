@@ -1,0 +1,315 @@
+{
+ "document": {
+  "full_name": "Nabeel Fixture",
+  "contact": [
+   "nabeel@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developed and maintained web pages using HTML, CSS, and JavaScript during a web internship.",
+  "skills": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Git"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Web Intern",
+    "organization": "Wide World Importers",
+    "start": "Jul 2025",
+    "end": "Dec 2025",
+    "bullets": [
+     "Updated HTML and CSS for the company website.",
+     "Added form validation in JavaScript."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Software Engineering",
+    "organization": "Example University",
+    "start": "2022",
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "projects",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Nabeel Fixture",
+  "contact": [
+   "nabeel@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developed and refined web pages using HTML, CSS, and JavaScript. Collaborated with the design team to implement updates and manage code with Git.",
+  "skills": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Git"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Web Intern",
+    "organization": "Wide World Importers",
+    "start": "Jul 2025",
+    "end": "Dec 2025",
+    "bullets": [
+     "Updated HTML and CSS for the company website.",
+     "Added form validation in JavaScript."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Software Engineering",
+    "organization": "Example University",
+    "start": "2022",
+    "end": "2026",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Nabeel Fixture\nnabeel@example.com | +92 300 0000000 | Lahore\nSummary\nDeveloped and maintained web pages using HTML, CSS, and JavaScript during a web internship.\nSkills\nHTML, CSS, JavaScript, Git\nExperience\nWeb Intern - Wide World Importers\nJul 2025 - Dec 2025\nUpdated HTML and CSS for the company website.\nAdded form validation in JavaScript.\nEducation\nBS Software Engineering - Example University\n2022 - 2026",
+ "answers": [
+  {
+   "question": "Have you used React in any projects or coursework?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you worked with TypeScript in your studies or during your internship?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you worked with web accessibility standards, such as WCAG, in your studies or projects?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Nabeel Fixture\", \"email\": \"nabeel@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Web Intern\", \"organization\": \"Wide World Importers\", \"start\": \"Jul 2025\", \"end\": \"Dec 2025\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Web Intern | Wide World Importers | Jul 2025 | Dec 2025\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BS Software Engineering\", \"organization\": \"Example University\", \"start\": \"2022\", \"end\": \"2026\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"BS Software Engineering | Example University | 2022 | 2026\", \"question\": null}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Updated HTML and CSS for the company website\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Updated HTML and CSS for the company website\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"Added form validation in JavaScript\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Added form validation in JavaScript\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"HTML\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"HTML\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"CSS\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"CSS\", \"question\": null}}, {\"id\": \"F5\", \"category\": \"skill\", \"text\": \"JavaScript\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"JavaScript\", \"question\": null}}, {\"id\": \"F6\", \"category\": \"skill\", \"text\": \"Git\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Git\", \"question\": null}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Developed and maintained web pages using HTML, CSS, and JavaScript during a web internship.",
+   "supported": true,
+   "reason": "The evidence shows updating HTML and CSS, adding JavaScript validation, and lists the required technologies.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Collaborated with the design team to implement updates and add client‑side validation.",
+   "supported": false,
+   "reason": "The evidence does not mention collaborating with a design team.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Updated HTML and CSS for the company website.",
+   "supported": true,
+   "reason": "The evidence directly states updating HTML and CSS for the company website.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Added form validation in JavaScript.",
+   "supported": true,
+   "reason": "The evidence directly states adding form validation in JavaScript.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "HTML",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "CSS",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "JavaScript",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-3",
+   "text": "Git",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 2,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Junior Frontend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "2 entries, 6 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; ask about React"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; ask about TypeScript"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; ask about accessibility"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Collaborated with the design team to implement updates and manage code with Git.\": The evidence does not mention collaborating with the design team."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Utilized Git for version control during web development tasks.\": The evidence only lists Git as a keyword without stating it was utilized for version control during web development."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 3 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Collaborated with the design team to implement updates and add client‑side validation.\": The evidence does not mention collaborating with a design team."
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 1 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 65 -> 70, 1 changes"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 4,
+  "total": 5,
+  "missing": [
+   "React"
+  ],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 70,
+   "breakdown": {
+    "keywords": 40,
+    "sections": 20,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [
+    "React",
+    "TypeScript",
+    "accessibility"
+   ],
+   "words": 64
+  },
+  "before": {
+   "score": 65,
+   "breakdown": {
+    "keywords": 40,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [
+    "React",
+    "TypeScript",
+    "accessibility"
+   ],
+   "words": 49
+  }
+ },
+ "usage": {
+  "calls": 15,
+  "tokens": 15052,
+  "cost_usd": 0.00932965,
+  "llm_seconds": 28.184,
+  "wall_seconds": 27.1,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

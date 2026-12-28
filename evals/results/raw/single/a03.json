@@ -1,0 +1,57 @@
+{
+ "document": {
+  "full_name": "Daniyal Test",
+  "contact": [
+   "daniyal@example.com",
+   " +92 302 3333333",
+   "Islamabad"
+  ],
+  "summary": "Junior IT Support Engineer with a Bachelor of Science in Information Technology. Experience includes providing technical support and creating a GitHub Actions workflow for automated testing of a university project.",
+  "skills": [
+   "GitHub Actions (CI/CD)",
+   "IT Support"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Junior IT Support Engineer",
+    "organization": "Fourth Coffee",
+    "start": "Aug 2025",
+    "end": null,
+    "bullets": [
+     "Provided first‑line technical support to internal users",
+     "Assisted with hardware and software troubleshooting"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Information Technology",
+    "organization": "Example University",
+    "start": "2021",
+    "end": "2025",
+    "bullets": [
+     "Completed coursework in networking, programming, and systems administration"
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Daniyal Test\ndaniyal@example.com |  +92 302 3333333 | Islamabad\nSummary\nJunior IT Support Engineer with a Bachelor of Science in Information Technology. Experience includes providing technical support and creating a GitHub Actions workflow for automated testing of a university project.\nSkills\nGitHub Actions (CI/CD), IT Support\nExperience\nJunior IT Support Engineer - Fourth Coffee\nAug 2025\nProvided first‑line technical support to internal users\nAssisted with hardware and software troubleshooting\nEducation\nBS Information Technology - Example University\n2021 - 2025\nCompleted coursework in networking, programming, and systems administration",
+ "usage": {
+  "calls": 1,
+  "tokens": 1274,
+  "cost_usd": 0.0003081,
+  "llm_seconds": 0.818,
+  "wall_seconds": 0.8,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "document": {
+  "full_name": "Osman Stub",
+  "contact": [
+   "osman@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Mid‑level backend developer with solid experience designing and implementing Python REST APIs. Proven ability to improve performance, mentor junior developers, and deliver data‑driven solutions. Recently built a service using FastAPI and comfortable working with Git and SQL databases.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "REST APIs",
+   "SQL",
+   "Git",
+   "Django",
+   "MySQL",
+   "Linux"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Senior Developer",
+    "organization": "Blue Yonder Airlines",
+    "start": "Jan 2022",
+    "end": "Present",
+    "bullets": [
+     "Designed REST APIs in Python used by six internal teams",
+     "Reduced report generation time from 40 minutes to 5 minutes",
+     "Mentored three junior developers"
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Developer",
+    "organization": "Coho Winery",
+    "start": "2019",
+    "end": "2021",
+    "bullets": [
+     "Maintained a Django shop with a MySQL database",
+     "Wrote SQL reports for the finance team"
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Intern",
+    "organization": "Graphic Design Institute",
+    "start": "2018",
+    "end": null,
+    "bullets": [
+     "Built a timetable page"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2014",
+    "end": "2018",
+    "bullets": []
+   },
+   {
+    "kind": "project",
+    "title": "FastAPI Service",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Developed a standalone service using FastAPI"
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Osman Stub\nosman@example.com | +92 300 0000000 | Lahore\nSummary\nMid‑level backend developer with solid experience designing and implementing Python REST APIs. Proven ability to improve performance, mentor junior developers, and deliver data‑driven solutions. Recently built a service using FastAPI and comfortable working with Git and SQL databases.\nSkills\nPython, FastAPI, REST APIs, SQL, Git, Django, MySQL, Linux\nExperience\nSenior Developer - Blue Yonder Airlines\nJan 2022 - Present\nDesigned REST APIs in Python used by six internal teams\nReduced report generation time from 40 minutes to 5 minutes\nMentored three junior developers\nDeveloper - Coho Winery\n2019 - 2021\nMaintained a Django shop with a MySQL database\nWrote SQL reports for the finance team\nIntern - Graphic Design Institute\n2018\nBuilt a timetable page\nProjects\nFastAPI Service\nDeveloped a standalone service using FastAPI\nEducation\nBS Computer Science - Example University\n2014 - 2018",
+ "usage": {
+  "calls": 1,
+  "tokens": 1520,
+  "cost_usd": 0.0005187,
+  "llm_seconds": 0.943,
+  "wall_seconds": 0.9,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

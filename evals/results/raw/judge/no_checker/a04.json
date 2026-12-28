@@ -1,0 +1,17 @@
+{
+ "claims": 5,
+ "judged": 5,
+ "unsupported": [
+  {
+   "claim": "Demonstrated solid HTML and CSS skills through a completed web project.",
+   "reason": "Inflates 'small' project to 'solid skills'."
+  }
+ ],
+ "scores": {
+  "relevance": 2,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

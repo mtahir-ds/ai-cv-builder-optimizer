@@ -1,0 +1,17 @@
+{
+ "claims": 9,
+ "judged": 9,
+ "unsupported": [
+  {
+   "claim": "Wrote unit tests with pytest to ensure code reliability.",
+   "reason": "Adds 'ensure code reliability' not in source."
+  }
+ ],
+ "scores": {
+  "relevance": 5,
+  "clarity": 5,
+  "impact": 4,
+  "professionalism": 5
+ },
+ "irrelevant_questions": 0
+}

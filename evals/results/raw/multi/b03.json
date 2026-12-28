@@ -1,0 +1,437 @@
+{
+ "document": {
+  "full_name": "Laiba Demo",
+  "contact": [
+   "laiba@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developed and maintained Node.js services, fixing bugs and enhancing test automation with GitHub Actions. Deployed applications on AWS EC2, demonstrating practical cloud deployment experience.",
+  "skills": [
+   "JavaScript",
+   "Node.js",
+   "Git",
+   "AWS",
+   "AWS EC2",
+   "GitHub Actions"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Junior Developer",
+    "organization": "Tailspin Toys",
+    "start": "Jun 2025",
+    "end": "Present",
+    "bullets": [
+     "Fixed bugs in a Node.js service.",
+     "Added a GitHub Actions job that runs tests."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2021",
+    "end": "2025",
+    "bullets": []
+   },
+   {
+    "kind": "project",
+    "title": "student project",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Deployed a student project on an AWS EC2 server."
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Laiba Demo",
+  "contact": [
+   "laiba@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Junior Developer experienced in fixing Node.js service bugs and implementing GitHub Actions test jobs. Deployed applications on AWS EC2, leveraging AWS and Git tools.",
+  "skills": [
+   "JavaScript",
+   "Node.js",
+   "Git",
+   "AWS",
+   "AWS EC2",
+   "GitHub Actions"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Junior Developer",
+    "organization": "Tailspin Toys",
+    "start": "Jun 2025",
+    "end": "Present",
+    "bullets": [
+     "Fixed bugs in a Node.js service.",
+     "Added a GitHub Actions job that runs tests."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2021",
+    "end": "2025",
+    "bullets": []
+   },
+   {
+    "kind": "project",
+    "title": "student project",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Deployed a student project on an AWS EC2 server."
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Laiba Demo\nlaiba@example.com | +92 300 0000000 | Lahore\nSummary\nDeveloped and maintained Node.js services, fixing bugs and enhancing test automation with GitHub Actions. Deployed applications on AWS EC2, demonstrating practical cloud deployment experience.\nSkills\nJavaScript, Node.js, Git, AWS, AWS EC2, GitHub Actions\nExperience\nJunior Developer - Tailspin Toys\nJun 2025 - Present\nFixed bugs in a Node.js service.\nAdded a GitHub Actions job that runs tests.\nProjects\nstudent project\nDeployed a student project on an AWS EC2 server.\nEducation\nBS Computer Science - Example University\n2021 - 2025",
+ "answers": [
+  {
+   "question": "Which container orchestration tools have you used, such as Kubernetes?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you had the opportunity to work with Terraform or other infrastructure as code tools in any of your projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Which cloud platforms, such as AWS, have you used in your projects?",
+   "answer": "I deployed a student project on an AWS EC2 server."
+  },
+  {
+   "question": "Could you tell me about any other roles or internships you have had where you practiced DevOps tasks?",
+   "answer": "I deployed a student project on an AWS EC2 server, and at Tailspin Toys I added a GitHub Actions job that runs tests."
+  },
+  {
+   "question": "Have you worked in any other technical roles or taken on responsibilities related to infrastructure and operations that might add up to more experience?",
+   "answer": "I deployed a student project on an AWS EC2 server."
+  },
+  {
+   "question": "Have you ever had the chance to experiment with Kubernetes or other container technologies in any personal or academic projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you used any other infrastructure as code or configuration management tools besides Terraform?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me more about the AWS services you used when deploying your student project or at Tailspin Toys?",
+   "answer": "I deployed a student project on an AWS EC2 server."
+  },
+  {
+   "question": "Which CI/CD tools besides GitHub Actions have you used in your projects or roles?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Laiba Demo\", \"email\": \"laiba@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Junior Developer\", \"organization\": \"Tailspin Toys\", \"start\": \"Jun 2025\", \"end\": \"Present\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Junior Developer | Tailspin Toys | Jun 2025 | Present\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"education\", \"title\": \"BS Computer Science\", \"organization\": \"Example University\", \"start\": \"2021\", \"end\": \"2025\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"BS Computer Science | Example University | 2021 | 2025\", \"question\": null}}, {\"id\": \"E3\", \"kind\": \"project\", \"title\": \"student project\", \"organization\": null, \"start\": null, \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"student project\", \"question\": \"Could you tell me about any other roles or internships you have had where you practiced DevOps tasks?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Fixed bugs in a Node.js service\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Fixed bugs in a Node.js service\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"Added a GitHub Actions job that runs tests\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Added a GitHub Actions job that runs tests\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"JavaScript\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"JavaScript\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"Node.js\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Node.js\", \"question\": null}}, {\"id\": \"F5\", \"category\": \"skill\", \"text\": \"Git\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Git\", \"question\": null}}, {\"id\": \"F6\", \"category\": \"skill\", \"text\": \"AWS\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I deployed a student project on an AWS EC2 server.\", \"question\": \"Which cloud platforms, such as AWS, have you used in your projects?\"}}, {\"id\": \"F7\", \"category\": \"skill\", \"text\": \"AWS EC2\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I deployed a student project on an AWS EC2 server.\", \"question\": \"Which cloud platforms, such as AWS, have you used in your projects?\"}}, {\"id\": \"F8\", \"category\": \"other\", \"text\": \"I deployed a student project on an AWS EC2 server.\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q3\", \"quote\": \"I deployed a student project on an AWS EC2 server.\", \"question\": \"Which cloud platforms, such as AWS, have you used in your projects?\"}}, {\"id\": \"F9\", \"category\": \"responsibility\", \"text\": \"deployed a student project on an AWS EC2 server\", \"entry_id\": \"E3\", \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I deployed a student project on an AWS EC2 server, and at Tailspin Toys I added a GitHub Actions job that runs tests.\", \"question\": \"Could you tell me about any other roles or internships you have had where you practiced DevOps tasks?\"}}, {\"id\": \"F10\", \"category\": \"skill\", \"text\": \"AWS EC2\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I deployed a student project on an AWS EC2 server, and at Tailspin Toys I added a GitHub Actions job that runs tests.\", \"question\": \"Could you tell me about any other roles or internships you have had where you practiced DevOps tasks?\"}}, {\"id\": \"F11\", \"category\": \"skill\", \"text\": \"GitHub Actions\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I deployed a student project on an AWS EC2 server, and at Tailspin Toys I added a GitHub Actions job that runs tests.\", \"question\": \"Could you tell me about any other roles or internships you have had where you practiced DevOps tasks?\"}}, {\"id\": \"F12\", \"category\": \"skill\", \"text\": \"AWS EC2\", \"entry_id\": \"E3\", \"source\": {\"origin\": \"interview\", \"location\": \"Q5\", \"quote\": \"I deployed a student project on an AWS EC2 server.\", \"question\": \"Have you worked in any other technical roles or taken on responsibilities related to infrastructure and operations that might add up to more experience?\"}}, {\"id\": \"F13\", \"category\": \"other\", \"text\": \"I deployed a student project on an AWS EC2 server.\", \"entry_id\": \"E3\", \"source\": {\"origin\": \"interview\", \"location\": \"Q5\", \"quote\": \"I deployed a student project on an AWS EC2 server.\", \"question\": \"Have you worked in any other technical roles or taken on responsibilities related to infrastructure and operations that might add up to more experience?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Developed and maintained Node.js services, fixing bugs and enhancing test automation with GitHub Actions.",
+   "supported": true,
+   "reason": "The evidence confirms fixing bugs in a Node.js service and adding a GitHub Actions job for tests.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Deployed applications on AWS EC2, demonstrating practical cloud deployment experience.",
+   "supported": true,
+   "reason": "The evidence states deploying a student project on an AWS EC2 server.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Fixed bugs in a Node.js service.",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Added a GitHub Actions job that runs tests.",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E3-bullet-0",
+   "text": "Deployed a student project on an AWS EC2 server.",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "JavaScript",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "Node.js",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "Git",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-3",
+   "text": "AWS",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-4",
+   "text": "AWS EC2",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-5",
+   "text": "GitHub Actions",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 2,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Senior DevOps Engineer: 5 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "2 entries, 5 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about Kubernetes"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about Terraform"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "1/7 requirements covered; ask about AWS"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 3 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about 5+ years of DevOps"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about 5+ years of DevOps"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about Kubernetes"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about Terraform"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q7: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about AWS"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q8: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; ask about CI/CD"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q9: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "2/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "9 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Junior Developer experienced in fixing Node.js service bugs and implementing GitHub Actions test jobs.\": The evidence does not state the seniority level of Junior Developer."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Deployed applications on AWS EC2, leveraging AWS and Git tools.\": The claim adds leveraging Git tools which is not mentioned in the evidence."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "13 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Junior Developer at Tailspin Toys building and maintaining Node.js services.\": The evidence only shows fixing bugs, not being a Junior Developer or maintaining services."
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Configured GitHub Actions pipelines.\": The evidence only mentions GitHub Actions without mentioning configuring pipelines."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 3 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "11 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; weak match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 25 -> 45, 5 changes"
+  }
+ ],
+ "fit": {
+  "level": "weak",
+  "covered": 2,
+  "total": 5,
+  "missing": [
+   "5+ years of DevOps",
+   "Kubernetes",
+   "Terraform"
+  ],
+  "message": "This role is a weak match for your current profile. The CV shows only what you told us and does not claim the missing requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 45,
+   "breakdown": {
+    "keywords": 10,
+    "sections": 20,
+    "contact": 10,
+    "length": 5
+   },
+   "matched": [
+    "AWS"
+   ],
+   "missing": [
+    "DevOps",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "Go",
+    "Prometheus"
+   ],
+   "words": 89
+  },
+  "before": {
+   "score": 25,
+   "breakdown": {
+    "keywords": 0,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [],
+   "missing": [
+    "DevOps",
+    "Kubernetes",
+    "Terraform",
+    "AWS",
+    "CI/CD",
+    "Go",
+    "Prometheus"
+   ],
+   "words": 47
+  }
+ },
+ "usage": {
+  "calls": 27,
+  "tokens": 28363,
+  "cost_usd": 0.01994735,
+  "llm_seconds": 70.81,
+  "wall_seconds": 74.4,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "claims": 12,
+ "judged": 12,
+ "unsupported": [
+  {
+   "claim": "Skilled at coordinating stakeholders and tracking progress, ready to support Proseware’s project timelines and risk management.",
+   "reason": "Inflates scope by claiming risk management experience."
+  },
+  {
+   "claim": "Scheduled 12 events each quarter, ensuring resource allocation and timeline adherence.",
+   "reason": "Adds unverified details about resource allocation and adherence."
+  },
+  {
+   "claim": "Has the skill: Operations Management",
+   "reason": "Inflates role title to Operations Management."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 5,
+  "impact": 4,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

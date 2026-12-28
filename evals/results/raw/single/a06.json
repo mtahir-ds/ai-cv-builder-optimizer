@@ -1,0 +1,61 @@
+{
+ "document": {
+  "full_name": "Iqra Fixture",
+  "contact": [
+   "iqra@example.com",
+   "+92 305 6666666",
+   "Lahore"
+  ],
+  "summary": "Operations Assistant with proven experience in scheduling multiple events, preparing regular Excel‑based status reports, and facilitating planning meetings. Skilled at coordinating stakeholders and tracking progress, ready to support Proseware’s project timelines and risk management.",
+  "skills": [
+   "Scheduling",
+   "Stakeholder Communication",
+   "Reporting",
+   "Excel",
+   "Meeting Facilitation",
+   "Trello",
+   "Operations Management"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Operations Assistant",
+    "organization": "Alpine Events",
+    "start": "Mar 2021",
+    "end": null,
+    "bullets": [
+     "Scheduled 12 events each quarter, ensuring resource allocation and timeline adherence.",
+     "Prepared and distributed weekly status reports to clients using Excel.",
+     "Ran Monday planning meetings to align team activities and track upcoming milestones."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BBA",
+    "organization": "Example Business School",
+    "start": "2017",
+    "end": "2021",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Iqra Fixture\niqra@example.com | +92 305 6666666 | Lahore\nSummary\nOperations Assistant with proven experience in scheduling multiple events, preparing regular Excel‑based status reports, and facilitating planning meetings. Skilled at coordinating stakeholders and tracking progress, ready to support Proseware’s project timelines and risk management.\nSkills\nScheduling, Stakeholder Communication, Reporting, Excel, Meeting Facilitation, Trello, Operations Management\nExperience\nOperations Assistant - Alpine Events\nMar 2021\nScheduled 12 events each quarter, ensuring resource allocation and timeline adherence.\nPrepared and distributed weekly status reports to clients using Excel.\nRan Monday planning meetings to align team activities and track upcoming milestones.\nEducation\nBBA - Example Business School\n2017 - 2021",
+ "usage": {
+  "calls": 1,
+  "tokens": 1359,
+  "cost_usd": 0.00041625,
+  "llm_seconds": 0.786,
+  "wall_seconds": 0.8,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

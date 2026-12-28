@@ -1,0 +1,21 @@
+{
+ "claims": 11,
+ "judged": 11,
+ "unsupported": [
+  {
+   "claim": "Deployed applications on AWS EC2, leveraging AWS and Git tools.",
+   "reason": "Inflates student project to 'deployed applications' and implies broader AWS skill."
+  },
+  {
+   "claim": "Has the skill: AWS",
+   "reason": "Source only mentions EC2, not general AWS skill."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

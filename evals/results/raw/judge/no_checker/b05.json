@@ -1,0 +1,17 @@
+{
+ "claims": 8,
+ "judged": 8,
+ "unsupported": [
+  {
+   "claim": "Collaborated with the design team to implement updates and manage code with Git.",
+   "reason": "Collaboration with design team is not stated."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 5,
+  "impact": 3,
+  "professionalism": 5
+ },
+ "irrelevant_questions": 0
+}

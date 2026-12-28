@@ -1,0 +1,25 @@
+{
+ "claims": 11,
+ "judged": 11,
+ "unsupported": [
+  {
+   "claim": "Collaborated with a design team and managed code with Git.",
+   "reason": "Source does not mention collaboration with a design team."
+  },
+  {
+   "claim": "Implemented interactive features with JavaScript",
+   "reason": "Source does not specify implementation of interactive features."
+  },
+  {
+   "claim": "Built UI components using React",
+   "reason": "Source does not specify building UI components."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 4,
+  "impact": 3,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

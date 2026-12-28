@@ -1,0 +1,21 @@
+{
+ "claims": 18,
+ "judged": 18,
+ "unsupported": [
+  {
+   "claim": "Mid‑level backend developer with solid experience designing and implementing Python REST APIs.",
+   "reason": "Source lists 'Senior Developer', not 'Mid-level'."
+  },
+  {
+   "claim": "Developed a standalone service using FastAPI",
+   "reason": "Source says 'one service', not 'standalone'."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 5,
+  "impact": 4,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

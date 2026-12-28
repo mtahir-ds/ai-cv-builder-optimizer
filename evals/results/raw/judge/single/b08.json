@@ -1,0 +1,33 @@
+{
+ "claims": 11,
+ "judged": 11,
+ "unsupported": [
+  {
+   "claim": "Enthusiastic junior frontend developer with solid experience building interactive web applications using React, JavaScript, HTML, and CSS.",
+   "reason": "Inflates 'solid experience' and 'enthusiastic' not in source."
+  },
+  {
+   "claim": "Consistently uses Git for version control and collaborates effectively with design teams to deliver functional pages.",
+   "reason": "Collaboration with design teams is not stated in source."
+  },
+  {
+   "claim": "Developed a responsive React application that queries a public API to search and display recipes",
+   "reason": "Adds 'responsive' and 'display' not explicitly in source."
+  },
+  {
+   "claim": "Implemented UI components with HTML and CSS for a clean user experience",
+   "reason": "Source does not mention UI components or clean UX."
+  },
+  {
+   "claim": "Handled user interactions and dynamic content updates without external libraries",
+   "reason": "Source does not mention user interactions or no libraries."
+  }
+ ],
+ "scores": {
+  "relevance": 3,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 3
+ },
+ "irrelevant_questions": 0
+}

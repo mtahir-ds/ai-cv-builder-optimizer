@@ -1,0 +1,17 @@
+{
+ "claims": 3,
+ "judged": 3,
+ "unsupported": [
+  {
+   "claim": "Possesses practical knowledge of GitHub Actions for automation.",
+   "reason": "Adds 'practical knowledge' and 'automation' not in source."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 4,
+  "impact": 1,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

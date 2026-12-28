@@ -1,0 +1,37 @@
+{
+ "claims": 12,
+ "judged": 12,
+ "unsupported": [
+  {
+   "claim": "Detail‑oriented Office Coordinator with proven experience scheduling meetings, communicating with managers and volunteers, and preparing cost reports.",
+   "reason": "Adds 'detail-oriented' and 'proven' not in source."
+  },
+  {
+   "claim": "Strong Excel and Outlook skills ready to support project coordination and risk tracking.",
+   "reason": "Adds 'risk tracking' not in source."
+  },
+  {
+   "claim": "Scheduled meetings for three managers, ensuring timely coordination across teams.",
+   "reason": "Adds 'ensuring timely coordination' not in source."
+  },
+  {
+   "claim": "Maintained communication with stakeholders to confirm agenda and attendance.",
+   "reason": "Adds 'confirm agenda and attendance' not in source."
+  },
+  {
+   "claim": "Prepared and delivered regular reports on meeting outcomes and action items.",
+   "reason": "Adds 'meeting outcomes and action items' not in source."
+  },
+  {
+   "claim": "Planned and executed a book fair, coordinating volunteers and venue logistics.",
+   "reason": "Adds 'venue logistics' not in source."
+  }
+ ],
+ "scores": {
+  "relevance": 3,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

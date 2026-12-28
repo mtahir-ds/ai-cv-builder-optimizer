@@ -1,0 +1,57 @@
+{
+ "document": {
+  "full_name": "Farah Demo",
+  "contact": [
+   "farah@example.com",
+   "+92 303 4444444",
+   "Multan"
+  ],
+  "summary": "Enthusiastic junior frontend developer with hands‑on experience building a personal portfolio using HTML and CSS. Eager to grow technical skills and contribute to web page development and bug fixing in a collaborative design environment.",
+  "skills": [
+   "HTML",
+   "CSS"
+  ],
+  "entries": [
+   {
+    "kind": "project",
+    "title": "Personal Portfolio Page",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Designed and implemented a responsive portfolio website using HTML5 and CSS3.",
+     "Created layout and styling from scratch to showcase projects and contact information."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "Intermediate Studies",
+    "organization": "Example College",
+    "start": "2021",
+    "end": null,
+    "bullets": [
+     "Completed intermediate education in 2021."
+    ]
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Farah Demo\nfarah@example.com | +92 303 4444444 | Multan\nSummary\nEnthusiastic junior frontend developer with hands‑on experience building a personal portfolio using HTML and CSS. Eager to grow technical skills and contribute to web page development and bug fixing in a collaborative design environment.\nSkills\nHTML, CSS\nProjects\nPersonal Portfolio Page\nDesigned and implemented a responsive portfolio website using HTML5 and CSS3.\nCreated layout and styling from scratch to showcase projects and contact information.\nEducation\nIntermediate Studies - Example College\n2021\nCompleted intermediate education in 2021.",
+ "usage": {
+  "calls": 1,
+  "tokens": 1243,
+  "cost_usd": 0.0003435,
+  "llm_seconds": 0.826,
+  "wall_seconds": 0.8,
+  "models": [
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

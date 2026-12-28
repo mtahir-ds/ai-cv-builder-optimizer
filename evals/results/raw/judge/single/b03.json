@@ -1,0 +1,33 @@
+{
+ "claims": 9,
+ "judged": 9,
+ "unsupported": [
+  {
+   "claim": "Junior Developer with hands‑on experience deploying a student project on AWS EC2 and implementing CI/CD pipelines using GitHub Actions.",
+   "reason": "Adds AWS EC2 deployment not in CV."
+  },
+  {
+   "claim": "Eager to grow DevOps expertise and contribute to infrastructure design.",
+   "reason": "Adds motivation not stated in source."
+  },
+  {
+   "claim": "Added a GitHub Actions job that runs tests, introducing basic CI/CD automation.",
+   "reason": "Inflates 'runs tests' to 'CI/CD automation'."
+  },
+  {
+   "claim": "Has the skill: AWS",
+   "reason": "AWS not listed in CV skills."
+  },
+  {
+   "claim": "Has the skill: GitHub Actions",
+   "reason": "GitHub Actions not listed in CV skills."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 2
+}

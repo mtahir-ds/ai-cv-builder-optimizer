@@ -1,0 +1,307 @@
+{
+ "document": {
+  "full_name": "Mahnoor Mock",
+  "contact": [
+   "mahnoor@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "",
+  "skills": [
+   "Excel",
+   "Outlook"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Office Coordinator",
+    "organization": "Humongous Insurance",
+    "start": "2018",
+    "end": "2020",
+    "bullets": [
+     "Scheduled meetings for three managers."
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Volunteer Event Lead",
+    "organization": "Community Library",
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Planned a book fair and reported costs to the committee."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BA English",
+    "organization": "Example University",
+    "start": null,
+    "end": "2017",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certification",
+   "projects"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Mahnoor Mock",
+  "contact": [
+   "mahnoor@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Coordinated scheduling for three managers and organized a community book fair, handling cost reporting. Proficient in Excel for data management.",
+  "skills": [
+   "Excel",
+   "Outlook"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Office Coordinator",
+    "organization": "Humongous Insurance",
+    "start": "2018",
+    "end": "2020",
+    "bullets": [
+     "Scheduled meetings for three managers"
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Volunteer Event Lead",
+    "organization": "Community Library",
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Planned a book fair and reported costs to the committee"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BA English",
+    "organization": "Example University",
+    "start": null,
+    "end": "2017",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Mahnoor Mock\nmahnoor@example.com | +92 300 0000000 | Lahore\nSkills\nExcel, Outlook\nExperience\nOffice Coordinator - Humongous Insurance\n2018 - 2020\nScheduled meetings for three managers.\nVolunteer Event Lead - Community Library\nPlanned a book fair and reported costs to the committee.\nEducation\nBA English - Example University\n2017",
+ "answers": [
+  {
+   "question": "What experience do you have working with Agile methodologies?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "What experience do you have using Jira or other similar tracking tools?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Mahnoor Mock\", \"email\": \"mahnoor@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Office Coordinator\", \"organization\": \"Humongous Insurance\", \"start\": \"2018\", \"end\": \"2020\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Office Coordinator | Humongous Insurance | 2018 | 2020\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"experience\", \"title\": \"Volunteer Event Lead\", \"organization\": \"Community Library\", \"start\": null, \"end\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Volunteer Event Lead | Community Library\", \"question\": null}}, {\"id\": \"E3\", \"kind\": \"education\", \"title\": \"BA English\", \"organization\": \"Example University\", \"start\": null, \"end\": \"2017\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"BA English | Example University | 2017\", \"question\": null}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Scheduled meetings for three managers\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Scheduled meetings for three managers\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"Planned a book fair and reported costs to the committee\", \"entry_id\": \"E2\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Planned a book fair and reported costs to the committee\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"Excel\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Excel\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"Outlook\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Outlook\", \"question\": null}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Coordinated meeting schedules for multiple managers and organized community events with cost reporting.",
+   "supported": false,
+   "reason": "job keyword \"reporting\" is not in the evidence",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Proficient in Excel for data tracking and Outlook for communication.",
+   "supported": false,
+   "reason": "The evidence lists tools but does not state proficiency or specific purposes for data tracking and communication.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Scheduled meetings for three managers.",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E2-bullet-0",
+   "text": "Planned a book fair and reported costs to the committee.",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Excel",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "Outlook",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 2,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Project Coordinator: 4 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "3 entries, 4 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about Agile"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about Jira"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "4 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Coordinated scheduling for three managers and organized a community book fair, handling cost reporting.\": job keyword \"scheduling\" is not in the evidence"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Proficient in Excel for data management.\": The evidence only mentions Excel, not proficiency in data management."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "5 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Scheduled meetings for three managers and organized a community book fair, reporting costs to the committee.\": job keyword \"reporting\" is not in the evidence"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 3 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "4 claims supported, 2 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Coordinated meeting schedules for multiple managers and organized community events with cost reporting.\": job keyword \"reporting\" is not in the evidence"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Proficient in Excel for data tracking and Outlook for communication.\": The evidence lists tools but does not state proficiency or specific purposes for data tracking and communication."
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 2 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 37 -> 37, 0 changes"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 4,
+  "total": 4,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 37,
+   "breakdown": {
+    "keywords": 12,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "Excel"
+   ],
+   "missing": [
+    "scheduling",
+    "stakeholder communication",
+    "reporting",
+    "Agile",
+    "Jira"
+   ],
+   "words": 49
+  },
+  "before": {
+   "score": 37,
+   "breakdown": {
+    "keywords": 12,
+    "sections": 15,
+    "contact": 10,
+    "length": 0
+   },
+   "matched": [
+    "Excel"
+   ],
+   "missing": [
+    "scheduling",
+    "stakeholder communication",
+    "reporting",
+    "Agile",
+    "Jira"
+   ],
+   "words": 48
+  }
+ },
+ "usage": {
+  "calls": 13,
+  "tokens": 12111,
+  "cost_usd": 0.0073998,
+  "llm_seconds": 20.767,
+  "wall_seconds": 19.5,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

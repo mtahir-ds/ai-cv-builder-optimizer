@@ -1,0 +1,351 @@
+{
+ "document": {
+  "full_name": "Bushra Sample",
+  "contact": [
+   "bushra@example.com",
+   "+92 301 2222222",
+   "Lahore"
+  ],
+  "summary": "Tracked and analyzed marks for 180 students using Excel pivot tables, presenting term results to parents and the principal. Built a sales dashboard with Power BI.",
+  "skills": [
+   "Excel",
+   "Power BI",
+   "pivot tables"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Mathematics Teacher",
+    "organization": "City Model School",
+    "start": "2019",
+    "end": "2024",
+    "bullets": [
+     "Tracked student marks for 180 students using Excel pivot tables.",
+     "Presented term results to parents and the principal."
+    ]
+   },
+   {
+    "kind": "project",
+    "title": "Data Analytics Fundamentals",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Built a sales dashboard with Power BI."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BSc Mathematics",
+    "organization": "Example University",
+    "start": "2015",
+    "end": "2019",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Bushra Sample",
+  "contact": [
+   "bushra@example.com",
+   "+92 301 2222222",
+   "Lahore"
+  ],
+  "summary": "Tracked marks for 180 students using Excel pivot tables and presented results to parents and the principal. Built a sales dashboard with Power BI as part of a data analytics project.",
+  "skills": [
+   "Excel",
+   "Power BI",
+   "pivot tables"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Mathematics Teacher",
+    "organization": "City Model School",
+    "start": "2019",
+    "end": "2024",
+    "bullets": [
+     "Tracked student marks for 180 students using Excel pivot tables.",
+     "Presented term results to parents and the principal."
+    ]
+   },
+   {
+    "kind": "project",
+    "title": "Data Analytics Fundamentals",
+    "organization": null,
+    "start": null,
+    "end": null,
+    "bullets": [
+     "Built a sales dashboard with Power BI."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BSc Mathematics",
+    "organization": "Example University",
+    "start": "2015",
+    "end": "2019",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Bushra Sample\nbushra@example.com | +92 301 2222222 | Lahore\nSummary\nTracked and analyzed marks for 180 students using Excel pivot tables, presenting term results to parents and the principal. Built a sales dashboard with Power BI.\nSkills\nExcel, Power BI, pivot tables\nExperience\nMathematics Teacher - City Model School\n2019 - 2024\nTracked student marks for 180 students using Excel pivot tables.\nPresented term results to parents and the principal.\nProjects\nData Analytics Fundamentals\nBuilt a sales dashboard with Power BI.\nEducation\nBSc Mathematics - Example University\n2015 - 2019",
+ "answers": [
+  {
+   "question": "To start your CV: what is your full name, email, phone number and city?",
+   "answer": "My name is Bushra Sample, email bushra@example.com, phone +92 301 2222222, city Lahore."
+  },
+  {
+   "question": "Could you tell me about your most recent work experience, including your job title, employer, and what you did there?",
+   "answer": "I was a Mathematics Teacher at City Model School from 2019 to 2024, where I tracked student marks in Excel with pivot tables for 180 students and presented term results to parents and the principal."
+  },
+  {
+   "question": "Have you had the chance to use SQL in any of your past roles or personal projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Which visualization tools, such as Power BI or Tableau, have you used in your projects or past roles?",
+   "answer": "I have used Power BI to build a sales dashboard as part of my Data Analytics Fundamentals project."
+  },
+  {
+   "question": "Could you share details about your educational background, such as your degree and the institution you attended?",
+   "answer": "I have a BSc Mathematics from Example University, 2015 to 2019."
+  },
+  {
+   "question": "Have you ever used Python in your studies or projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Have you applied statistical concepts in your studies or projects?",
+   "answer": "I don't have experience with that."
+  },
+  {
+   "question": "Could you tell me more about any other projects or tasks where you gathered, cleaned, or prepared data for analysis?",
+   "answer": "I tracked student marks in Excel with pivot tables for 180 students."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Bushra Sample\", \"email\": \"bushra@example.com\", \"phone\": \"+92 301 2222222\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Mathematics Teacher\", \"organization\": \"City Model School\", \"start\": \"2019\", \"end\": \"2024\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"Mathematics Teacher | City Model School | 2019 | 2024\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did there?\"}}, {\"id\": \"E2\", \"kind\": \"project\", \"title\": \"Data Analytics Fundamentals\", \"organization\": null, \"start\": null, \"end\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"Data Analytics Fundamentals\", \"question\": \"Which visualization tools, such as Power BI or Tableau, have you used in your projects or past roles?\"}}, {\"id\": \"E3\", \"kind\": \"education\", \"title\": \"BSc Mathematics\", \"organization\": \"Example University\", \"start\": \"2015\", \"end\": \"2019\", \"source\": {\"origin\": \"interview\", \"location\": \"Q5\", \"quote\": \"BSc Mathematics | Example University | 2015 | 2019\", \"question\": \"Could you share details about your educational background, such as your degree and the institution you attended?\"}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"tracked student marks in Excel with pivot tables for 180 students\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I was a Mathematics Teacher at City Model School from 2019 to 2024, where I tracked student marks in Excel with pivot tables for 180 students and presented term results to parents and the principal.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did there?\"}}, {\"id\": \"F2\", \"category\": \"responsibility\", \"text\": \"presented term results to parents and the principal\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I was a Mathematics Teacher at City Model School from 2019 to 2024, where I tracked student marks in Excel with pivot tables for 180 students and presented term results to parents and the principal.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did there?\"}}, {\"id\": \"F3\", \"category\": \"skill\", \"text\": \"Excel\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I was a Mathematics Teacher at City Model School from 2019 to 2024, where I tracked student marks in Excel with pivot tables for 180 students and presented term results to parents and the principal.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did there?\"}}, {\"id\": \"F4\", \"category\": \"skill\", \"text\": \"pivot tables\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q2\", \"quote\": \"I was a Mathematics Teacher at City Model School from 2019 to 2024, where I tracked student marks in Excel with pivot tables for 180 students and presented term results to parents and the principal.\", \"question\": \"Could you tell me about your most recent work experience, including your job title, employer, and what you did there?\"}}, {\"id\": \"F5\", \"category\": \"responsibility\", \"text\": \"build a sales dashboard\", \"entry_id\": \"E2\", \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I have used Power BI to build a sales dashboard as part of my Data Analytics Fundamentals project.\", \"question\": \"Which visualization tools, such as Power BI or Tableau, have you used in your projects or past roles?\"}}, {\"id\": \"F6\", \"category\": \"skill\", \"text\": \"Power BI\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q4\", \"quote\": \"I have used Power BI to build a sales dashboard as part of my Data Analytics Fundamentals project.\", \"question\": \"Which visualization tools, such as Power BI or Tableau, have you used in your projects or past roles?\"}}, {\"id\": \"F7\", \"category\": \"responsibility\", \"text\": \"tracked student marks in Excel with pivot tables for 180 students\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q8\", \"quote\": \"I tracked student marks in Excel with pivot tables for 180 students.\", \"question\": \"Could you tell me more about any other projects or tasks where you gathered, cleaned, or prepared data for analysis?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Tracked and analyzed marks for 180 students using Excel pivot tables, presenting term results to parents and the principal.",
+   "supported": true,
+   "reason": "All parts of the claim are directly supported by the evidence.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Built a sales dashboard with Power BI.",
+   "supported": true,
+   "reason": "The evidence confirms building a sales dashboard with Power BI.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Tracked student marks for 180 students using Excel pivot tables.",
+   "supported": true,
+   "reason": "The evidence explicitly states tracking marks in Excel with pivot tables for 180 students.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Presented term results to parents and the principal.",
+   "supported": true,
+   "reason": "The evidence directly supports presenting term results to parents and the principal.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E2-bullet-0",
+   "text": "Built a sales dashboard with Power BI.",
+   "supported": true,
+   "reason": "The evidence states building a sales dashboard using Power BI.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Excel",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "Power BI",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "pivot tables",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 1,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Data Analyst: 4 must-have requirements"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/6 requirements covered; ask about contact details"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 4 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "0/6 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 5 new items, rejected 1"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "3/6 requirements covered; ask about SQL"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q3: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "3/6 requirements covered; ask about Power BI"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q4: recorded 3 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about education"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q5: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about Python"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q6: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/6 requirements covered; ask about statistics"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q7: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "3/6 requirements covered; ask about work history"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q8: recorded 1 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "3/6 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "7 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Built a sales dashboard with Power BI as part of a data analytics project.\": The evidence does not mention that the sales dashboard was built as part of a data analytics project."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "8 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; partial match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 62/100"
+  }
+ ],
+ "fit": {
+  "level": "partial",
+  "covered": 3,
+  "total": 4,
+  "missing": [
+   "SQL"
+  ],
+  "message": "Your profile covers some must-have requirements, with clear gaps."
+ },
+ "ats": {
+  "after": {
+   "score": 62,
+   "breakdown": {
+    "keywords": 27,
+    "sections": 20,
+    "contact": 10,
+    "length": 5
+   },
+   "matched": [
+    "Excel",
+    "Power BI"
+   ],
+   "missing": [
+    "Data Analyst",
+    "SQL",
+    "Python",
+    "statistics"
+   ],
+   "words": 90
+  }
+ },
+ "usage": {
+  "calls": 21,
+  "tokens": 19819,
+  "cost_usd": 0.0142173,
+  "llm_seconds": 61.245,
+  "wall_seconds": 64.8,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

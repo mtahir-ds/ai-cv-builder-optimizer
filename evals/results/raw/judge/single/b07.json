@@ -1,0 +1,25 @@
+{
+ "claims": 6,
+ "judged": 6,
+ "unsupported": [
+  {
+   "claim": "Detail‑oriented receptionist with experience handling client communications and administrative tasks.",
+   "reason": "Adds 'detail-oriented' and 'administrative tasks' not in source."
+  },
+  {
+   "claim": "Proven ability to manage appointments, maintain visitor records, and provide reliable customer service.",
+   "reason": "Adds 'proven ability' and 'reliable' not in source."
+  },
+  {
+   "claim": "Maintained the visitor register and ensured accurate record‑keeping",
+   "reason": "Adds 'ensured accurate record-keeping' not in source."
+  }
+ ],
+ "scores": {
+  "relevance": 1,
+  "clarity": 4,
+  "impact": 2,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}

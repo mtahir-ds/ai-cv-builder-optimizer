@@ -1,0 +1,393 @@
+{
+ "document": {
+  "full_name": "Osman Stub",
+  "contact": [
+   "osman@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Backend developer with experience designing REST APIs in Python used by multiple internal teams and improving data processing performance. Maintained Django applications with MySQL databases and produced SQL reports for finance, while mentoring junior developers.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "REST APIs",
+   "SQL",
+   "Git",
+   "Django",
+   "MySQL",
+   "Linux"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Senior Developer",
+    "organization": "Blue Yonder Airlines",
+    "start": "Jan 2022",
+    "end": "Present",
+    "bullets": [
+     "Designed REST APIs in Python used by six internal teams",
+     "Reduced report generation time from 40 minutes to five minutes",
+     "Mentored three junior developers"
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Developer",
+    "organization": "Coho Winery",
+    "start": "2019",
+    "end": "2021",
+    "bullets": [
+     "Maintained a Django shop with a MySQL database",
+     "Wrote SQL reports for the finance team"
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Intern",
+    "organization": "Graphic Design Institute",
+    "start": "2018",
+    "end": "2018",
+    "bullets": [
+     "Built a timetable page"
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2014",
+    "end": "2018",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "projects",
+   "certification"
+  ]
+ },
+ "unchecked_document": {
+  "full_name": "Osman Stub",
+  "contact": [
+   "osman@example.com",
+   "+92 300 0000000",
+   "Lahore"
+  ],
+  "summary": "Developer experienced in designing REST APIs in Python for multiple internal teams. Built a service using FastAPI and works regularly with SQL and Git.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "REST APIs",
+   "SQL",
+   "Git",
+   "Django",
+   "MySQL",
+   "Linux"
+  ],
+  "entries": [
+   {
+    "kind": "experience",
+    "title": "Senior Developer",
+    "organization": "Blue Yonder Airlines",
+    "start": "Jan 2022",
+    "end": "Present",
+    "bullets": [
+     "Designed REST APIs in Python used by six internal teams.",
+     "Reduced report generation time from 40 minutes to five minutes.",
+     "Mentored three junior developers."
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Developer",
+    "organization": "Coho Winery",
+    "start": "2019",
+    "end": "2021",
+    "bullets": [
+     "Maintained a Django shop with a MySQL database.",
+     "Wrote SQL reports for the finance team."
+    ]
+   },
+   {
+    "kind": "experience",
+    "title": "Intern",
+    "organization": "Graphic Design Institute",
+    "start": "2018",
+    "end": "2018",
+    "bullets": [
+     "Built a timetable page."
+    ]
+   },
+   {
+    "kind": "education",
+    "title": "BS Computer Science",
+    "organization": "Example University",
+    "start": "2014",
+    "end": "2018",
+    "bullets": []
+   }
+  ],
+  "section_order": [
+   "summary",
+   "skills",
+   "experience",
+   "projects",
+   "education",
+   "certification"
+  ]
+ },
+ "text": "Osman Stub\nosman@example.com | +92 300 0000000 | Lahore\nSummary\nBackend developer with experience designing REST APIs in Python used by multiple internal teams and improving data processing performance. Maintained Django applications with MySQL databases and produced SQL reports for finance, while mentoring junior developers.\nSkills\nPython, FastAPI, REST APIs, SQL, Git, Django, MySQL, Linux\nExperience\nSenior Developer - Blue Yonder Airlines\nJan 2022 - Present\nDesigned REST APIs in Python used by six internal teams\nReduced report generation time from 40 minutes to five minutes\nMentored three junior developers\nDeveloper - Coho Winery\n2019 - 2021\nMaintained a Django shop with a MySQL database\nWrote SQL reports for the finance team\nIntern - Graphic Design Institute\n2018 - 2018\nBuilt a timetable page\nEducation\nBS Computer Science - Example University\n2014 - 2018",
+ "answers": [
+  {
+   "question": "Have you had the opportunity to use FastAPI in any of your recent roles or personal projects?",
+   "answer": "I have built one service with FastAPI."
+  },
+  {
+   "question": "Which container tools like Docker have you worked with?",
+   "answer": "I don't have experience with that."
+  }
+ ],
+ "profile_text": "{\"full_name\": \"Osman Stub\", \"email\": \"osman@example.com\", \"phone\": \"+92 300 0000000\", \"location\": \"Lahore\", \"links\": [], \"entries\": [{\"id\": \"E1\", \"kind\": \"experience\", \"title\": \"Senior Developer\", \"organization\": \"Blue Yonder Airlines\", \"start\": \"Jan 2022\", \"end\": \"Present\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Senior Developer | Blue Yonder Airlines | Jan 2022 | Present\", \"question\": null}}, {\"id\": \"E2\", \"kind\": \"experience\", \"title\": \"Developer\", \"organization\": \"Coho Winery\", \"start\": \"2019\", \"end\": \"2021\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Developer | Coho Winery | 2019 | 2021\", \"question\": null}}, {\"id\": \"E3\", \"kind\": \"experience\", \"title\": \"Intern\", \"organization\": \"Graphic Design Institute\", \"start\": \"2018\", \"end\": \"2018\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Intern | Graphic Design Institute | 2018 | 2018\", \"question\": null}}, {\"id\": \"E4\", \"kind\": \"education\", \"title\": \"BS Computer Science\", \"organization\": \"Example University\", \"start\": \"2014\", \"end\": \"2018\", \"source\": {\"origin\": \"cv\", \"location\": \"Education\", \"quote\": \"BS Computer Science | Example University | 2014 | 2018\", \"question\": null}}], \"facts\": [{\"id\": \"F1\", \"category\": \"responsibility\", \"text\": \"Designed REST APIs in Python used by 6 internal teams\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Designed REST APIs in Python used by 6 internal teams\", \"question\": null}}, {\"id\": \"F2\", \"category\": \"achievement\", \"text\": \"Reduced report generation time from 40 minutes to 5 minutes\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Reduced report generation time from 40 minutes to 5 minutes\", \"question\": null}}, {\"id\": \"F3\", \"category\": \"responsibility\", \"text\": \"Mentored 3 junior developers\", \"entry_id\": \"E1\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Mentored 3 junior developers\", \"question\": null}}, {\"id\": \"F4\", \"category\": \"responsibility\", \"text\": \"Maintained a Django shop with a MySQL database\", \"entry_id\": \"E2\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Maintained a Django shop with a MySQL database\", \"question\": null}}, {\"id\": \"F5\", \"category\": \"responsibility\", \"text\": \"Wrote SQL reports for the finance team\", \"entry_id\": \"E2\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Wrote SQL reports for the finance team\", \"question\": null}}, {\"id\": \"F6\", \"category\": \"responsibility\", \"text\": \"Built a timetable page\", \"entry_id\": \"E3\", \"source\": {\"origin\": \"cv\", \"location\": \"Experience\", \"quote\": \"Built a timetable page\", \"question\": null}}, {\"id\": \"F7\", \"category\": \"skill\", \"text\": \"Python\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Python\", \"question\": null}}, {\"id\": \"F8\", \"category\": \"skill\", \"text\": \"Django\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Django\", \"question\": null}}, {\"id\": \"F9\", \"category\": \"skill\", \"text\": \"REST APIs\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"REST APIs\", \"question\": null}}, {\"id\": \"F10\", \"category\": \"skill\", \"text\": \"SQL\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"SQL\", \"question\": null}}, {\"id\": \"F11\", \"category\": \"skill\", \"text\": \"MySQL\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"MySQL\", \"question\": null}}, {\"id\": \"F12\", \"category\": \"skill\", \"text\": \"Git\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Git\", \"question\": null}}, {\"id\": \"F13\", \"category\": \"skill\", \"text\": \"Linux\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Skills\", \"quote\": \"Linux\", \"question\": null}}, {\"id\": \"F14\", \"category\": \"other\", \"text\": \"Developer with experience across several companies.\", \"entry_id\": null, \"source\": {\"origin\": \"cv\", \"location\": \"Summary\", \"quote\": \"Developer with experience across several companies.\", \"question\": null}}, {\"id\": \"F15\", \"category\": \"skill\", \"text\": \"FastAPI\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q1\", \"quote\": \"I have built one service with FastAPI.\", \"question\": \"Have you had the opportunity to use FastAPI in any of your recent roles or personal projects?\"}}, {\"id\": \"F16\", \"category\": \"other\", \"text\": \"I have built one service with FastAPI.\", \"entry_id\": null, \"source\": {\"origin\": \"interview\", \"location\": \"Q1\", \"quote\": \"I have built one service with FastAPI.\", \"question\": \"Have you had the opportunity to use FastAPI in any of your recent roles or personal projects?\"}}]}",
+ "checks": [
+  {
+   "claim_id": "summary-0",
+   "text": "Backend developer with experience designing REST APIs in Python used by multiple internal teams and improving data processing performance.",
+   "supported": true,
+   "reason": "The evidence supports designing REST APIs used by internal teams and improving data processing performance.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "summary-1",
+   "text": "Maintained Django applications with MySQL databases and produced SQL reports for finance, while mentoring junior developers.",
+   "supported": true,
+   "reason": "The evidence supports maintaining Django with MySQL, writing finance SQL reports, and mentoring junior developers.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-0",
+   "text": "Designed REST APIs in Python used by six internal teams",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-1",
+   "text": "Reduced report generation time from 40 minutes to five minutes",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E1-bullet-2",
+   "text": "Mentored three junior developers",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E2-bullet-0",
+   "text": "Maintained a Django shop with a MySQL database",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E2-bullet-1",
+   "text": "Wrote SQL reports for the finance team",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "E3-bullet-0",
+   "text": "Built a timetable page",
+   "supported": true,
+   "reason": "The evidence directly matches the claim.",
+   "checked_by": "llm"
+  },
+  {
+   "claim_id": "skill-0",
+   "text": "Python",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-1",
+   "text": "FastAPI",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-2",
+   "text": "REST APIs",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-3",
+   "text": "SQL",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-4",
+   "text": "Git",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-5",
+   "text": "Django",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-6",
+   "text": "MySQL",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  },
+  {
+   "claim_id": "skill-7",
+   "text": "Linux",
+   "supported": true,
+   "reason": "written in the cited fact",
+   "checked_by": "rules"
+  }
+ ],
+ "revisions": 1,
+ "activity": [
+  {
+   "agent": "Job Analyst",
+   "detail": "Backend Developer: 5 must-have requirements"
+  },
+  {
+   "agent": "CV Parser",
+   "detail": "4 entries, 14 facts"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "4/7 requirements covered; ask about FastAPI"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q1: recorded 2 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; ask about Docker"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "Q2: recorded 0 new items"
+  },
+  {
+   "agent": "Interviewer",
+   "detail": "5/7 requirements covered; interview complete"
+  },
+  {
+   "agent": "User",
+   "detail": "approved the profile"
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 1 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "15 claims supported, 1 rejected"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "rejected \"Built a service using FastAPI and works regularly with SQL and Git.\": The evidence does not mention building a service or working regularly with SQL and Git, only listing them as standalone keywords."
+  },
+  {
+   "agent": "Writer",
+   "detail": "draft 2 written with groq:openai/gpt-oss-120b"
+  },
+  {
+   "agent": "Fact-Checker",
+   "detail": "16 claims supported, 0 rejected"
+  },
+  {
+   "agent": "Assembler",
+   "detail": "removed 0 unsupported claims; strong match"
+  },
+  {
+   "agent": "ATS Scorer",
+   "detail": "ATS score 75 -> 85, 8 changes"
+  }
+ ],
+ "fit": {
+  "level": "strong",
+  "covered": 5,
+  "total": 5,
+  "missing": [],
+  "message": "Your profile covers most of the must-have requirements."
+ },
+ "ats": {
+  "after": {
+   "score": 85,
+   "breakdown": {
+    "keywords": 50,
+    "sections": 20,
+    "contact": 10,
+    "length": 5
+   },
+   "matched": [
+    "Python",
+    "FastAPI",
+    "REST APIs",
+    "SQL",
+    "Git"
+   ],
+   "missing": [
+    "Docker",
+    "AWS"
+   ],
+   "words": 134
+  },
+  "before": {
+   "score": 75,
+   "breakdown": {
+    "keywords": 40,
+    "sections": 20,
+    "contact": 10,
+    "length": 5
+   },
+   "matched": [
+    "Python",
+    "REST APIs",
+    "SQL",
+    "Git"
+   ],
+   "missing": [
+    "FastAPI",
+    "Docker",
+    "AWS"
+   ],
+   "words": 104
+  }
+ },
+ "usage": {
+  "calls": 11,
+  "tokens": 14022,
+  "cost_usd": 0.01035935,
+  "llm_seconds": 24.1,
+  "wall_seconds": 23.7,
+  "models": [
+   "gemini:gemini-3.5-flash-lite",
+   "groq:openai/gpt-oss-120b"
+  ]
+ }
+}

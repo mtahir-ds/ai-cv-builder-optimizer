@@ -1,0 +1,21 @@
+{
+ "claims": 10,
+ "judged": 10,
+ "unsupported": [
+  {
+   "claim": "Mid‑level backend developer with proven experience building Python/FastAPI REST APIs and writing pytest unit tests.",
+   "reason": "Inflates seniority to mid-level and adds 'proven'."
+  },
+  {
+   "claim": "Skilled in SQL, Git, and Docker containerization, ready to design, test and review APIs for Northwind Software.",
+   "reason": "Adds 'review APIs' and 'ready' not in source."
+  }
+ ],
+ "scores": {
+  "relevance": 4,
+  "clarity": 5,
+  "impact": 3,
+  "professionalism": 4
+ },
+ "irrelevant_questions": 0
+}
