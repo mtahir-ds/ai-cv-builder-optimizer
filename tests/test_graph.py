@@ -4,56 +4,10 @@ import pytest
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.types import Command
 
-from app.agents import cv_parser, fact_checker, interviewer, job_analyst, writer
-from app.agents.interviewer import AnswerRecord, Assessment, InterviewPlan, apply_limits, is_denied
+from app.agents.interviewer import Assessment, InterviewPlan, apply_limits, is_denied
 from app.errors import InvalidInput
 from app.graph import build_graph, resume_with_answer
-from app.llm import LLMResult
-from app.schemas import CandidateProfile, Claim, CVDraft, FactCheckReport, JobProfile
-
-EMPTY = dict(full_name=None, email=None, phone=None, location=None, links=[],
-             entries=[], skill_facts=[], other_facts=[])
-
-
-@pytest.fixture
-def fake_llm(monkeypatch):
-    """Answers by schema. Each question is new, so only the limits can stop the interview."""
-    calls = {"RawCV": 0, "InterviewPlan": 0, "done_after": 99}
-
-    async def fake(agent, system, user, schema):
-        if schema is JobProfile:
-            data = JobProfile(is_job_description=True, title="Dev", seniority="mid",
-                              must_have=["Docker"], nice_to_have=[], responsibilities=[], keywords=[])
-        elif schema is InterviewPlan:
-            calls["InterviewPlan"] += 1
-            n = calls["InterviewPlan"]
-            data = InterviewPlan(assessments=[], done=n > calls["done_after"],
-                                 topic=f"topic {n}", question=f"Question {n}?")
-        elif schema is AnswerRecord:
-            data = AnswerRecord(**{**EMPTY, "skill_facts": [
-                {"category": "skill", "text": "Python", "section": "interview"}]}, about_entry_id=None)
-        else:
-            calls["RawCV"] += 1
-            data = cv_parser.RawCV(**EMPTY)
-        return LLMResult(data, "fake", 0, 0, 0)
-
-    original = fake
-
-    async def fake_all(agent, system, user, schema):
-        if schema is CVDraft:
-            calls["drafts"] = calls.get("drafts", 0) + 1
-            # a planted fabrication that the Writer keeps repeating
-            bad = Claim(text="Cut costs by 40%", fact_ids=["F1"])
-            data = CVDraft(summary=[bad], entry_bullets=[], skills=[], section_order=["skills"])
-            return LLMResult(data, "fake", 0, 0, 0)
-        if schema is FactCheckReport:
-            return LLMResult(FactCheckReport(verdicts=[]), "fake", 0, 0, 0)
-        return await original(agent, system, user, schema)
-
-    for module in (job_analyst, cv_parser, interviewer, writer, fact_checker):
-        monkeypatch.setattr(module, "generate_structured", fake_all)
-    return calls
-
+from app.schemas import CandidateProfile
 
 def new_session(session_id="s1"):
     return build_graph(InMemorySaver()), {"configurable": {"thread_id": session_id}}

@@ -56,6 +56,9 @@ class Settings(BaseSettings):
     max_jd_chars: int = 15_000
     max_answer_chars: int = 2_000
 
+    # API protection
+    rate_limit_per_minute: int = 30    # write requests per client IP
+
     def model_for(self, agent: str) -> str:
         """Return the "provider:model" string configured for an agent."""
         return getattr(self, f"model_{agent}")

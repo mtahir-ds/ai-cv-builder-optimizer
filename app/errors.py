@@ -28,3 +28,20 @@ class UnsupportedFile(AppError):
 
 class NoExtractableText(AppError):
     code = "no_extractable_text"
+
+
+class NotFound(AppError):
+    status_code = 404
+    code = "not_found"
+
+
+class Conflict(AppError):
+    """The action is not allowed in the session's current state."""
+
+    status_code = 409
+    code = "conflict"
+
+
+class RateLimited(AppError):
+    status_code = 429
+    code = "rate_limited"
